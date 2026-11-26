@@ -1,8 +1,8 @@
 lang: ca
 
-meta:
+seo:
   title: Khadija El Abidi · Infermera, investigadora i professora
-  description: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona. Xerrades i formació sobre comunicació amb el pacient crític, salut mental i violència en parelles joves.
+  description: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona. Xerrades i formació sobre comunicació amb el pacient crític i salut mental.
 
 nav:
   perfil: Perfil
@@ -17,7 +17,7 @@ nav:
 hero:
   name: Khadija El Abidi
   role: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona.
-  summary: Doctora en infermeria. Investiga la comunicació amb pacients crítics a l’UCI, la relació terapèutica en salut mental i la violència en parelles joves. Imparteix xerrades i formació per a congressos, hospitals i equips d’infermeria.
+  summary: Doctora en infermeria. Investiga la comunicació amb pacients crítics a l’UCI i la relació terapèutica en salut mental. Imparteix xerrades i formació per a congressos, hospitals i equips d’infermeria.
   ctaPrimary: Contactar per a xerrades o formació
   ctaSecondary: Veure el perfil complet
   photoAlt: Retrat de Khadija El Abidi al claustre de la Universitat de Barcelona
@@ -79,7 +79,7 @@ investigacion:
   figure:
     alt: Khadija presentant el seu pòster de recerca en un congrés
     lead: En un congrés internacional
-    caption: presentant un assaig aleatoritzat sobre simulació clínica per ensenyar als estudiants d’infermeria a detectar i respondre a la violència de gènere.
+    caption: presentant un assaig aleatoritzat sobre simulació clínica en la formació d’estudiants d’infermeria.
   evidenceLabel: "Recerca:"
   linkLabel: Veure l’estudi
   lines:
@@ -92,11 +92,6 @@ investigacion:
       title: Relació terapèutica i coerció a les unitats d’aguts
       description: El paper de la relació infermera-pacient en la recuperació i en la reducció de mesures coercitives durant l’ingrés.
       evidence: Estudi estatal sobre la qualitat de les cures percebuda i la coerció viscuda per pacients ingressats en salut mental a Espanya.
-      href: "#"
-    - area: Joves i violència
-      title: "Violència en parelles joves: detecció des de la infermeria"
-      description: Senyals d’alerta, com preguntar sense jutjar i com acompanyar cap als recursos adequats.
-      evidence: Estudi qualitatiu amb expertes i infermeres sobre intervencions i estratègies clíniques davant la violència en el festeig.
       href: "#"
   formats: "Formats: conferència, taller pràctic, formació per a equips i taula rodona."
 
@@ -120,6 +115,5 @@ contacto:
     submit: Enviar
 
 footer:
-  help: "Si tu o algú proper viu violència en la parella: **016**, gratuït, confidencial i no deixa rastre a la factura."
   legal: Avís legal
   privacy: Privacitat

@@ -10,7 +10,7 @@ export default defineContentConfig({
       source: 'home/*.yml',
       schema: z.object({
         lang: z.string(),
-        meta: z.object({ title: z.string(), description: z.string() }),
+        seo: z.object({ title: z.string(), description: z.string() }),
         nav: z.object({
           perfil: z.string(),
           premios: z.string(),
@@ -74,7 +74,7 @@ export default defineContentConfig({
             submit: z.string()
           })
         }),
-        footer: z.object({ help: z.string(), legal: z.string(), privacy: z.string() })
+        footer: z.object({ legal: z.string(), privacy: z.string() })
       })
     })
   }

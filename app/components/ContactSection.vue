@@ -40,7 +40,7 @@ function submit() {
   <section id="contacto" class="band band--forest">
     <div class="wrap two-col">
       <div class="stack">
-        <img src="/images/contacto.jpg" :alt="contacto.photoAlt" class="avatar">
+        <NuxtImg src="/images/contacto.jpg" :alt="contacto.photoAlt" class="avatar" width="120" height="120" format="webp" densities="x1 x2" loading="lazy" />
         <h2 class="h2">{{ contacto.title }}</h2>
         <p class="measure-sm">{{ contacto.intro }}</p>
         <p class="email">{{ contacto.email }}</p>

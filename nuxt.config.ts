@@ -1,7 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
-  modules: ['@nuxt/content'],
+  modules: ['@nuxt/content', '@nuxt/image'],
+  image: { quality: 80 },
   css: ['~/assets/css/main.css'],
   app: {
     head: {

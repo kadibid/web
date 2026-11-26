@@ -11,10 +11,10 @@ if (!page.value) {
 
 useHead({ htmlAttrs: { lang: props.lang } })
 useSeoMeta({
-  title: page.value.meta.title,
-  description: page.value.meta.description,
-  ogTitle: page.value.meta.title,
-  ogDescription: page.value.meta.description,
+  title: page.value.seo.title,
+  description: page.value.seo.description,
+  ogTitle: page.value.seo.title,
+  ogDescription: page.value.seo.description,
   ogImage: '/images/portada.jpg'
 })
 </script>

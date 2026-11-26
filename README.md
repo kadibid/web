@@ -1,6 +1,6 @@
 # Web de Khadija El Abidi
 
-Web personal de Khadija El Abidi, hecha con [Nuxt](https://nuxt.com) y [Nuxt Content](https://content.nuxt.com).
+Web personal de Khadija El Abidi, hecha con [Nuxt](https://nuxt.com), [Nuxt Content](https://content.nuxt.com) y [Nuxt Image](https://image.nuxt.com).
 Hay dos versiones: castellano (`/`) y catalán (`/ca`).
 
 ## Puesta en marcha
@@ -25,8 +25,6 @@ Todos los textos están en `content/home/`, un archivo por idioma:
 Ambos archivos tienen la misma estructura y la valida `content.config.ts`. Si falta un campo o tiene un tipo incorrecto, `pnpm dev` lo indica.
 Lo que está entre corchetes (`[Año]`, `[por confirmar]`…) está pendiente de completar.
 
-En el pie, el texto entre `**` aparece en negrita (se usa para el teléfono 016).
-
 ## Estructura
 
 ```
@@ -35,9 +33,9 @@ app/
   pages/ca.vue            catalán
   components/HomePage.vue carga el contenido del idioma y compone la página
   components/*Section.vue secciones: portada, perfil, premios, investigación, contacto
-  assets/css/main.css     paleta, tipografía y estilos
+  assets/css/main.css     paleta, tipografía y estilos (incluye la adaptación a móvil y tablet)
 content/home/*.yml        textos por idioma
-public/images/            fotos en duotono verde y la firma (verde y blanca)
+public/images/            fotos en duotono verde y la firma (verde y blanca); Nuxt Image genera las versiones WebP
 ```
 
 ## Pendiente

@@ -1,8 +1,8 @@
 lang: es
 
-meta:
+seo:
   title: Khadija El Abidi · Enfermera, investigadora y profesora
-  description: Enfermera, investigadora y profesora en la Facultat d’Infermeria de la Universitat de Barcelona. Charlas y formación sobre comunicación con el paciente crítico, salud mental y violencia en parejas jóvenes.
+  description: Enfermera, investigadora y profesora en la Facultat d’Infermeria de la Universitat de Barcelona. Charlas y formación sobre comunicación con el paciente crítico y salud mental.
 
 nav:
   perfil: Perfil
@@ -17,7 +17,7 @@ nav:
 hero:
   name: Khadija El Abidi
   role: Enfermera, investigadora y profesora en la Facultat d’Infermeria de la Universitat de Barcelona.
-  summary: Doctora en enfermería. Investiga la comunicación con pacientes críticos en la UCI, la relación terapéutica en salud mental y la violencia en parejas jóvenes. Imparte charlas y formación para congresos, hospitales y equipos de enfermería.
+  summary: Doctora en enfermería. Investiga la comunicación con pacientes críticos en la UCI y la relación terapéutica en salud mental. Imparte charlas y formación para congresos, hospitales y equipos de enfermería.
   ctaPrimary: Contactar para charlas o formación
   ctaSecondary: Ver perfil completo
   photoAlt: Retrato de Khadija El Abidi en el claustro de la Universitat de Barcelona
@@ -79,7 +79,7 @@ investigacion:
   figure:
     alt: Khadija presentando su póster de investigación en un congreso
     lead: En un congreso internacional
-    caption: presentando un ensayo aleatorizado sobre simulación clínica para enseñar a estudiantes de enfermería a detectar y responder a la violencia de género.
+    caption: presentando un ensayo aleatorizado sobre simulación clínica en la formación de estudiantes de enfermería.
   evidenceLabel: "Investigación:"
   linkLabel: Ver el estudio
   lines:
@@ -92,11 +92,6 @@ investigacion:
       title: Relación terapéutica y coerción en unidades de agudos
       description: El papel de la relación enfermera-paciente en la recuperación y en la reducción de medidas coercitivas durante el ingreso.
       evidence: Estudio nacional sobre la calidad de los cuidados percibida y la coerción vivida por pacientes ingresados en salud mental en España.
-      href: "#"
-    - area: Jóvenes y violencia
-      title: "Violencia en parejas jóvenes: detección desde enfermería"
-      description: Señales de alerta, cómo preguntar sin juzgar y cómo acompañar hacia los recursos adecuados.
-      evidence: Estudio cualitativo con expertas y enfermeras sobre intervenciones y estrategias clínicas frente a la violencia en el noviazgo.
       href: "#"
   formats: "Formatos: conferencia, taller práctico, formación para equipos y mesa redonda."
 
@@ -120,6 +115,5 @@ contacto:
     submit: Enviar
 
 footer:
-  help: "Si tú o alguien cercano vive violencia en la pareja: **016**, gratuito, confidencial y no deja rastro en la factura."
   legal: Aviso legal
   privacy: Privacidad

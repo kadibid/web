@@ -8,23 +8,60 @@ defineProps<{
     otherLang: { short: string, label: string, href: string }
   }
 }>()
+
+// Below 820px the section links fold into a menu (see .topbar in main.css).
+const open = ref(false)
+const toggle = ref<HTMLButtonElement | null>(null)
+
+function close(returnFocus = false) {
+  if (!open.value) return
+  open.value = false
+  if (returnFocus) toggle.value?.focus()
+}
+
+// Never leave the menu open once the bar is wide enough to show the links inline.
+let wide: MediaQueryList | undefined
+const onWide = (e: MediaQueryListEvent) => { if (e.matches) open.value = false }
+onMounted(() => {
+  wide = window.matchMedia('(min-width: 820px)')
+  wide.addEventListener('change', onWide)
+})
+onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
 </script>
 
 <template>
-  <header class="topbar">
+  <header class="topbar" :class="{ 'topbar--open': open }" @keydown.esc="close(true)">
     <div class="topbar__inner">
-      <a href="#inicio" class="topbar__logo">
-        <img src="/images/firma-verde.png" alt="Khadija El Abidi" width="1200" height="351">
+      <a href="#inicio" class="topbar__logo" @click="close()">
+        <NuxtImg
+          src="/images/firma-verde.png"
+          alt="Khadija El Abidi"
+          width="158"
+          height="46"
+          format="webp"
+          densities="x1 x2"
+        />
       </a>
-      <nav class="topbar__nav">
+      <button
+        ref="toggle"
+        type="button"
+        class="topbar__toggle"
+        :aria-expanded="open"
+        aria-controls="topbar-nav"
+        @click="open = !open"
+      >
+        <span class="topbar__toggle-icon" aria-hidden="true" />
+        Menú
+      </button>
+      <nav id="topbar-nav" class="topbar__nav" @click="close()">
         <a href="#perfil">{{ nav.perfil }}</a>
         <a href="#premios">{{ nav.premios }}</a>
         <a href="#investigacion">{{ nav.investigacion }}</a>
         <a href="#contacto" class="btn btn--dark">{{ nav.contacto }}</a>
-        <NuxtLink :to="nav.otherLang.href" class="topbar__lang" :aria-label="nav.otherLang.label">
-          {{ nav.otherLang.short }}
-        </NuxtLink>
       </nav>
+      <NuxtLink :to="nav.otherLang.href" class="topbar__lang" :aria-label="nav.otherLang.label">
+        {{ nav.otherLang.short }}
+      </NuxtLink>
     </div>
   </header>
 </template>

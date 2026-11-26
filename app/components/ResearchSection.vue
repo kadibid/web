@@ -20,7 +20,7 @@ defineProps<{
         <p class="muted measure">{{ investigacion.intro }}</p>
       </div>
       <figure class="feature">
-        <img src="/images/congreso.jpg" :alt="investigacion.figure.alt">
+        <NuxtImg src="/images/congreso.jpg" :alt="investigacion.figure.alt" width="1000" height="1145" format="webp" sizes="400:100vw 720:50vw 1280:620px" loading="lazy" />
         <figcaption><strong>{{ investigacion.figure.lead }}</strong>, {{ investigacion.figure.caption }}</figcaption>
       </figure>
       <article v-for="l in investigacion.lines" :key="l.title" class="line">

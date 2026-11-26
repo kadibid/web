@@ -4,15 +4,18 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 
 ## Stack
 
-- Nuxt 4 + Nuxt Content 3, generada como web estática (`pnpm generate` → `.output/public`).
+- Nuxt 4 + Nuxt Content 3 + @nuxt/image, generada como web estática (`pnpm generate` → `.output/public`).
+- Las fotos se sirven con `<NuxtImg>` (WebP, varios tamaños); los originales siguen en `public/images/`.
 - pnpm 12 (fijado en `package.json`), Node 24 vía mise (`mise.toml`). Nuxt 4.7 no funciona con Node 20.
 - `pnpm-workspace.yaml` permite los scripts de instalación de esbuild y better-sqlite3.
 
 ## Contenido
 
 - Textos en `content/home/es.yml` (ruta `/`) y `content/home/ca.yml` (ruta `/ca`), misma estructura, validada por `content.config.ts`.
+- El título y la descripción de la página van en la clave `seo` del YAML. No usar `meta`: Nuxt Content la reserva y llega vacía.
 - Lo que va entre corchetes (`[Año]`, `[por confirmar]`) está pendiente de confirmar con Khadija: no inventar datos, premios ni títulos.
-- Hechos confirmados: Premio a la mejor tesis doctoral en Infermeria de la Càtedra UB-COIB; líneas de investigación: comunicación con el paciente crítico en UCI (intervención CONECTEM), relación terapéutica y coerción en unidades de agudos de salud mental, violencia en parejas jóvenes.
+- Hechos confirmados: Premio a la mejor tesis doctoral en Infermeria de la Càtedra UB-COIB; líneas de investigación: comunicación con el paciente crítico en UCI (intervención CONECTEM), relación terapéutica y coerción en unidades de agudos de salud mental.
+- La web no menciona la violencia en la pareja ni la violencia de género: el 2026-11-27 se retiraron esa línea de investigación, el aviso del 016 del pie y la mención en el pie de foto del congreso. No volver a añadirlas salvo que se pida.
 
 ## Diseño
 
@@ -21,6 +24,7 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 - Barra superior fija con la firma de Kadi como logo; fotos reales en duotono verde (`public/images/`).
 - Evitar eslóganes: la portada presenta su perfil (nombre, cargo, resumen), no frases de marketing.
 - Sin sección de divulgación por ahora (se añadirá más adelante).
+- Responsive (todo en `app/assets/css/main.css`, sin Tailwind): la foto de portada es un retrato 3:4 y su caja nunca debe ser mucho más ancha que alta, para que se vea de la cabeza al torso y no solo la cara. Portada apilada en móvil y en dos columnas desde 740px; menú plegable por debajo de 820px.
 
 ## Pendiente
 

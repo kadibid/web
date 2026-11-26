@@ -1,0 +1,125 @@
+lang: ca
+
+meta:
+  title: Khadija El Abidi · Infermera, investigadora i professora
+  description: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona. Xerrades i formació sobre comunicació amb el pacient crític, salut mental i violència en parelles joves.
+
+nav:
+  perfil: Perfil
+  premios: Premis
+  investigacion: Recerca i xerrades
+  contacto: Contacte
+  otherLang:
+    short: ES
+    label: Castellano
+    href: /
+
+hero:
+  name: Khadija El Abidi
+  role: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona.
+  summary: Doctora en infermeria. Investiga la comunicació amb pacients crítics a l’UCI, la relació terapèutica en salut mental i la violència en parelles joves. Imparteix xerrades i formació per a congressos, hospitals i equips d’infermeria.
+  ctaPrimary: Contactar per a xerrades o formació
+  ctaSecondary: Veure el perfil complet
+  photoAlt: Retrat de Khadija El Abidi al claustre de la Universitat de Barcelona
+  credentials:
+    - RN, MSc, PhD
+    - Professora Lectora · Universitat de Barcelona
+    - Grup de recerca NURSEARCH
+    - Premi a la millor tesi doctoral en Infermeria · Càtedra UB-COIB
+
+perfil:
+  title: Perfil
+  paragraphs:
+    - La Khadija va començar la seva carrera com a infermera assistencial. D’aquella experiència amb pacients que no es podien expressar va néixer la pregunta que ha guiat el seu màster, el seu doctorat i la seva recerca, com millorar la comunicació entre la infermeria i les persones més vulnerables.
+    - Avui és Professora Lectora a la Facultat d’Infermeria de la Universitat de Barcelona, fa recerca al grup NURSEARCH i forma futures infermeres. Publica en revistes científiques internacionals i col·labora amb equips clínics i col·legis professionals.
+  facts:
+    - label: Formació
+      value: Infermera especialista en Salut Mental · Grau en Infermeria · Màster [per confirmar] · Doctorat [programa i any, per confirmar]
+    - label: Docència
+      value: Professora Lectora, Facultat d’Infermeria, Universitat de Barcelona. Departament d’Infermeria de Salut Pública, Salut Mental i Maternoinfantil
+    - label: Recerca
+      value: "Grup NURSEARCH: salut mental, cures psicosocials i cures complexes"
+    - label: Publicacions
+      value: Articles en revistes com Journal of Clinical Nursing [llista completa a ORCID]
+    - label: Reconeixements
+      value: Premi a la millor tesi doctoral en Infermeria, Càtedra UB-COIB, i altres reconeixements
+    - label: Idiomes
+      value: "[Català, castellano, English… per confirmar]"
+  links:
+    - label: LinkedIn
+      href: https://www.linkedin.com/in/khadijaelabidi/
+    - label: ORCID
+      href: "#"
+    - label: Google Scholar
+      href: "#"
+
+premios:
+  title: Premis i reconeixements
+  subtitle: Del més recent al més antic.
+  items:
+    - year: "[Any]"
+      title: Premi a la millor tesi doctoral en Infermeria
+      org: Càtedra UB-COIB
+      description: Reconeix la seva tesi doctoral [títol per confirmar], sobre comunicació i cures en pacients vulnerables.
+    - year: "[Any]"
+      title: "[Nom del premi]"
+      org: "[Entitat o congrés]"
+      description: "[Treball premiat, en una línia]"
+    - year: "[Any]"
+      title: "[Nom del premi]"
+      org: "[Entitat o congrés]"
+      description: "[Treball premiat, en una línia]"
+  more:
+    label: Veure més reconeixements
+    text: "[Beques, mencions i premis a comunicacions en congressos]"
+
+investigacion:
+  title: Recerca
+  intro: Cada línia de recerca té la seva versió com a conferència, taller o formació per a equips, adreçada a congressos, jornades, hospitals i col·legis professionals.
+  figure:
+    alt: Khadija presentant el seu pòster de recerca en un congrés
+    lead: En un congrés internacional
+    caption: presentant un assaig aleatoritzat sobre simulació clínica per ensenyar als estudiants d’infermeria a detectar i respondre a la violència de gènere.
+  evidenceLabel: "Recerca:"
+  linkLabel: Veure l’estudi
+  lines:
+    - area: Cures intensives
+      title: Comunicació amb el pacient crític a l’UCI
+      description: Eines per entendre i acompanyar el pacient que no pot parlar, aplicables per la infermeria durant el torn.
+      evidence: CONECTEM, intervenció comunicativa avaluada en dues UCI d’un hospital terciari per reduir el dolor, l’ansietat i els símptomes d’estrès posttraumàtic.
+      href: "#"
+    - area: Salut mental
+      title: Relació terapèutica i coerció a les unitats d’aguts
+      description: El paper de la relació infermera-pacient en la recuperació i en la reducció de mesures coercitives durant l’ingrés.
+      evidence: Estudi estatal sobre la qualitat de les cures percebuda i la coerció viscuda per pacients ingressats en salut mental a Espanya.
+      href: "#"
+    - area: Joves i violència
+      title: "Violència en parelles joves: detecció des de la infermeria"
+      description: Senyals d’alerta, com preguntar sense jutjar i com acompanyar cap als recursos adequats.
+      evidence: Estudi qualitatiu amb expertes i infermeres sobre intervencions i estratègies clíniques davant la violència en el festeig.
+      href: "#"
+  formats: "Formats: conferència, taller pràctic, formació per a equips i taula rodona."
+
+contacto:
+  title: Contacte
+  intro: Per a xerrades, formació, col·laboracions de recerca o mitjans. Indica la data, el públic i què necessiteu.
+  email: "[contacte@domini-per-confirmar]"
+  photoAlt: Khadija El Abidi
+  form:
+    name: Nom
+    org: Organització
+    type: Tipus d’activitat
+    types:
+      - Conferència
+      - Taller
+      - Formació per a equips
+      - Mitjans / premsa
+      - Col·laboració de recerca
+    date: Data aproximada
+    message: Missatge
+    submit: Enviar
+
+footer:
+  help: "Si tu o algú proper viu violència en la parella: **016**, gratuït, confidencial i no deixa rastre a la factura."
+  legal: Avís legal
+  privacy: Privacitat

@@ -1,0 +1,40 @@
+<script setup lang="ts">
+defineProps<{
+  investigacion: {
+    title: string
+    intro: string
+    figure: { alt: string, lead: string, caption: string }
+    evidenceLabel: string
+    linkLabel: string
+    lines: { area: string, title: string, description: string, evidence: string, href: string }[]
+    formats: string
+  }
+}>()
+</script>
+
+<template>
+  <section id="investigacion" class="band band--paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2">{{ investigacion.title }}</h2>
+        <p class="muted measure">{{ investigacion.intro }}</p>
+      </div>
+      <figure class="feature">
+        <img src="/images/congreso.jpg" :alt="investigacion.figure.alt">
+        <figcaption><strong>{{ investigacion.figure.lead }}</strong>, {{ investigacion.figure.caption }}</figcaption>
+      </figure>
+      <article v-for="l in investigacion.lines" :key="l.title" class="line">
+        <div class="line__head">
+          <span class="line__area">{{ l.area }}</span>
+          <h3 class="line__title">{{ l.title }}</h3>
+        </div>
+        <p>{{ l.description }}</p>
+        <div class="line__evidence">
+          <strong>{{ investigacion.evidenceLabel }}</strong> {{ l.evidence }}
+          <a :href="l.href" class="link-strong">{{ investigacion.linkLabel }}</a>
+        </div>
+      </article>
+      <p class="muted formats">{{ investigacion.formats }}</p>
+    </div>
+  </section>
+</template>

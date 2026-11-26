@@ -1,0 +1,125 @@
+lang: es
+
+meta:
+  title: Khadija El Abidi · Enfermera, investigadora y profesora
+  description: Enfermera, investigadora y profesora en la Facultat d’Infermeria de la Universitat de Barcelona. Charlas y formación sobre comunicación con el paciente crítico, salud mental y violencia en parejas jóvenes.
+
+nav:
+  perfil: Perfil
+  premios: Premios
+  investigacion: Investigación y charlas
+  contacto: Contacto
+  otherLang:
+    short: CA
+    label: Català
+    href: /ca
+
+hero:
+  name: Khadija El Abidi
+  role: Enfermera, investigadora y profesora en la Facultat d’Infermeria de la Universitat de Barcelona.
+  summary: Doctora en enfermería. Investiga la comunicación con pacientes críticos en la UCI, la relación terapéutica en salud mental y la violencia en parejas jóvenes. Imparte charlas y formación para congresos, hospitales y equipos de enfermería.
+  ctaPrimary: Contactar para charlas o formación
+  ctaSecondary: Ver perfil completo
+  photoAlt: Retrato de Khadija El Abidi en el claustro de la Universitat de Barcelona
+  credentials:
+    - RN, MSc, PhD
+    - Profesora Lectora · Universitat de Barcelona
+    - Grupo de investigación NURSEARCH
+    - Premio a la mejor tesis doctoral en Enfermería · Càtedra UB-COIB
+
+perfil:
+  title: Perfil
+  paragraphs:
+    - Khadija empezó su carrera como enfermera asistencial. De esa experiencia con pacientes que no podían expresarse nació la pregunta que ha guiado su máster, su doctorado y su investigación, cómo mejorar la comunicación entre enfermería y las personas más vulnerables.
+    - Hoy es Profesora Lectora en la Facultat d’Infermeria de la Universitat de Barcelona, investiga en el grupo NURSEARCH y forma a futuras enfermeras. Publica en revistas científicas internacionales y colabora con equipos clínicos y colegios profesionales.
+  facts:
+    - label: Formación
+      value: Enfermera especialista en Salud Mental · Grado en Enfermería · Máster [por confirmar] · Doctorado [programa y año, por confirmar]
+    - label: Docencia
+      value: Profesora Lectora, Facultat d’Infermeria, Universitat de Barcelona. Departament d’Infermeria de Salut Pública, Salut Mental i Maternoinfantil
+    - label: Investigación
+      value: "Grupo NURSEARCH: salud mental, cuidados psicosociales y cuidados complejos"
+    - label: Publicaciones
+      value: Artículos en revistas como Journal of Clinical Nursing [lista completa en ORCID]
+    - label: Reconocimientos
+      value: Premio a la mejor tesis doctoral en Enfermería, Càtedra UB-COIB, y otros reconocimientos
+    - label: Idiomas
+      value: "[Castellano, català, English… por confirmar]"
+  links:
+    - label: LinkedIn
+      href: https://www.linkedin.com/in/khadijaelabidi/
+    - label: ORCID
+      href: "#"
+    - label: Google Scholar
+      href: "#"
+
+premios:
+  title: Premios y reconocimientos
+  subtitle: Del más reciente al más antiguo.
+  items:
+    - year: "[Año]"
+      title: Premio a la mejor tesis doctoral en Enfermería
+      org: Càtedra UB-COIB
+      description: Reconoce su tesis doctoral [título por confirmar], sobre comunicación y cuidados en pacientes vulnerables.
+    - year: "[Año]"
+      title: "[Nombre del premio]"
+      org: "[Entidad o congreso]"
+      description: "[Trabajo premiado, en una línea]"
+    - year: "[Año]"
+      title: "[Nombre del premio]"
+      org: "[Entidad o congreso]"
+      description: "[Trabajo premiado, en una línea]"
+  more:
+    label: Ver más reconocimientos
+    text: "[Becas, menciones y premios a comunicaciones en congresos]"
+
+investigacion:
+  title: Investigación
+  intro: Cada línea de investigación tiene su versión como conferencia, taller o formación para equipos, dirigida a congresos, jornadas, hospitales y colegios profesionales.
+  figure:
+    alt: Khadija presentando su póster de investigación en un congreso
+    lead: En un congreso internacional
+    caption: presentando un ensayo aleatorizado sobre simulación clínica para enseñar a estudiantes de enfermería a detectar y responder a la violencia de género.
+  evidenceLabel: "Investigación:"
+  linkLabel: Ver el estudio
+  lines:
+    - area: Cuidados intensivos
+      title: Comunicación con el paciente crítico en la UCI
+      description: Herramientas para entender y acompañar al paciente que no puede hablar, aplicables por enfermería durante el turno.
+      evidence: CONECTEM, intervención comunicativa evaluada en dos UCI de un hospital terciario para reducir dolor, ansiedad y síntomas de estrés postraumático.
+      href: "#"
+    - area: Salud mental
+      title: Relación terapéutica y coerción en unidades de agudos
+      description: El papel de la relación enfermera-paciente en la recuperación y en la reducción de medidas coercitivas durante el ingreso.
+      evidence: Estudio nacional sobre la calidad de los cuidados percibida y la coerción vivida por pacientes ingresados en salud mental en España.
+      href: "#"
+    - area: Jóvenes y violencia
+      title: "Violencia en parejas jóvenes: detección desde enfermería"
+      description: Señales de alerta, cómo preguntar sin juzgar y cómo acompañar hacia los recursos adecuados.
+      evidence: Estudio cualitativo con expertas y enfermeras sobre intervenciones y estrategias clínicas frente a la violencia en el noviazgo.
+      href: "#"
+  formats: "Formatos: conferencia, taller práctico, formación para equipos y mesa redonda."
+
+contacto:
+  title: Contacto
+  intro: Para charlas, formación, colaboraciones de investigación o medios. Indica la fecha, el público y qué necesitáis.
+  email: "[contacto@dominio-por-confirmar]"
+  photoAlt: Khadija El Abidi
+  form:
+    name: Nombre
+    org: Organización
+    type: Tipo de actividad
+    types:
+      - Conferencia
+      - Taller
+      - Formación para equipos
+      - Medios / prensa
+      - Colaboración de investigación
+    date: Fecha aproximada
+    message: Mensaje
+    submit: Enviar
+
+footer:
+  help: "Si tú o alguien cercano vive violencia en la pareja: **016**, gratuito, confidencial y no deja rastro en la factura."
+  legal: Aviso legal
+  privacy: Privacidad

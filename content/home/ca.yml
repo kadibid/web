@@ -9,10 +9,6 @@ nav:
   premios: Premis
   investigacion: Recerca i xerrades
   contacto: Contacte
-  otherLang:
-    short: ES
-    label: Castellano
-    href: /
 
 hero:
   name: Khadija El Abidi

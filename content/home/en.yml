@@ -1,0 +1,115 @@
+lang: en
+
+seo:
+  title: Khadija El Abidi · Nurse, researcher and lecturer
+  description: Nurse, researcher and lecturer at the Faculty of Nursing of the University of Barcelona. Talks and training on communication with critically ill patients and mental health.
+
+nav:
+  perfil: Profile
+  premios: Awards
+  investigacion: Research and talks
+  contacto: Contact
+
+hero:
+  name: Khadija El Abidi
+  role: Nurse, researcher and lecturer at the Faculty of Nursing of the University of Barcelona.
+  summary: PhD in Nursing. She researches communication with critically ill patients in the ICU and the therapeutic relationship in mental health. She gives talks and training for conferences, hospitals and nursing teams.
+  ctaPrimary: Get in touch about talks or training
+  ctaSecondary: See full profile
+  photoAlt: Portrait of Khadija El Abidi in the cloister of the University of Barcelona
+  credentials:
+    - RN, MSc, PhD
+    - Lecturer (Professora Lectora) · University of Barcelona
+    - NURSEARCH research group
+    - Best Doctoral Thesis in Nursing Award · UB-COIB Chair
+
+perfil:
+  title: Profile
+  paragraphs:
+    - Khadija began her career as a clinical nurse. Her work with patients who could not express themselves raised the question that has guided her master’s, her PhD and her research ever since, how to improve communication between nurses and the most vulnerable people.
+    - Today she is a Lecturer (Professora Lectora) at the Faculty of Nursing of the University of Barcelona, a researcher in the NURSEARCH group and a teacher of future nurses. She publishes in international scientific journals and works with clinical teams and professional nursing associations.
+  facts:
+    - label: Education
+      value: Mental Health Nurse Specialist · Bachelor’s degree in Nursing · Master’s [to be confirmed] · PhD [programme and year, to be confirmed]
+    - label: Teaching
+      value: Lecturer (Professora Lectora), Faculty of Nursing, University of Barcelona. Department of Public Health, Mental Health and Maternal and Child Health Nursing
+    - label: Research
+      value: "NURSEARCH group: mental health, psychosocial care and complex care"
+    - label: Publications
+      value: Articles in journals such as the Journal of Clinical Nursing [full list on ORCID]
+    - label: Recognition
+      value: Best Doctoral Thesis in Nursing Award, UB-COIB Chair, among other awards
+    - label: Languages
+      value: "[Spanish, Catalan, English… to be confirmed]"
+  links:
+    - label: LinkedIn
+      href: https://www.linkedin.com/in/khadijaelabidi/
+    - label: ORCID
+      href: "#"
+    - label: Google Scholar
+      href: "#"
+
+premios:
+  title: Awards and recognition
+  subtitle: Most recent first.
+  items:
+    - year: "[Year]"
+      title: Best Doctoral Thesis in Nursing Award
+      org: UB-COIB Chair
+      description: Awarded for her doctoral thesis [title to be confirmed], on communication and care for vulnerable patients.
+    - year: "[Year]"
+      title: "[Award name]"
+      org: "[Organisation or conference]"
+      description: "[Awarded work, in one line]"
+    - year: "[Year]"
+      title: "[Award name]"
+      org: "[Organisation or conference]"
+      description: "[Awarded work, in one line]"
+  more:
+    label: See more awards
+    text: "[Grants, honourable mentions and conference presentation awards]"
+
+investigacion:
+  title: Research
+  intro: Each line of research is also available as a lecture, workshop or team training, for conferences, study days, hospitals and professional associations.
+  figure:
+    alt: Khadija presenting her research poster at a conference
+    lead: At an international conference
+    caption: presenting a randomised trial on clinical simulation in the education of nursing students.
+  evidenceLabel: "Research:"
+  linkLabel: See the study
+  lines:
+    - area: Intensive care
+      title: Communication with critically ill patients in the ICU
+      description: Tools that nurses can use during their shift to understand and support patients who cannot speak.
+      evidence: CONECTEM, a communication intervention evaluated in two ICUs of a tertiary hospital to reduce pain, anxiety and post-traumatic stress symptoms.
+      href: "#"
+    - area: Mental health
+      title: Therapeutic relationship and coercion in acute units
+      description: The role of the nurse–patient relationship in recovery and in reducing coercive measures during admission.
+      evidence: A national study of perceived quality of care and experienced coercion among patients admitted to mental health units in Spain.
+      href: "#"
+  formats: "Formats: lecture, hands-on workshop, team training and panel discussion."
+
+contacto:
+  title: Contact
+  intro: For talks, training, research collaborations or media enquiries. Tell me the date, the audience and what you need.
+  email: "[contact@domain-to-be-confirmed]"
+  photoAlt: Khadija El Abidi
+  form:
+    name: Name
+    org: Organisation
+    type: Type of activity
+    types:
+      - Lecture
+      - Workshop
+      - Team training
+      - Media / press
+      - Research collaboration
+    date: Approximate date
+    message: Message
+    submit: Send
+
+footer:
+  legal: Legal notice
+  privacy: Privacy

@@ -2,6 +2,9 @@
 // Selector para comparar las variantes de diseño. Solo aparece en /sutil, /editorial y /atrevido.
 defineProps<{ current: string }>()
 
+// Mantiene el idioma actual: desde /ca/sutil, «Editorial» lleva a /ca/editorial.
+const localePath = useLocalePath()
+
 const items = [
   { key: '', label: 'Actual' },
   { key: 'sutil', label: 'Sutil' },
@@ -15,7 +18,7 @@ const items = [
     <a
       v-for="i in items"
       :key="i.key"
-      :href="i.key ? `/${i.key}/` : '/'"
+      :href="localePath(i.key ? `/${i.key}` : '/')"
       :aria-current="i.key === current ? 'page' : undefined"
     >{{ i.label }}</a>
   </nav>

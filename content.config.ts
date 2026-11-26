@@ -4,7 +4,7 @@ const link = z.object({ label: z.string(), href: z.string() })
 
 export default defineContentConfig({
   collections: {
-    // One YAML file per language: content/home/es.yml, content/home/ca.yml
+    // One YAML file per language (same codes as the i18n locales): content/home/es.yml, ca.yml, en.yml
     home: defineCollection({
       type: 'data',
       source: 'home/*.yml',
@@ -15,8 +15,7 @@ export default defineContentConfig({
           perfil: z.string(),
           premios: z.string(),
           investigacion: z.string(),
-          contacto: z.string(),
-          otherLang: z.object({ short: z.string(), label: z.string(), href: z.string() })
+          contacto: z.string()
         }),
         hero: z.object({
           name: z.string(),

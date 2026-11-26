@@ -5,11 +5,15 @@ defineProps<{
     premios: string
     investigacion: string
     contacto: string
-    otherLang: { short: string, label: string, href: string }
   }
 }>()
 
-// Below 820px the section links fold into a menu (see .topbar in main.css).
+// Selector de idioma: un enlace por idioma configurado en @nuxtjs/i18n,
+// que lleva a la misma página en ese idioma.
+const { t, locale, locales } = useI18n()
+const switchLocalePath = useSwitchLocalePath()
+
+// Below 900px the section links fold into a menu (see .topbar in main.css).
 const open = ref(false)
 const toggle = ref<HTMLButtonElement | null>(null)
 
@@ -23,7 +27,7 @@ function close(returnFocus = false) {
 let wide: MediaQueryList | undefined
 const onWide = (e: MediaQueryListEvent) => { if (e.matches) open.value = false }
 onMounted(() => {
-  wide = window.matchMedia('(min-width: 820px)')
+  wide = window.matchMedia('(min-width: 900px)')
   wide.addEventListener('change', onWide)
 })
 onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
@@ -51,7 +55,7 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
         @click="open = !open"
       >
         <span class="topbar__toggle-icon" aria-hidden="true" />
-        Menú
+        {{ t('menu') }}
       </button>
       <nav id="topbar-nav" class="topbar__nav" @click="close()">
         <a href="#perfil">{{ nav.perfil }}</a>
@@ -59,9 +63,18 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
         <a href="#investigacion">{{ nav.investigacion }}</a>
         <a href="#contacto" class="btn btn--dark">{{ nav.contacto }}</a>
       </nav>
-      <NuxtLink :to="nav.otherLang.href" class="topbar__lang" :aria-label="nav.otherLang.label">
-        {{ nav.otherLang.short }}
-      </NuxtLink>
+      <nav class="topbar__langs" :aria-label="t('language')">
+        <NuxtLink
+          v-for="l in locales"
+          :key="l.code"
+          :to="switchLocalePath(l.code)"
+          :lang="l.code"
+          :hreflang="l.language"
+          :aria-label="l.name"
+          :aria-current="l.code === locale ? 'true' : undefined"
+          @click="close()"
+        >{{ l.code.toUpperCase() }}</NuxtLink>
+      </nav>
     </div>
   </header>
 </template>

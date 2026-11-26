@@ -9,10 +9,6 @@ nav:
   premios: Premios
   investigacion: Investigación y charlas
   contacto: Contacto
-  otherLang:
-    short: CA
-    label: Català
-    href: /ca
 
 hero:
   name: Khadija El Abidi

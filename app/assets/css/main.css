@@ -45,13 +45,21 @@ p { margin: 0; }
 .btn--dark:hover { background: var(--leaf); color: var(--white); }
 :focus-visible { outline: 3px solid #f4a98a; outline-offset: 2px; }
 
-/* Barra superior: en móvil, firma + idioma + menú plegable; desde 820px, enlaces en línea */
+/* Barra superior: en móvil, firma + idiomas + menú plegable; desde 900px, enlaces en línea */
 .topbar { position: sticky; top: 0; z-index: 20; padding: 8px var(--gutter); background: rgba(230, 242, 234, 0.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--sage); }
 .topbar--open { background: var(--mint); }
 .topbar__inner { max-width: var(--wrap); margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
 .topbar__logo { display: flex; align-items: center; min-height: 44px; margin-right: auto; }
 .topbar__logo img { display: block; height: clamp(36px, 11vw, 46px); width: auto; }
-.topbar__lang { order: 1; display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--leaf); font-weight: 600; text-decoration: none; }
+/* Idiomas: en móviles estrechos van dentro del menú plegable; desde 480px, siempre a la vista. */
+.topbar__langs { order: 4; flex-basis: 100%; display: none; padding: 0 0 12px; font-weight: 600; }
+.topbar--open .topbar__langs { display: flex; }
+.topbar__langs a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--leaf); text-decoration: none; }
+.topbar__langs a:hover { color: var(--pine); }
+.topbar__langs a[aria-current] { color: var(--pine); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+@media (min-width: 480px) {
+  .topbar__langs { order: 1; flex-basis: auto; display: flex; padding: 0; }
+}
 .topbar__toggle { order: 2; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 0 0 12px; font: inherit; font-size: 16px; font-weight: 600; color: var(--pine); background: none; border: 0; cursor: pointer; }
 .topbar__toggle-icon { position: relative; width: 20px; height: 12px; }
 .topbar__toggle-icon::before, .topbar__toggle-icon::after { content: ''; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
@@ -64,13 +72,14 @@ p { margin: 0; }
 .topbar__nav a { display: flex; align-items: center; min-height: 52px; text-decoration: none; border-top: 1px solid var(--sage); }
 .topbar__nav .btn { justify-content: center; margin-top: 12px; border-top: 0; }
 
-@media (min-width: 820px) {
+@media (min-width: 900px) {
   .topbar__inner { gap: 4px 26px; }
   .topbar__toggle { display: none; }
   .topbar__nav { order: 1; flex-basis: auto; display: flex; flex-direction: row; align-items: center; gap: 0 26px; padding: 0; font-size: 16px; }
   .topbar__nav a { display: inline-flex; min-height: 44px; border-top: 0; }
   .topbar__nav .btn { margin-top: 0; padding: 10px 18px; }
-  .topbar__lang { order: 2; min-width: 0; padding-left: 18px; border-left: 1px solid var(--sage); }
+  .topbar__langs { order: 2; padding-left: 10px; border-left: 1px solid var(--sage); }
+  .topbar__langs a { min-width: 36px; }
 }
 
 /* Portada. La foto es un retrato 3:4 y su caja nunca es mucho más ancha que alta,

@@ -19,7 +19,7 @@ html[data-variant] p { text-wrap: pretty; }
 html[data-variant] a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: color 0.16s ease-out; }
 html[data-variant] .btn { transition: background-color 0.2s ease-out, color 0.2s ease-out; }
 html[data-variant] :focus-visible { outline-offset: 3px; }
-@media (min-width: 820px) {
+@media (min-width: 900px) {
   html[data-variant] .topbar__nav a:not(.btn) { background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.85em) / 0 1px no-repeat; transition: background-size 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.16s; }
   html[data-variant] .topbar__nav a:not(.btn):hover { background-size: 100% 1px; }
 }
@@ -194,11 +194,10 @@ html[data-variant] .sheet :is(input, select, textarea):focus-visible { outline: 
 [data-variant='atrevido'] #contacto .two-col { align-items: end; }
 [data-variant='atrevido'] #contacto .h2 { font-size: clamp(60px, 7.6vw, 116px); }
 
-/* Un único movimiento: el nombre se descubre de izquierda a derecha y la foto se asienta. */
+/* Un único movimiento: la foto se asienta y el nombre sube, igual que en la editorial (ed-rise). */
 @media (prefers-reduced-motion: no-preference) {
   [data-variant='atrevido'] .hero__photo img { animation: at-settle 1.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
-  [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { animation: at-wipe 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
-  [data-variant='atrevido'] .hero__last { animation-delay: 0.28s; }
+  [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { animation: ed-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+  [data-variant='atrevido'] .hero__last { animation-delay: 0.3s; }
 }
 @keyframes at-settle { from { opacity: 0.4; transform: scale(1.1); } to { opacity: 1; transform: none; } }
-@keyframes at-wipe { from { clip-path: inset(-20% 100% -30% 0); } to { clip-path: inset(-20% -10% -30% 0); } }

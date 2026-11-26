@@ -1,28 +1,40 @@
 <script setup lang="ts">
-const props = defineProps<{ lang: 'es' | 'ca', variant?: string }>()
+const props = defineProps<{ variant?: string }>()
 
-const { data: page } = await useAsyncData(`home-${props.lang}`, () =>
-  queryCollection('home').where('stem', '=', `home/${props.lang}`).first()
+// El idioma lo decide @nuxtjs/i18n según la ruta (/, /ca, /en) y se usa
+// para cargar content/home/<idioma>.yml. La clave depende del idioma, así que
+// al cambiar de idioma sin recargar se vuelve a pedir el contenido.
+const { locale } = useI18n()
+const { data: page } = await useAsyncData(
+  () => `home-${locale.value}`,
+  () => queryCollection('home').where('stem', '=', `home/${locale.value}`).first()
 )
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 
+// lang, dir, hreflang y og:locale los genera i18n.
 // Las variantes de diseño se activan con html[data-variant] y no se indexan.
-useHead({ htmlAttrs: props.variant ? { 'lang': props.lang, 'data-variant': props.variant } : { lang: props.lang } })
+const i18nHead = useLocaleHead()
+useHead(() => ({
+  htmlAttrs: { ...i18nHead.value.htmlAttrs, ...(props.variant ? { 'data-variant': props.variant } : {}) },
+  link: i18nHead.value.link,
+  meta: i18nHead.value.meta
+}))
 if (props.variant) useSeoMeta({ robots: 'noindex, nofollow' })
 
-// En desarrollo, la portada actual (/) también muestra el selector para comparar.
-// En la web generada (pnpm generate) no aparece en / ni en /ca.
-const compareOnBase = import.meta.dev && props.lang === 'es'
 useSeoMeta({
-  title: page.value.seo.title,
-  description: page.value.seo.description,
-  ogTitle: page.value.seo.title,
-  ogDescription: page.value.seo.description,
+  title: () => page.value?.seo.title,
+  description: () => page.value?.seo.description,
+  ogTitle: () => page.value?.seo.title,
+  ogDescription: () => page.value?.seo.description,
   ogImage: '/images/portada.jpg'
 })
+
+// En desarrollo, la portada actual también muestra el selector de variantes para comparar.
+// En la web generada (pnpm generate) solo aparece en las páginas de variantes.
+const compareOnBase = import.meta.dev
 </script>
 
 <template>

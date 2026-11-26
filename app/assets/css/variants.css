@@ -125,7 +125,7 @@ html[data-variant] .sheet :is(input, select, textarea):focus-visible { outline: 
 [data-variant='atrevido'] .hero__text { max-width: none; gap: 24px; }
 [data-variant='atrevido'] .hero__name { position: relative; font-size: clamp(64px, 25cqi, 230px); line-height: 0.84; letter-spacing: -0.03em; }
 [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { display: block; white-space: nowrap; }
-[data-variant='atrevido'] .hero__last { font-style: italic; }
+[data-variant='atrevido'] .hero__last { font-style: italic; padding-left: 0.42em; }
 [data-variant='atrevido'] .hero__role { max-width: 26em; color: var(--white); }
 [data-variant='atrevido'] .hero__summary { color: var(--sage); }
 [data-variant='atrevido'] .hero a { color: var(--mint); }
@@ -139,12 +139,8 @@ html[data-variant] .sheet :is(input, select, textarea):focus-visible { outline: 
   [data-variant='atrevido'] .hero__content { margin-top: 0; padding-right: 0; }
   [data-variant='atrevido'] .hero__text { max-width: 640px; }
   [data-variant='atrevido'] .hero__role, [data-variant='atrevido'] .hero__summary { max-width: min(30em, 100%); }
-}
-/* En ventanas anchas, el nombre va en una sola línea, se sale de su columna y entra en la foto
-   (por encima de la cabeza). En tablet se queda en dos líneas dentro de su columna. */
-@media (min-width: 1100px) {
-  [data-variant='atrevido'] .hero__name { width: max-content; white-space: nowrap; font-size: clamp(72px, 12.2vw, 216px); line-height: 0.9; }
-  [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { display: inline; }
+  /* Nombre en dos líneas, como en la editorial, pero a mayor escala. */
+  [data-variant='atrevido'] .hero__name { width: max-content; font-size: clamp(64px, 12.6vw, 220px); }
 }
 
 /* Perfil: entradilla grande a lo ancho y datos en rejilla. */

@@ -26,6 +26,11 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 - Sin sección de divulgación por ahora (se añadirá más adelante).
 - Responsive (todo en `app/assets/css/main.css`, sin Tailwind): la foto de portada es un retrato 3:4 y su caja nunca debe ser mucho más ancha que alta, para que se vea de la cabeza al torso y no solo la cara. Portada apilada en móvil y en dos columnas desde 740px; menú plegable por debajo de 820px.
 
+## Variantes de diseño (en revisión)
+
+- `/sutil/`, `/editorial/` y `/atrevido/` (`app/pages/[variant].vue`) muestran la portada en castellano con otra capa visual, definida en `app/assets/css/variants.css` bajo `html[data-variant=…]`. `/` y `/ca` no cambian. Las variantes llevan `noindex` y un selector flotante (`VariantSwitcher.vue`) para compararlas.
+- Cuando Khadija elija una, pasar sus reglas a `main.css` y borrar la ruta, el selector y `variants.css`.
+
 ## Pendiente
 
 - Completar datos entre corchetes (premios, formación, idiomas, email/dominio).

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{
+const props = defineProps<{
   hero: {
     name: string
     role: string
@@ -10,6 +10,13 @@ defineProps<{
     credentials: string[]
   }
 }>()
+
+// Nombre y apellidos en piezas separadas: en la portada actual van en una línea;
+// algunas variantes los parten en dos.
+const name = computed(() => {
+  const [first = '', ...rest] = props.hero.name.split(' ')
+  return { first, rest: rest.join(' ') }
+})
 </script>
 
 <template>
@@ -31,7 +38,7 @@ defineProps<{
       </div>
       <div class="hero__content">
         <div class="hero__text">
-          <h1 class="hero__name">{{ hero.name }}</h1>
+          <h1 class="hero__name"><span class="hero__first">{{ name.first }}</span> <span class="hero__last">{{ name.rest }}</span></h1>
           <p class="hero__role">{{ hero.role }}</p>
           <p class="hero__summary">{{ hero.summary }}</p>
           <div class="hero__actions">

@@ -1,0 +1,208 @@
+/* =====================================================================
+   Variantes de diseño en revisión: /sutil, /editorial y /atrevido.
+   Todo va bajo html[data-variant=…]: la portada (/) y /ca no cambian.
+   Misma paleta, mismas tipografías y mismos textos en las tres.
+   ===================================================================== */
+
+/* ---------- Selector de variantes (herramienta de revisión, no forma parte del diseño) ---------- */
+.variants { position: fixed; left: 50%; bottom: 14px; z-index: 40; transform: translateX(-50%); display: flex; gap: 2px; padding: 4px; max-width: calc(100vw - 24px); overflow-x: auto; background: rgba(18, 58, 47, 0.94); border-radius: 999px; box-shadow: 0 10px 28px -10px rgba(6, 24, 19, 0.6); font: 600 13px/1 var(--sans); }
+.variants a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; color: var(--mist); text-decoration: none; white-space: nowrap; }
+.variants a:hover { color: var(--white); }
+.variants a[aria-current='page'] { background: var(--mint); color: var(--pine); }
+
+/* ---------- Común a las tres: lo que el navegador dibuja por defecto ---------- */
+html[data-variant] { scrollbar-color: var(--leaf) var(--mint); accent-color: var(--leaf); }
+html[data-variant] body { caret-color: var(--leaf); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+html[data-variant] ::selection { background: var(--sage); color: var(--pine); }
+html[data-variant] :is(.band--pine, .band--forest, .footer) ::selection { background: var(--mint); color: var(--pine); }
+html[data-variant] p { text-wrap: pretty; }
+html[data-variant] a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: color 0.16s ease-out; }
+html[data-variant] .btn { transition: background-color 0.2s ease-out, color 0.2s ease-out; }
+html[data-variant] :focus-visible { outline-offset: 3px; }
+@media (min-width: 820px) {
+  html[data-variant] .topbar__nav a:not(.btn) { background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.85em) / 0 1px no-repeat; transition: background-size 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.16s; }
+  html[data-variant] .topbar__nav a:not(.btn):hover { background-size: 100% 1px; }
+}
+/* Formulario: sombra real en lugar del bloque desplazado, y foco visible en cada campo. */
+html[data-variant] .sheet { border: 0; box-shadow: 0 1px 2px rgba(6, 24, 19, 0.3), 0 32px 64px -28px rgba(6, 24, 19, 0.7); }
+html[data-variant] .sheet label { transition: background-color 0.16s ease-out, box-shadow 0.16s ease-out; }
+html[data-variant] .sheet label:focus-within { background: var(--paper); box-shadow: inset 0 -2px 0 var(--leaf); }
+html[data-variant] .sheet :is(input, select, textarea):focus-visible { outline: none; }
+
+/* =====================================================================
+   1 · SUTIL — el mismo diseño, mejor afinado
+   ===================================================================== */
+[data-variant='sutil'] .band { padding-block: clamp(64px, 9vw, 112px); }
+[data-variant='sutil'] .h2 { font-size: clamp(44px, 5.4vw, 72px); letter-spacing: -0.012em; }
+[data-variant='sutil'] .section-head { margin-bottom: 40px; }
+[data-variant='sutil'] .hero__name { letter-spacing: -0.022em; }
+[data-variant='sutil'] .hero__role { color: var(--forest); }
+[data-variant='sutil'] .hero__credentials { font-size: 14px; letter-spacing: 0.01em; padding-block: 20px; }
+[data-variant='sutil'] .facts dt, [data-variant='sutil'] .facts dd { padding-block: 18px; }
+[data-variant='sutil'] .facts dt { font-weight: 500; }
+[data-variant='sutil'] .award { padding-block: 28px; }
+[data-variant='sutil'] .award__year { font-variant-numeric: tabular-nums; }
+[data-variant='sutil'] .feature figcaption strong { font-weight: 400; font-style: italic; color: var(--sage); }
+[data-variant='sutil'] .line { padding-block: 34px; }
+[data-variant='sutil'] .line__title { font-size: 34px; letter-spacing: -0.01em; }
+[data-variant='sutil'] .line__evidence { background: var(--mint); }
+[data-variant='sutil'] .avatar { border-width: 2px; border-color: var(--sage); }
+@media (min-width: 960px) {
+  [data-variant='sutil'] .hero__credentials { gap: 8px 0; }
+  [data-variant='sutil'] .hero__credentials li + li::before { content: ''; display: inline-block; width: 1px; height: 1.1em; margin: 0 22px; vertical-align: -0.2em; background: rgba(156, 196, 171, 0.45); }
+}
+
+/* =====================================================================
+   2 · EDITORIAL — misma estructura, tipografía a tamaño de revista
+   ===================================================================== */
+[data-variant='editorial'] .band { padding-block: clamp(72px, 10vw, 136px); }
+[data-variant='editorial'] .h2 { font-size: clamp(56px, 8.4vw, 124px); line-height: 0.9; letter-spacing: -0.022em; }
+[data-variant='editorial'] .section-head { margin-bottom: clamp(36px, 4vw, 56px); }
+
+/* Portada: nombre en dos líneas, apellidos en cursiva y sangrados. */
+[data-variant='editorial'] .hero__text { max-width: 700px; gap: 26px; }
+[data-variant='editorial'] .hero__name { font-size: clamp(60px, 22cqi, 156px); line-height: 0.86; letter-spacing: -0.028em; }
+[data-variant='editorial'] .hero__first, [data-variant='editorial'] .hero__last { display: block; white-space: nowrap; }
+[data-variant='editorial'] .hero__last { font-style: italic; padding-left: 0.42em; }
+[data-variant='editorial'] .hero__role { font: 400 clamp(24px, 2.5vw, 30px)/1.2 var(--serif); max-width: 22em; }
+[data-variant='editorial'] .hero__credentials { font-size: 14px; letter-spacing: 0.01em; padding-block: 20px; }
+@media (min-width: 960px) {
+  [data-variant='editorial'] .hero__credentials { gap: 8px 0; }
+  [data-variant='editorial'] .hero__credentials li + li::before { content: ''; display: inline-block; width: 1px; height: 1.1em; margin: 0 22px; vertical-align: -0.2em; background: rgba(156, 196, 171, 0.45); }
+}
+
+/* Perfil: el primer párrafo como entradilla. */
+[data-variant='editorial'] #perfil .stack { gap: 22px; }
+[data-variant='editorial'] #perfil .h2 { margin-bottom: 14px; }
+[data-variant='editorial'] .perfil__lead { font: 400 clamp(26px, 2.5vw, 34px)/1.22 var(--serif); max-width: 21em; }
+[data-variant='editorial'] .facts { border-top-width: 1px; }
+[data-variant='editorial'] .facts dt, [data-variant='editorial'] .facts dd { padding-block: 18px 20px; }
+[data-variant='editorial'] .facts dt { font: italic 400 22px/1.25 var(--serif); color: var(--leaf); }
+
+/* Premios: el premio de la tesis, destacado. */
+[data-variant='editorial'] .award:first-of-type { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 36px 0 48px; }
+[data-variant='editorial'] .award:first-of-type .award__year { font-size: 24px; }
+[data-variant='editorial'] .award:first-of-type .award__body { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+[data-variant='editorial'] .award:first-of-type .award__title { font-size: clamp(40px, 5.4vw, 80px); line-height: 0.96; letter-spacing: -0.018em; max-width: 13em; }
+[data-variant='editorial'] .award:first-of-type .award__org { margin-top: 10px; font: italic 400 24px/1.2 var(--serif); }
+[data-variant='editorial'] .award:first-of-type p { max-width: 34em; font-size: 19px; color: var(--mist); }
+[data-variant='editorial'] .award__title { font-size: 28px; }
+
+/* Investigación: el área pasa a subtítulo en cursiva, debajo del título. */
+[data-variant='editorial'] .feature figcaption { font-size: clamp(28px, 2.9vw, 42px); line-height: 1.12; }
+[data-variant='editorial'] .feature figcaption strong { font-weight: 400; font-style: italic; color: var(--sage); }
+[data-variant='editorial'] .line { padding-block: 40px; }
+[data-variant='editorial'] .line__head { gap: 10px; }
+[data-variant='editorial'] .line__area { order: 2; font: italic 400 21px/1.2 var(--serif); color: var(--leaf); }
+[data-variant='editorial'] .line__title { font-size: clamp(32px, 3.1vw, 44px); line-height: 1.02; letter-spacing: -0.012em; }
+[data-variant='editorial'] .line__evidence { padding: 16px 0 0; background: none; border-top: 1px solid var(--sage); }
+
+/* Contacto */
+[data-variant='editorial'] #contacto .h2 { font-size: clamp(56px, 7.4vw, 112px); }
+
+/* Un único movimiento: la foto se descubre y el nombre sube al cargar. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-variant='editorial'] .hero__photo img { animation: ed-reveal 1.5s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  [data-variant='editorial'] .hero__first, [data-variant='editorial'] .hero__last { animation: ed-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+  [data-variant='editorial'] .hero__last { animation-delay: 0.3s; }
+}
+@keyframes ed-reveal { from { clip-path: inset(0 0 100% 0); transform: scale(1.06); } to { clip-path: inset(0); transform: none; } }
+@keyframes ed-rise { from { opacity: 0; transform: translateY(0.3em); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+
+/* =====================================================================
+   3 · ATREVIDO — composición nueva: portada oscura, ritmo fuerte claro/oscuro
+   ===================================================================== */
+[data-variant='atrevido'] .band { padding-block: clamp(80px, 11vw, 156px); }
+[data-variant='atrevido'] .h2 { font-size: clamp(60px, 10vw, 152px); line-height: 0.86; letter-spacing: -0.028em; }
+[data-variant='atrevido'] .section-head { margin-bottom: clamp(40px, 5vw, 72px); }
+
+/* Portada oscura: nombre enorme en menta que invade la foto. */
+[data-variant='atrevido'] .hero { background: var(--pine); color: var(--mint); }
+[data-variant='atrevido'] .hero ::selection { background: var(--mint); color: var(--pine); }
+[data-variant='atrevido'] .hero__photo { background: var(--forest); }
+[data-variant='atrevido'] .hero__fade { background: linear-gradient(to top, var(--pine) 0%, rgba(18, 58, 47, 0.7) 18%, rgba(18, 58, 47, 0) 46%); }
+[data-variant='atrevido'] .hero__content { margin-top: -26vw; z-index: 2; }
+[data-variant='atrevido'] .hero__text { max-width: none; gap: 24px; }
+[data-variant='atrevido'] .hero__name { position: relative; font-size: clamp(64px, 25cqi, 230px); line-height: 0.84; letter-spacing: -0.03em; }
+[data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { display: block; white-space: nowrap; }
+[data-variant='atrevido'] .hero__last { font-style: italic; }
+[data-variant='atrevido'] .hero__role { max-width: 26em; color: var(--white); }
+[data-variant='atrevido'] .hero__summary { color: var(--sage); }
+[data-variant='atrevido'] .hero a { color: var(--mint); }
+[data-variant='atrevido'] .hero a:hover { color: var(--white); }
+[data-variant='atrevido'] .hero .btn--dark { background: var(--mint); color: var(--pine); }
+[data-variant='atrevido'] .hero .btn--dark:hover { background: var(--white); color: var(--pine); }
+[data-variant='atrevido'] .hero__credentials { padding-block: 22px; background: none; color: var(--sage); font-size: 14px; border-top: 1px solid rgba(156, 196, 171, 0.28); }
+
+@media (min-width: 740px), (min-width: 600px) and (orientation: landscape) {
+  [data-variant='atrevido'] .hero__fade { background: linear-gradient(to right, var(--pine) 0%, rgba(18, 58, 47, 0.72) 16%, rgba(18, 58, 47, 0) 46%), linear-gradient(to top, var(--pine) 0%, rgba(18, 58, 47, 0) 22%); }
+  [data-variant='atrevido'] .hero__content { margin-top: 0; padding-right: 0; }
+  [data-variant='atrevido'] .hero__text { max-width: 640px; }
+  [data-variant='atrevido'] .hero__role, [data-variant='atrevido'] .hero__summary { max-width: min(30em, 100%); }
+}
+/* En ventanas anchas, el nombre va en una sola línea, se sale de su columna y entra en la foto
+   (por encima de la cabeza). En tablet se queda en dos líneas dentro de su columna. */
+@media (min-width: 1100px) {
+  [data-variant='atrevido'] .hero__name { width: max-content; white-space: nowrap; font-size: clamp(72px, 12.2vw, 216px); line-height: 0.9; }
+  [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { display: inline; }
+}
+
+/* Perfil: entradilla grande a lo ancho y datos en rejilla. */
+[data-variant='atrevido'] #perfil .two-col { grid-template-columns: minmax(0, 1fr); gap: clamp(48px, 6vw, 88px); }
+[data-variant='atrevido'] #perfil .stack { gap: 28px; }
+[data-variant='atrevido'] .perfil__lead { max-width: 24em; font: 400 clamp(28px, 3.5vw, 50px)/1.14 var(--serif); letter-spacing: -0.01em; }
+@media (min-width: 960px) {
+  [data-variant='atrevido'] #perfil .stack { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; }
+  [data-variant='atrevido'] #perfil .stack > * { grid-column: 1 / -1; }
+  [data-variant='atrevido'] #perfil .stack > p:not(.perfil__lead), [data-variant='atrevido'] #perfil .links { grid-column: 6 / -1; }
+}
+[data-variant='atrevido'] .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 32px; border-top: 0; }
+[data-variant='atrevido'] .fact { display: block; padding: 22px 0 30px; border-top: 2px solid var(--pine); }
+[data-variant='atrevido'] .facts dt, [data-variant='atrevido'] .facts dd { padding: 0; border: 0; }
+[data-variant='atrevido'] .facts dt { margin-bottom: 10px; font: italic 400 26px/1.1 var(--serif); color: var(--leaf); }
+
+/* Premios: la tesis como titular. */
+[data-variant='atrevido'] .award:first-of-type { display: block; padding: 44px 0 64px; }
+[data-variant='atrevido'] .award:first-of-type .award__year { margin-bottom: 20px; font-size: 24px; }
+[data-variant='atrevido'] .award:first-of-type .award__body { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+[data-variant='atrevido'] .award:first-of-type .award__title { max-width: 11em; font-size: clamp(46px, 7.2vw, 112px); line-height: 0.92; letter-spacing: -0.024em; }
+[data-variant='atrevido'] .award:first-of-type .award__org { margin-top: 16px; font: italic 400 clamp(22px, 2vw, 28px)/1.2 var(--serif); }
+[data-variant='atrevido'] .award:first-of-type p { max-width: 32em; font-size: 19px; color: var(--mist); }
+@media (min-width: 960px) {
+  [data-variant='atrevido'] .award:first-of-type .award__body { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); align-items: end; }
+}
+[data-variant='atrevido'] .award:not(:first-of-type) .award__title { font-size: 26px; }
+
+/* Investigación: foto y pie a escala de cartel; las dos líneas, en columnas paralelas. */
+[data-variant='atrevido'] #investigacion .wrap { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: clamp(32px, 5vw, 72px); }
+[data-variant='atrevido'] .feature { grid-template-columns: minmax(0, 1fr); margin-bottom: clamp(48px, 6vw, 88px); }
+[data-variant='atrevido'] .feature img { min-height: 0; max-height: none; aspect-ratio: 4 / 5; height: auto; object-position: 30% 30%; }
+[data-variant='atrevido'] .feature figcaption { padding: clamp(28px, 4vw, 64px); font-size: clamp(30px, 3.4vw, 54px); line-height: 1.06; letter-spacing: -0.012em; text-wrap: pretty; }
+[data-variant='atrevido'] .feature figcaption strong { font-weight: 400; font-style: italic; color: var(--sage); }
+[data-variant='atrevido'] .line { display: flex; flex-direction: column; gap: 18px; padding: 32px 0 0; border-top: 2px solid var(--pine); }
+[data-variant='atrevido'] .line:last-of-type { border-bottom: 0; }
+[data-variant='atrevido'] .line + .line { margin-top: 48px; }
+[data-variant='atrevido'] .line__head { gap: 10px; }
+[data-variant='atrevido'] .line__area { order: 2; font: italic 400 22px/1.2 var(--serif); color: var(--leaf); }
+[data-variant='atrevido'] .line__title { font-size: clamp(36px, 3.6vw, 54px); line-height: 0.98; letter-spacing: -0.016em; }
+[data-variant='atrevido'] .line__evidence { margin-top: auto; padding: 20px 22px; background: var(--mint); }
+[data-variant='atrevido'] .formats { margin-top: 40px; }
+@media (min-width: 900px) {
+  [data-variant='atrevido'] #investigacion .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  [data-variant='atrevido'] #investigacion :is(.section-head, .feature, .formats) { grid-column: 1 / -1; }
+  [data-variant='atrevido'] .feature { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  [data-variant='atrevido'] .line + .line { margin-top: 0; }
+}
+
+/* Contacto */
+[data-variant='atrevido'] #contacto .two-col { align-items: end; }
+[data-variant='atrevido'] #contacto .h2 { font-size: clamp(60px, 7.6vw, 116px); }
+
+/* Un único movimiento: el nombre se descubre de izquierda a derecha y la foto se asienta. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-variant='atrevido'] .hero__photo img { animation: at-settle 1.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  [data-variant='atrevido'] .hero__first, [data-variant='atrevido'] .hero__last { animation: at-wipe 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
+  [data-variant='atrevido'] .hero__last { animation-delay: 0.28s; }
+}
+@keyframes at-settle { from { opacity: 0.4; transform: scale(1.1); } to { opacity: 1; transform: none; } }
+@keyframes at-wipe { from { clip-path: inset(-20% 100% -30% 0); } to { clip-path: inset(-20% -10% -30% 0); } }

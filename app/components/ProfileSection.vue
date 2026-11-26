@@ -14,16 +14,16 @@ defineProps<{
     <div class="wrap two-col">
       <div class="stack">
         <h2 class="h2">{{ perfil.title }}</h2>
-        <p v-for="(p, i) in perfil.paragraphs" :key="i" class="measure">{{ p }}</p>
+        <p v-for="(p, i) in perfil.paragraphs" :key="i" class="measure" :class="{ perfil__lead: i === 0 }">{{ p }}</p>
         <div class="links">
           <a v-for="l in perfil.links" :key="l.label" :href="l.href" target="_blank" rel="noopener">{{ l.label }}</a>
         </div>
       </div>
       <dl class="facts">
-        <template v-for="f in perfil.facts" :key="f.label">
+        <div v-for="f in perfil.facts" :key="f.label" class="fact">
           <dt>{{ f.label }}</dt>
           <dd>{{ f.value }}</dd>
-        </template>
+        </div>
       </dl>
     </div>
   </section>

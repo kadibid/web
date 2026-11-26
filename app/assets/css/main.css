@@ -112,6 +112,7 @@ p { margin: 0; }
 
 /* Perfil */
 .facts { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0 28px; border-top: 2px solid var(--pine); }
+.fact { display: contents; }
 .facts dt, .facts dd { margin: 0; padding: 16px 0; border-bottom: 1px solid var(--sage); }
 .facts dt { color: var(--leaf); font-weight: 600; }
 @media (max-width: 520px) {

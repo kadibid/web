@@ -68,6 +68,9 @@ premios:
       photo: "/images/premio-tesis.jpg"
       photoAlt: "Khadija El Abidi holding the certificate for the Best Doctoral Thesis in Nursing Award from the UB-COIB Nursing Chair."
       photoPosition: "50% 22%"
+      link:
+        label: "About the thesis"
+        href: "/tesis"
     - year: "2026"
       title: "Best Research Project Award"
       org: "28th Valdecilla National Call for Nursing Research Projects, Santander"
@@ -114,6 +117,9 @@ investigacion:
       description: The role of the nurse–patient relationship in recovery and in reducing coercive measures during admission.
       evidence: A national study of perceived quality of care and experienced coercion among patients admitted to mental health units in Spain.
       href: "#"
+      more:
+        label: "My doctoral thesis on the Reserved Therapeutic Space"
+        href: "/tesis"
 
 contacto:
   title: Contact

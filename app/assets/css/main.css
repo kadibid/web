@@ -338,3 +338,8 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
 @keyframes rise { from { opacity: 0; transform: translateY(0.3em); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Enlaces a la página de la tesis: en la tarjeta del premio y bajo la línea de investigación. */
+.award__link { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; font-weight: 600; color: var(--mint); text-underline-offset: 0.3em; }
+.award__link:hover { color: var(--white); }
+.line__more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; font-weight: 600; text-underline-offset: 0.3em; }

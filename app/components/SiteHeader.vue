@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   name: string
   nav: {
     perfil: string
@@ -7,7 +7,18 @@ const props = defineProps<{
     investigacion: string
     contacto: string
   }
-}>()
+  // false en las demás páginas (la de la tesis): el nombre se ve siempre y lleva a la portada,
+  // y los enlaces de secciones van a la portada (/#perfil…) en lugar de a anclas de esta página.
+  home?: boolean
+}>(), { home: true })
+
+const localePath = useLocalePath()
+const router = useRouter()
+// Destino de cada enlace de sección: el ancla en la portada, o la portada + ancla desde otra
+// página. Son enlaces normales (no NuxtLink) para que el navegador baje al ancla respetando
+// scroll-padding-top (la barra fija); router.resolve añade la ruta base de GitHub Pages.
+const homeHref = computed(() => router.resolve(localePath('/')).href)
+const to = (id: string) => props.home ? `#${id}` : `${homeHref.value}#${id}`
 
 // Mismas piezas que el título de la portada (HeroSection), para animar cada palabra.
 const nameParts = computed(() => {
@@ -50,11 +61,11 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
 </script>
 
 <template>
-  <header class="topbar" :class="{ 'topbar--open': open }" @keydown.esc="close(true)">
+  <header class="topbar" :class="{ 'topbar--open': open, 'topbar--page': !home }" @keydown.esc="close(true)">
     <div class="topbar__inner">
       <!-- El nombre de la barra está oculto en la portada; al bajar, useTitleDock lo trae
            desde el título de la portada (cada palabra por separado). -->
-      <a href="#inicio" class="topbar__logo topbar__name" @click="close()">
+      <a :href="home ? '#inicio' : homeHref" class="topbar__logo topbar__name" @click="close()">
         <span class="topbar__first">{{ nameParts.first }}</span> <span class="topbar__last">{{ nameParts.rest }}</span>
       </a>
       <button
@@ -69,10 +80,10 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
         {{ t('menu') }}
       </button>
       <nav id="topbar-nav" class="topbar__nav" @click="close()">
-        <a href="#perfil">{{ nav.perfil }}</a>
-        <a href="#premios">{{ nav.premios }}</a>
-        <a href="#investigacion">{{ nav.investigacion }}</a>
-        <a href="#contacto" class="btn btn--dark">{{ nav.contacto }}</a>
+        <a :href="to('perfil')">{{ nav.perfil }}</a>
+        <a :href="to('premios')">{{ nav.premios }}</a>
+        <a :href="to('investigacion')">{{ nav.investigacion }}</a>
+        <a :href="to('contacto')" class="btn btn--dark">{{ nav.contacto }}</a>
       </nav>
       <nav class="topbar__langs" :aria-label="t('language')">
         <NuxtLink

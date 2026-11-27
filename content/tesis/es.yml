@@ -1,0 +1,155 @@
+# Página de la tesis (/tesis). Datos sacados de la tesis depositada en la UB:
+# https://hdl.handle.net/2445/218482 (resumen, objetivos, metodología, tablas 7 y 8, conclusiones).
+seo:
+  title: Espacio Terapéutico Reservado · Tesis doctoral de Khadija El Abidi
+  description: "Mi tesis doctoral: un ensayo en 12 unidades de agudos de salud mental de España sobre una intervención enfermera que mejora la relación terapéutica."
+
+back: Khadija El Abidi
+
+hero:
+  kicker: Tesis doctoral · Universitat de Barcelona · 2024
+  title: Espacio Terapéutico Reservado
+  subtitle: "Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España."
+  lead: Mi tesis evalúa si reservar un tiempo de encuentro entre la enfermera y la persona ingresada mejora la relación entre ambas. La defendí en la Universitat de Barcelona en noviembre de 2024.
+  primary:
+    label: Leer la tesis completa
+    href: "https://hdl.handle.net/2445/218482"
+  secondary:
+    label: Resumen en TDX
+    href: "http://hdl.handle.net/10803/693560"
+
+book:
+  series: Tesis doctoral
+  title: Espacio Terapéutico Reservado
+  author: Khadija El Abidi El Ghazouani
+  imprint: Universitat de Barcelona · 2024
+
+figures:
+  - value: "12"
+    label: unidades de agudos de salud mental de toda España
+  - value: "271"
+    label: personas hospitalizadas en el ensayo
+  - value: "58"
+    label: enfermeras participantes
+  - value: "3"
+    label: encuentros, del ingreso al alta
+
+problem:
+  kicker: El punto de partida
+  title: Una relación que se construye con poco tiempo
+  paragraphs:
+    - En una unidad de agudos de salud mental, la relación entre la enfermera y la persona ingresada es uno de los pilares de la recuperación. Pero el tiempo para hablar con calma es escaso, y enfermeras y pacientes no siempre viven esa relación de la misma manera.
+    - Quería saber si un espacio de encuentro protegido, pactado con la persona desde el primer día, podía cambiar eso.
+  quote: Durante los primeros días de ingreso, las enfermeras valoraban la relación terapéutica mejor que las personas a las que atendían.
+  quoteSource: Estudio transversal con 234 personas hospitalizadas y 58 enfermeras
+
+etr:
+  kicker: La intervención
+  title: Qué es el Espacio Terapéutico Reservado
+  intro: Es una intervención enfermera. La enfermera referente reserva un tiempo para hablar con la persona hospitalizada, crear confianza y acordar juntas objetivos y pasos para la recuperación. Se organiza en tres momentos.
+  steps:
+    - when: Entre 24 y 72 horas tras el ingreso
+      title: Encuentro orientador
+      text: Un primer contacto para crear confianza, conocer qué le preocupa más a la persona y pactar los temas de los siguientes encuentros, como las normas de la unidad, sus derechos o cómo está viviendo el ingreso.
+    - when: Durante el ingreso
+      title: Encuentros de seguimiento
+      text: Tantos como la persona necesite. La enfermera la saluda al empezar el turno, se ofrece para hablar y se despide al terminarlo. Se habla de lo que preocupa en ese momento, como la medicación, la duración del ingreso o lo que pasa en la unidad.
+    - when: Justo antes del alta
+      title: Encuentro de despedida
+      text: Para repasar los avances, resolver dudas sobre lo que viene y dar información sobre recursos, continuidad de cuidados y prevención de recaídas.
+  origin: El ETR lo crearon enfermeras de unidades de agudos mediante investigación-acción participativa. Después se extendió a 198 enfermeras de 18 unidades de Cataluña y se validó con personas con experiencia propia en salud mental de las entidades Activament y Obertament.
+
+method:
+  kicker: El estudio
+  title: Cómo lo estudié
+  intro: La tesis forma parte del proyecto multicéntrico RTS_MHNursing_Spain, en 12 unidades de agudos de salud mental de toda España, y se hizo en tres fases.
+  phases:
+    - label: Fase 1
+      title: Protocolo
+      text: Diseño y publicación del protocolo del estudio multicéntrico.
+    - label: Fase 2
+      title: Estudio transversal
+      text: Cómo ven la relación enfermeras y personas hospitalizadas en los primeros días de ingreso, con 234 personas y 58 enfermeras.
+    - label: Fase 3
+      title: Ensayo controlado aleatorizado
+      text: Las unidades se asignaron al azar a aplicar el ETR o a seguir con la atención habitual. Participaron 271 personas hospitalizadas y 58 enfermeras, en 128 parejas con ETR y 143 de control.
+  measure: "La relación se midió al ingreso y antes del alta, desde las dos perspectivas, con la escala Working Alliance Inventory-Short (WAI-S): 12 preguntas sobre el vínculo, el acuerdo en los objetivos y el acuerdo en las tareas, con una puntuación de 12 a 84."
+
+results:
+  kicker: Los resultados
+  title: Qué encontré
+  intro: Los dos grupos mejoraron durante el ingreso, pero con el ETR la mejora fue mayor. En el análisis ajustado por la puntuación al ingreso y otros factores, el ETR fue lo que más explicaba la mejora de la relación, tanto para las personas hospitalizadas como para las enfermeras.
+  chart:
+    title: Relación terapéutica según las personas hospitalizadas
+    caption: Puntuación total de la escala WAI-S (de 12 a 84), media de cada grupo.
+    beforeLabel: Al ingreso
+    afterLabel: Antes del alta
+    groups:
+      - label: Atención habitual
+        before: 52.1
+        after: 57.7
+      - label: Con el ETR
+        before: 62.5
+        after: 70.8
+    note: Las unidades con ETR partían de una puntuación más alta; por eso la comparación se ajustó por la puntuación al ingreso.
+  findings:
+    - title: Mejora desde las dos miradas
+      text: Con el ETR, la relación mejoró más que con la atención habitual, tanto para las personas hospitalizadas como para las enfermeras.
+    - title: Sobre todo, decidir juntos
+      text: Las mayores mejoras se dieron en el acuerdo sobre objetivos y tareas, es decir, en la toma de decisiones compartida.
+    - title: Perspectivas más cercanas
+      text: Se redujo la distancia entre cómo valoran la relación las enfermeras y las personas a las que atienden.
+    - title: También en momentos difíciles
+      text: Las enfermeras percibieron una mejor relación incluso con personas que habían pasado por más contenciones mecánicas. La relación se puede reconstruir.
+
+practice:
+  kicker: Conclusiones
+  title: Lo que cambia en la práctica
+  items:
+    - Reservar desde el primer día un espacio para hablar, porque la relación se juega en los primeros días de ingreso.
+    - Contar con la mirada de la persona atendida al evaluar y planificar los cuidados, no solo con la de la enfermera.
+    - Formar a las enfermeras en comunicación, escucha activa y empatía para aplicar el ETR.
+
+video:
+  kicker: En vídeo
+  title: La tesis en unos minutos
+  text: Un vídeo breve que explica la intervención, cómo se estudió y qué se encontró.
+  placeholder: "[Vídeo en preparación]"
+
+award:
+  kicker: Reconocimiento
+  title: Premio a la mejor tesis doctoral en Enfermería
+  text: Càtedra Infermeria UB-COIB. Me lo entregaron el 2 de octubre de 2026, en la Nit de la Recerca del Col·legi d’Infermeres i Infermers de Barcelona.
+  photo: "/images/premio-tesis.jpg"
+  photoAlt: Khadija El Abidi con el diploma del premio a la mejor tesis doctoral
+  photoPosition: "50% 22%"
+
+details:
+  title: Ficha de la tesis
+  rows:
+    - label: Autora
+      value: Khadija El Abidi El Ghazouani
+    - label: Dirección
+      value: Antonio Rafael Moreno Poyato y Juan Francisco Roldán Merino
+    - label: Tutora
+      value: Maria Teresa Lluch Canut
+    - label: Programa
+      value: Doctorado en Enfermería y Salud, Facultat d’Infermeria, Universitat de Barcelona
+    - label: Defensa
+      value: 29 de noviembre de 2024
+    - label: Financiación
+      value: Instituto de Salud Carlos III (PI21/00605), Col·legi Oficial d’Infermeres i Infermers de Barcelona (PR-487/2021) y fondos FEDER
+  keywordsLabel: Palabras clave
+  keywords:
+    - Espacio terapéutico reservado
+    - Intervención de enfermería
+    - Relación terapéutica
+    - Cuidados centrados en la persona
+    - Ensayo controlado aleatorizado
+  citeLabel: Cómo citarla
+  cite: "El Abidi El Ghazouani, K. (2024). Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España [Tesis doctoral, Universitat de Barcelona]. https://hdl.handle.net/2445/218482"
+  links:
+    - label: Repositorio de la Universitat de Barcelona
+      href: "https://hdl.handle.net/2445/218482"
+    - label: TDX, Tesis Doctorals en Xarxa
+      href: "http://hdl.handle.net/10803/693560"

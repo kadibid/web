@@ -1,0 +1,155 @@
+# Thesis page (/en/tesis). Same structure as es.yml; based on the thesis abstract. Draft
+# translation: pending Khadija's review, like the rest of the English site.
+seo:
+  title: Reserved Therapeutic Space · Doctoral thesis by Khadija El Abidi
+  description: "My doctoral thesis: a trial in 12 acute mental health units in Spain on a nursing intervention that improves the therapeutic relationship."
+
+back: Khadija El Abidi
+
+hero:
+  kicker: Doctoral thesis · University of Barcelona · 2024
+  title: Reserved Therapeutic Space
+  subtitle: "The impact of the “Reserved Therapeutic Space” nursing intervention on the quality of the therapeutic relationship: an intervention study in acute mental health units in Spain. (The thesis is written in Spanish.)"
+  lead: My thesis tests whether setting aside time for the nurse and the hospitalised person to meet improves the relationship between them. I defended it at the University of Barcelona in November 2024.
+  primary:
+    label: Read the full thesis
+    href: "https://hdl.handle.net/2445/218482"
+  secondary:
+    label: Abstract on TDX
+    href: "http://hdl.handle.net/10803/693560"
+
+book:
+  series: Tesis doctoral
+  title: Espacio Terapéutico Reservado
+  author: Khadija El Abidi El Ghazouani
+  imprint: Universitat de Barcelona · 2024
+
+figures:
+  - value: "12"
+    label: acute mental health units across Spain
+  - value: "271"
+    label: hospitalised people in the trial
+  - value: "58"
+    label: participating nurses
+  - value: "3"
+    label: meetings, from admission to discharge
+
+problem:
+  kicker: The starting point
+  title: A relationship built with little time
+  paragraphs:
+    - In an acute mental health unit, the relationship between the nurse and the hospitalised person is one of the pillars of recovery. But there is little time to talk calmly, and nurses and patients do not always experience that relationship in the same way.
+    - I wanted to know whether a protected space for meeting, agreed with the person from the first day, could change that.
+  quote: In the first days after admission, nurses rated the therapeutic relationship more highly than the people they cared for.
+  quoteSource: Cross-sectional study with 234 hospitalised people and 58 nurses
+
+etr:
+  kicker: The intervention
+  title: What the Reserved Therapeutic Space is
+  intro: It is a nursing intervention. The named nurse sets aside time to talk with the hospitalised person, build trust and agree together on goals and steps towards recovery. It is organised in three moments.
+  steps:
+    - when: 24 to 72 hours after admission
+      title: Orientation meeting
+      text: A first contact to build trust, learn what worries the person most and agree on the topics of the next meetings, such as the unit’s rules, their rights or how they are experiencing the admission.
+    - when: During the stay
+      title: Follow-up meetings
+      text: As many as the person needs. The nurse greets them at the start of the shift, offers to talk and says goodbye at the end of it. They talk about whatever is a concern at that moment, such as medication, the length of the stay or what is happening on the unit.
+    - when: Just before discharge
+      title: Farewell meeting
+      text: To review progress, answer questions about what comes next and give information on resources, continuity of care and relapse prevention.
+  origin: The RTS was created by nurses in acute units through participatory action research. It was then extended to 198 nurses in 18 units in Catalonia and validated with people with lived experience of mental health problems from the organisations Activament and Obertament.
+
+method:
+  kicker: The study
+  title: How I studied it
+  intro: The thesis is part of the multicentre project RTS_MHNursing_Spain, in 12 acute mental health units across Spain, and was carried out in three phases.
+  phases:
+    - label: Phase 1
+      title: Protocol
+      text: Design and publication of the multicentre study protocol.
+    - label: Phase 2
+      title: Cross-sectional study
+      text: How nurses and hospitalised people see the relationship in the first days of admission, with 234 people and 58 nurses.
+    - label: Phase 3
+      title: Randomised controlled trial
+      text: Units were randomly assigned to apply the RTS or continue with usual care. 271 hospitalised people and 58 nurses took part, in 128 pairs with the RTS and 143 control pairs.
+  measure: "The relationship was measured at admission and before discharge, from both perspectives, with the Working Alliance Inventory-Short (WAI-S): 12 questions on the bond, agreement on goals and agreement on tasks, scored from 12 to 84."
+
+results:
+  kicker: The results
+  title: What I found
+  intro: Both groups improved during the stay, but the improvement was greater with the RTS. In the analysis adjusted for the admission score and other factors, the RTS was what best explained the improvement in the relationship, for hospitalised people and for nurses alike.
+  chart:
+    title: Therapeutic relationship as rated by hospitalised people
+    caption: Total WAI-S score (12 to 84), mean for each group.
+    beforeLabel: At admission
+    afterLabel: Before discharge
+    groups:
+      - label: Usual care
+        before: 52.1
+        after: 57.7
+      - label: With the RTS
+        before: 62.5
+        after: 70.8
+    note: Units with the RTS started from a higher score, so the comparison was adjusted for the admission score.
+  findings:
+    - title: Better from both sides
+      text: With the RTS, the relationship improved more than with usual care, for hospitalised people and for nurses alike.
+    - title: Above all, deciding together
+      text: The largest improvements were in agreement on goals and tasks, that is, in shared decision-making.
+    - title: Closer perspectives
+      text: The gap between how nurses and the people they care for rate the relationship narrowed.
+    - title: Even in difficult moments
+      text: Nurses perceived a better relationship even with people who had experienced more mechanical restraint. The relationship can be rebuilt.
+
+practice:
+  kicker: Conclusions
+  title: What changes in practice
+  items:
+    - Set aside time to talk from the first day, because the relationship is shaped in the first days of admission.
+    - Include the view of the person cared for when assessing and planning care, not only the nurse’s.
+    - Train nurses in communication, active listening and empathy to apply the RTS.
+
+video:
+  kicker: On video
+  title: The thesis in a few minutes
+  text: A short video explaining the intervention, how it was studied and what was found.
+  placeholder: "[Video in preparation]"
+
+award:
+  kicker: Recognition
+  title: Award for the best doctoral thesis in Nursing
+  text: UB-COIB Nursing Chair. Presented on 2 October 2026 at the Research Night of the Barcelona College of Nurses (COIB).
+  photo: "/images/premio-tesis.jpg"
+  photoAlt: Khadija El Abidi holding the certificate for the best doctoral thesis award
+  photoPosition: "50% 22%"
+
+details:
+  title: About the thesis
+  rows:
+    - label: Author
+      value: Khadija El Abidi El Ghazouani
+    - label: Supervisors
+      value: Antonio Rafael Moreno Poyato and Juan Francisco Roldán Merino
+    - label: Tutor
+      value: Maria Teresa Lluch Canut
+    - label: Programme
+      value: Doctorate in Nursing and Health, Faculty of Nursing, University of Barcelona
+    - label: Defence
+      value: 29 November 2024
+    - label: Funding
+      value: Instituto de Salud Carlos III (PI21/00605), Barcelona College of Nurses (PR-487/2021) and ERDF funds
+  keywordsLabel: Keywords
+  keywords:
+    - Reserved therapeutic space
+    - Nursing intervention
+    - Therapeutic relationship
+    - Person-centred care
+    - Randomised controlled trial
+  citeLabel: How to cite it
+  cite: "El Abidi El Ghazouani, K. (2024). Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España [Doctoral thesis, Universitat de Barcelona]. https://hdl.handle.net/2445/218482"
+  links:
+    - label: University of Barcelona repository
+      href: "https://hdl.handle.net/2445/218482"
+    - label: TDX, Doctoral Theses Online
+      href: "http://hdl.handle.net/10803/693560"

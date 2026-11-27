@@ -6,10 +6,13 @@ defineProps<{
     figure: { alt: string, lead: string, caption: string }
     evidenceLabel: string
     linkLabel: string
-    lines: { area: string, title: string, description: string, evidence: string, href: string }[]
+    lines: { area: string, title: string, description: string, evidence: string, href: string, more?: { label: string, href: string } }[]
     formats?: string
   }
 }>()
+
+// Enlaces internos («/tesis») con el prefijo del idioma y la ruta base.
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -33,6 +36,7 @@ defineProps<{
           <strong>{{ investigacion.evidenceLabel }}</strong> {{ l.evidence }}
           <a :href="l.href" class="link-strong">{{ investigacion.linkLabel }}</a>
         </div>
+        <NuxtLink v-if="l.more" :to="localePath(l.more.href)" class="line__more">{{ l.more.label }}<span aria-hidden="true"> →</span></NuxtLink>
       </article>
       <p v-if="investigacion.formats" class="muted formats">{{ investigacion.formats }}</p>
     </div>

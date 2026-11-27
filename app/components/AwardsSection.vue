@@ -3,12 +3,13 @@ defineProps<{
   premios: {
     title: string
     subtitle?: string
-    items: { year?: string, title: string, org: string, description: string, photo?: string, photoAlt?: string, photoPosition?: string }[]
+    items: { year?: string, title: string, org: string, description: string, photo?: string, photoAlt?: string, photoPosition?: string, link?: { label: string, href: string } }[]
     more?: { label: string, text: string }
   }
 }>()
 
 const { t } = useI18n()
+const localePath = useLocalePath()
 
 // Los premios van en una pista (.awards__track). En el diseño actual es una lista normal; las
 // variantes de carrusel (app/assets/css/variants.css) la convierten en una fila con scroll
@@ -127,6 +128,8 @@ onBeforeUnmount(() => observer?.disconnect())
                 <div class="award__org">{{ a.org }}</div>
               </div>
               <p>{{ a.description }}</p>
+              <!-- @click.stop: en táctil, el toque en el enlace navega en lugar de girar la tarjeta. -->
+              <NuxtLink v-if="a.link" :to="localePath(a.link.href)" class="award__link" @click.stop>{{ a.link.label }}<span aria-hidden="true"> →</span></NuxtLink>
             </div>
             <figure class="award__back" :aria-hidden="a.photo ? undefined : 'true'">
               <NuxtImg v-if="a.photo" :src="a.photo" :alt="a.photoAlt ?? ''" :style="a.photoPosition ? { objectPosition: a.photoPosition } : undefined" sizes="400px sm:600px lg:800px" format="webp" loading="lazy" />

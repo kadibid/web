@@ -1,0 +1,155 @@
+# Pàgina de la tesi (/ca/tesis). Mateixa estructura que es.yml; el resum en català de la tesi
+# n'és la font principal.
+seo:
+  title: Espai Terapèutic Reservat · Tesi doctoral de Khadija El Abidi
+  description: "La meva tesi doctoral: un assaig en 12 unitats d’aguts de salut mental d’Espanya sobre una intervenció infermera que millora la relació terapèutica."
+
+back: Khadija El Abidi
+
+hero:
+  kicker: Tesi doctoral · Universitat de Barcelona · 2024
+  title: Espai Terapèutic Reservat
+  subtitle: "Impacte de la intervenció infermera «Espai Terapèutic Reservat» sobre la qualitat de la relació terapèutica: un estudi d’intervenció en unitats d’aguts de salut mental a Espanya. (La tesi està escrita en castellà.)"
+  lead: La meva tesi avalua si reservar un temps de trobada entre la infermera i la persona ingressada millora la relació entre totes dues. La vaig defensar a la Universitat de Barcelona el novembre de 2024.
+  primary:
+    label: Llegir la tesi completa
+    href: "https://hdl.handle.net/2445/218482"
+  secondary:
+    label: Resum a TDX
+    href: "http://hdl.handle.net/10803/693560"
+
+book:
+  series: Tesis doctoral
+  title: Espacio Terapéutico Reservado
+  author: Khadija El Abidi El Ghazouani
+  imprint: Universitat de Barcelona · 2024
+
+figures:
+  - value: "12"
+    label: unitats d’aguts de salut mental de tot Espanya
+  - value: "271"
+    label: persones hospitalitzades a l’assaig
+  - value: "58"
+    label: infermeres participants
+  - value: "3"
+    label: trobades, de l’ingrés a l’alta
+
+problem:
+  kicker: El punt de partida
+  title: Una relació que es construeix amb poc temps
+  paragraphs:
+    - En una unitat d’aguts de salut mental, la relació entre la infermera i la persona ingressada és un dels pilars de la recuperació. Però el temps per parlar amb calma és escàs, i infermeres i pacients no sempre viuen aquesta relació de la mateixa manera.
+    - Volia saber si un espai de trobada protegit, pactat amb la persona des del primer dia, podia canviar-ho.
+  quote: Durant els primers dies d’ingrés, les infermeres valoraven la relació terapèutica millor que les persones que atenien.
+  quoteSource: Estudi transversal amb 234 persones hospitalitzades i 58 infermeres
+
+etr:
+  kicker: La intervenció
+  title: Què és l’Espai Terapèutic Reservat
+  intro: És una intervenció infermera. La infermera referent reserva un temps per parlar amb la persona hospitalitzada, crear confiança i acordar juntes objectius i passos per a la recuperació. S’organitza en tres moments.
+  steps:
+    - when: Entre 24 i 72 hores després de l’ingrés
+      title: Trobada orientadora
+      text: Un primer contacte per crear confiança, conèixer què preocupa més a la persona i pactar els temes de les trobades següents, com les normes de la unitat, els seus drets o com està vivint l’ingrés.
+    - when: Durant l’ingrés
+      title: Trobades de seguiment
+      text: Tantes com la persona necessiti. La infermera la saluda en començar el torn, s’ofereix per parlar i s’acomiada en acabar-lo. Es parla del que preocupa en aquell moment, com la medicació, la durada de l’ingrés o el que passa a la unitat.
+    - when: Just abans de l’alta
+      title: Trobada de comiat
+      text: Per repassar els avenços, resoldre dubtes sobre el que ve i donar informació sobre recursos, continuïtat de cures i prevenció de recaigudes.
+  origin: L’ETR el van crear infermeres d’unitats d’aguts mitjançant investigació-acció participativa. Després es va estendre a 198 infermeres de 18 unitats de Catalunya i es va validar amb persones amb experiència pròpia en salut mental de les entitats Activament i Obertament.
+
+method:
+  kicker: L’estudi
+  title: Com ho vaig estudiar
+  intro: La tesi forma part del projecte multicèntric RTS_MHNursing_Spain, en 12 unitats d’aguts de salut mental de tot Espanya, i es va fer en tres fases.
+  phases:
+    - label: Fase 1
+      title: Protocol
+      text: Disseny i publicació del protocol de l’estudi multicèntric.
+    - label: Fase 2
+      title: Estudi transversal
+      text: Com veuen la relació infermeres i persones hospitalitzades els primers dies d’ingrés, amb 234 persones i 58 infermeres.
+    - label: Fase 3
+      title: Assaig controlat aleatoritzat
+      text: Les unitats es van assignar a l’atzar a aplicar l’ETR o a continuar amb l’atenció habitual. Hi van participar 271 persones hospitalitzades i 58 infermeres, en 128 parelles amb ETR i 143 de control.
+  measure: "La relació es va mesurar a l’ingrés i abans de l’alta, des de les dues perspectives, amb l’escala Working Alliance Inventory-Short (WAI-S): 12 preguntes sobre el vincle, l’acord en els objectius i l’acord en les tasques, amb una puntuació de 12 a 84."
+
+results:
+  kicker: Els resultats
+  title: Què vaig trobar
+  intro: Els dos grups van millorar durant l’ingrés, però amb l’ETR la millora va ser més gran. En l’anàlisi ajustada per la puntuació a l’ingrés i altres factors, l’ETR va ser el que més explicava la millora de la relació, tant per a les persones hospitalitzades com per a les infermeres.
+  chart:
+    title: Relació terapèutica segons les persones hospitalitzades
+    caption: Puntuació total de l’escala WAI-S (de 12 a 84), mitjana de cada grup.
+    beforeLabel: A l’ingrés
+    afterLabel: Abans de l’alta
+    groups:
+      - label: Atenció habitual
+        before: 52.1
+        after: 57.7
+      - label: Amb l’ETR
+        before: 62.5
+        after: 70.8
+    note: Les unitats amb ETR partien d’una puntuació més alta; per això la comparació es va ajustar per la puntuació a l’ingrés.
+  findings:
+    - title: Millora des de les dues mirades
+      text: Amb l’ETR, la relació va millorar més que amb l’atenció habitual, tant per a les persones hospitalitzades com per a les infermeres.
+    - title: Sobretot, decidir juntes
+      text: Les millores més grans es van donar en l’acord sobre objectius i tasques, és a dir, en la presa de decisions compartida.
+    - title: Perspectives més properes
+      text: Es va reduir la distància entre com valoren la relació les infermeres i les persones que atenen.
+    - title: També en moments difícils
+      text: Les infermeres van percebre una relació millor fins i tot amb persones que havien passat per més contencions mecàniques. La relació es pot reconstruir.
+
+practice:
+  kicker: Conclusions
+  title: El que canvia a la pràctica
+  items:
+    - Reservar des del primer dia un espai per parlar, perquè la relació es juga els primers dies d’ingrés.
+    - Comptar amb la mirada de la persona atesa en avaluar i planificar les cures, no només amb la de la infermera.
+    - Formar les infermeres en comunicació, escolta activa i empatia per aplicar l’ETR.
+
+video:
+  kicker: En vídeo
+  title: La tesi en uns minuts
+  text: Un vídeo breu que explica la intervenció, com es va estudiar i què es va trobar.
+  placeholder: "[Vídeo en preparació]"
+
+award:
+  kicker: Reconeixement
+  title: Premi a la millor tesi doctoral en Infermeria
+  text: Càtedra Infermeria UB-COIB. Me’l van lliurar el 2 d’octubre de 2026, a la Nit de la Recerca del Col·legi d’Infermeres i Infermers de Barcelona.
+  photo: "/images/premio-tesis.jpg"
+  photoAlt: Khadija El Abidi amb el diploma del premi a la millor tesi doctoral
+  photoPosition: "50% 22%"
+
+details:
+  title: Fitxa de la tesi
+  rows:
+    - label: Autora
+      value: Khadija El Abidi El Ghazouani
+    - label: Direcció
+      value: Antonio Rafael Moreno Poyato i Juan Francisco Roldán Merino
+    - label: Tutora
+      value: Maria Teresa Lluch Canut
+    - label: Programa
+      value: Doctorat en Infermeria i Salut, Facultat d’Infermeria, Universitat de Barcelona
+    - label: Defensa
+      value: 29 de novembre de 2024
+    - label: Finançament
+      value: Instituto de Salud Carlos III (PI21/00605), Col·legi Oficial d’Infermeres i Infermers de Barcelona (PR-487/2021) i fons FEDER
+  keywordsLabel: Paraules clau
+  keywords:
+    - Espai terapèutic reservat
+    - Intervenció d’infermeria
+    - Relació terapèutica
+    - Cures centrades en la persona
+    - Assaig controlat aleatoritzat
+  citeLabel: Com citar-la
+  cite: "El Abidi El Ghazouani, K. (2024). Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España [Tesi doctoral, Universitat de Barcelona]. https://hdl.handle.net/2445/218482"
+  links:
+    - label: Dipòsit Digital de la Universitat de Barcelona
+      href: "https://hdl.handle.net/2445/218482"
+    - label: TDX, Tesis Doctorals en Xarxa
+      href: "http://hdl.handle.net/10803/693560"

@@ -7,8 +7,93 @@ const profileLink = z.object({
   href: z.string()
 })
 
+const link = z.object({ label: z.string(), href: z.string() })
+// Cabecera de cada bloque de la página de la tesis: rótulo pequeño y título.
+const block = { kicker: z.string(), title: z.string() }
+
 export default defineContentConfig({
   collections: {
+    // Página de la tesis (/tesis, /ca/tesis, /en/tesis): content/tesis/<idioma>.yml.
+    // Los datos salen de la tesis depositada en la UB (hdl.handle.net/2445/218482).
+    tesis: defineCollection({
+      type: 'data',
+      source: 'tesis/*.yml',
+      schema: z.object({
+        seo: z.object({ title: z.string(), description: z.string() }),
+        back: z.string(),
+        hero: z.object({
+          kicker: z.string(),
+          title: z.string(),
+          subtitle: z.string(),
+          lead: z.string(),
+          primary: link,
+          secondary: link
+        }),
+        // Libro en 3D. Sin «cover», se dibuja una portada provisional con estos textos; con
+        // «cover» (imagen en public/, p. ej. /images/tesis-portada.jpg), se usa la de verdad.
+        book: z.object({
+          series: z.string(),
+          title: z.string(),
+          author: z.string(),
+          imprint: z.string(),
+          cover: z.string().optional(),
+          coverAlt: z.string().optional()
+        }),
+        figures: z.array(z.object({ value: z.string(), label: z.string() })),
+        problem: z.object({ ...block, paragraphs: z.array(z.string()), quote: z.string(), quoteSource: z.string() }),
+        etr: z.object({
+          ...block,
+          intro: z.string(),
+          steps: z.array(z.object({ when: z.string(), title: z.string(), text: z.string() })),
+          origin: z.string()
+        }),
+        method: z.object({
+          ...block,
+          intro: z.string(),
+          phases: z.array(z.object({ label: z.string(), title: z.string(), text: z.string() })),
+          measure: z.string()
+        }),
+        results: z.object({
+          ...block,
+          intro: z.string(),
+          chart: z.object({
+            title: z.string(),
+            caption: z.string(),
+            beforeLabel: z.string(),
+            afterLabel: z.string(),
+            groups: z.array(z.object({ label: z.string(), before: z.number(), after: z.number() })),
+            note: z.string()
+          }),
+          findings: z.array(z.object({ title: z.string(), text: z.string() }))
+        }),
+        practice: z.object({ ...block, items: z.array(z.string()) }),
+        // Vídeo explicativo. Sin «src», se ve un hueco reservado con «placeholder».
+        video: z.object({
+          ...block,
+          text: z.string(),
+          placeholder: z.string(),
+          src: z.string().optional(),
+          poster: z.string().optional()
+        }),
+        award: z.object({
+          kicker: z.string(),
+          title: z.string(),
+          text: z.string(),
+          photo: z.string(),
+          photoAlt: z.string(),
+          photoPosition: z.string().optional()
+        }),
+        details: z.object({
+          title: z.string(),
+          rows: z.array(z.object({ label: z.string(), value: z.string() })),
+          keywordsLabel: z.string(),
+          keywords: z.array(z.string()),
+          citeLabel: z.string(),
+          cite: z.string(),
+          links: z.array(link)
+        })
+      })
+    }),
     // One YAML file per language (same codes as the i18n locales): content/home/es.yml, ca.yml, en.yml
     home: defineCollection({
       type: 'data',
@@ -50,7 +135,9 @@ export default defineContentConfig({
             photoAlt: z.string().optional(),
             // Qué parte de la foto se ve al recortarla (object-position), p. ej. "50% 22%" para
             // una foto vertical en la que importan la cara y lo que sostiene. Por defecto, el centro.
-            photoPosition: z.string().optional()
+            photoPosition: z.string().optional(),
+            // Enlace en la tarjeta (p. ej. el premio de la tesis lleva a «/tesis»).
+            link: link.optional()
           })),
           more: z.object({ label: z.string(), text: z.string() }).optional()
         }),
@@ -65,7 +152,9 @@ export default defineContentConfig({
             title: z.string(),
             description: z.string(),
             evidence: z.string(),
-            href: z.string()
+            href: z.string(),
+            // Enlace extra bajo la línea (p. ej. a la página de la tesis, «/tesis»).
+            more: link.optional()
           })),
           // Línea opcional al pie de la sección; ahora no se usa.
           formats: z.string().optional()

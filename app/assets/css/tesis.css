@@ -1,0 +1,209 @@
+/* =====================================================================
+   Página de la tesis (app/pages/tesis.vue). Usa la paleta y las tipografías de main.css;
+   todo va con prefijo .thesis… para no tocar la portada.
+   ===================================================================== */
+
+/* La barra superior en otras páginas: el nombre se ve siempre (en la portada lo trae
+   useTitleDock al bajar). */
+.topbar--page .topbar__name { visibility: visible; }
+
+.thesis-kicker { margin: 0; font: 600 13px/1.3 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--leaf); }
+:is(.band--pine, .band--forest, .thesis-hero) .thesis-kicker { color: var(--sage); }
+.thesis-h2 { margin: 0; font: 400 clamp(40px, 5.6vw, 76px)/0.96 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.thesis-lead { font: 400 clamp(22px, 2.2vw, 28px)/1.3 var(--serif); }
+.thesis-head { display: grid; gap: 18px; max-width: 46em; margin-bottom: clamp(36px, 5vw, 64px); }
+.thesis-head__intro { max-width: 36em; font-size: 18px; }
+.band--pine .thesis-head__intro, .band--forest .thesis-head__intro { color: var(--mist); }
+.thesis-split { display: grid; gap: 40px clamp(40px, 6vw, 96px); align-items: start; }
+@media (min-width: 900px) {
+  .thesis-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+.thesis .band { padding-block: clamp(72px, 9vw, 128px); }
+.btn--light { background: var(--mint); color: var(--pine); }
+.btn--light:hover { background: var(--white); color: var(--pine); }
+
+/* ---------- Portada ---------- */
+.thesis-hero { overflow: hidden; padding: clamp(48px, 7vw, 96px) var(--gutter) clamp(64px, 8vw, 112px); background: var(--pine); color: var(--mint); }
+.thesis-hero ::selection { background: var(--mint); color: var(--pine); }
+.thesis-hero__inner { display: grid; gap: 56px; align-items: center; }
+.thesis-hero__text { display: grid; gap: 22px; }
+.thesis-hero__title { margin: 4px 0 0; font: 400 clamp(56px, 8.4vw, 124px)/0.88 var(--serif); letter-spacing: -0.028em; text-wrap: balance; }
+.thesis-hero__subtitle { max-width: 34em; font: italic 400 clamp(18px, 1.6vw, 21px)/1.4 var(--serif); color: var(--sage); }
+.thesis-hero__lead { max-width: 32em; font-size: 18px; color: var(--white); }
+.thesis-hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 8px; }
+.thesis-hero__secondary { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; color: var(--mint); text-underline-offset: 0.3em; }
+.thesis-hero__secondary:hover { color: var(--white); }
+.thesis-hero__book { justify-self: center; }
+@media (min-width: 900px) {
+  .thesis-hero__inner { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
+}
+
+/* ---------- Libro en 3D (ThesisBook.vue) ---------- */
+.book { --w: clamp(200px, 24vw, 320px); --h: calc(var(--w) * 1.414); --d: calc(var(--w) * 0.11); position: relative; display: grid; place-items: center; padding: 24px 40px 56px; perspective: 1800px; }
+.book__object {
+  position: relative; width: var(--w); height: var(--h); transform-style: preserve-3d;
+  transform: rotateY(26deg) rotateX(4deg); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.book:hover .book__object { transform: rotateY(12deg) rotateX(2deg); }
+.book__front, .book__back { position: absolute; inset: 0; border-radius: 2px 6px 6px 2px; }
+.book__front { overflow: hidden; transform: translateZ(calc(var(--d) / 2)); background: var(--forest); container-type: inline-size; }
+/* Bisagra junto al lomo y un brillo suave, para que parezca tapa dura. */
+.book__front::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.32) 0, rgba(255, 255, 255, 0.1) 2.2%, rgba(0, 0, 0, 0.18) 4%, rgba(0, 0, 0, 0) 7%),
+    linear-gradient(115deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 38%);
+}
+.book__front img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.book__back { transform: rotateY(180deg) translateZ(calc(var(--d) / 2)); background: #0c2a22; }
+.book__spine {
+  position: absolute; top: 0; left: calc(var(--d) / -2); display: flex; align-items: center; justify-content: space-between;
+  width: var(--d); height: var(--h); padding: 18px 0; writing-mode: vertical-rl;
+  transform: rotateY(-90deg); background: linear-gradient(90deg, #0e3027, var(--pine) 40%, #0e3027);
+  font: 500 calc(var(--w) * 0.034)/1 var(--sans); color: var(--sage); letter-spacing: 0.04em; white-space: nowrap; overflow: hidden;
+}
+.book__spine span:last-child { font: italic 400 calc(var(--w) * 0.05)/1 var(--serif); color: var(--mint); letter-spacing: 0; }
+.book__pages {
+  position: absolute; top: 4px; left: calc(var(--w) - var(--d) / 2 - 3px); width: var(--d); height: calc(var(--h) - 8px);
+  transform: rotateY(90deg); background: repeating-linear-gradient(90deg, #f4f1e8 0 2px, #d9d4c6 2px 3px);
+}
+.book__shadow { position: absolute; left: 50%; bottom: 24px; width: calc(var(--w) * 1.1); height: 28px; transform: translateX(-46%); border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)); filter: blur(4px); }
+
+/* Portada provisional: hasta tener la de verdad. */
+.book__design { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 12cqi 11cqi 10cqi 14cqi; color: var(--mint); }
+.book__motif { position: absolute; right: 0; bottom: 0; width: 100cqi; height: 100cqi; fill: none; stroke: var(--sage); stroke-width: 1.2; opacity: 0.55; }
+.book__dot { fill: #f4a98a; stroke: none; opacity: 1; }
+.book__series { font: 600 4.2cqi/1.2 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--sage); }
+.book__title { margin-top: 9cqi; font: 400 14.5cqi/0.92 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.book__author { margin-top: 7cqi; font: italic 400 6.4cqi/1.2 var(--serif); color: var(--mist); }
+.book__imprint { position: relative; margin-top: auto; font: 500 3.8cqi/1.3 var(--sans); letter-spacing: 0.06em; color: var(--sage); }
+@media (prefers-reduced-motion: reduce) {
+  .book__object { transition: none; }
+}
+
+/* ---------- Cifras ---------- */
+.thesis-figures { padding: clamp(40px, 5vw, 64px) var(--gutter); background: var(--mint); border-bottom: 1px solid var(--sage); }
+.thesis-figures__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; margin: 0 auto; }
+.thesis-figure { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; padding-top: 16px; border-top: 2px solid var(--pine); }
+.thesis-figure dd { margin: 0; font: 400 clamp(56px, 7vw, 96px)/0.9 var(--serif); letter-spacing: -0.03em; }
+.thesis-figure dt { max-width: 14em; font-size: 15px; line-height: 1.4; color: var(--leaf); }
+@media (min-width: 900px) {
+  .thesis-figures__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Punto de partida ---------- */
+.thesis-problem .stack { gap: 22px; }
+.thesis-quote { position: relative; margin: 0; padding: clamp(28px, 4vw, 48px); border-radius: var(--radius-lg); background: var(--pine); color: var(--mint); }
+.thesis-quote::before { content: '“'; position: absolute; top: -0.12em; left: 0.12em; font: 400 clamp(120px, 14vw, 200px)/1 var(--serif); color: var(--leaf); }
+.thesis-quote blockquote { position: relative; margin: 0; font: italic 400 clamp(28px, 3vw, 40px)/1.15 var(--serif); }
+.thesis-quote figcaption { position: relative; margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(156, 196, 171, 0.3); font-size: 15px; color: var(--sage); }
+@media (min-width: 900px) {
+  .thesis-quote { margin-top: 64px; }
+}
+
+/* ---------- La intervención: tres encuentros ---------- */
+.thesis-steps { display: grid; gap: 40px; margin: 0; padding: 0; list-style: none; }
+.thesis-step { position: relative; display: grid; gap: 10px; align-content: start; }
+.thesis-step__num { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 10px; border: 1px solid var(--sage); border-radius: 50%; font: italic 400 26px/1 var(--serif); color: var(--mint); background: var(--pine); position: relative; z-index: 1; }
+.thesis-step__when { font: 600 13px/1.3 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--sage); }
+.thesis-step__title { margin: 0; font: 400 clamp(30px, 3vw, 40px)/1 var(--serif); }
+.thesis-step p { color: var(--mist); }
+.thesis-etr__origin { max-width: 46em; margin-top: clamp(40px, 5vw, 64px); padding-top: 24px; border-top: 1px solid rgba(156, 196, 171, 0.3); color: var(--sage); }
+@media (min-width: 900px) {
+  .thesis-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+  /* Línea del ingreso al alta que une los tres encuentros. */
+  .thesis-step:not(:last-child)::after { content: ''; position: absolute; top: 26px; left: 52px; right: -48px; height: 1px; background: rgba(156, 196, 171, 0.5); }
+}
+
+/* ---------- El estudio: tres fases ---------- */
+.thesis-phases { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; counter-reset: phase; }
+.thesis-phase { display: grid; gap: 10px; align-content: start; padding: 28px; border: 1px solid var(--sage); border-radius: var(--radius-lg); background: var(--white); }
+.thesis-phase:last-child { background: var(--pine); border-color: var(--pine); color: var(--mint); }
+.thesis-phase__label { font: italic 400 20px/1 var(--serif); color: var(--leaf); }
+.thesis-phase:last-child .thesis-phase__label { color: var(--sage); }
+.thesis-phase__title { margin: 0; font: 400 clamp(26px, 2.4vw, 32px)/1.05 var(--serif); }
+.thesis-phase p { font-size: 16px; }
+.thesis-phase:last-child p { color: var(--mist); }
+.thesis-method__measure { margin-top: 32px; padding-left: 20px; border-left: 2px solid var(--leaf); color: var(--leaf); }
+@media (min-width: 900px) {
+  .thesis-phases { grid-template-columns: 1fr 1fr 1.3fr; }
+}
+
+/* ---------- Resultados ---------- */
+.thesis-chart { margin: 0 0 clamp(48px, 6vw, 80px); padding: clamp(24px, 4vw, 48px); border-radius: var(--radius-lg); background: var(--white); box-shadow: 0 1px 2px rgba(6, 24, 19, 0.12), 0 24px 48px -32px rgba(6, 24, 19, 0.4); }
+.thesis-chart__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; margin-bottom: 40px; }
+.thesis-chart__head strong { flex-basis: 100%; font: 400 clamp(24px, 2.4vw, 32px)/1.1 var(--serif); }
+.thesis-chart__head > span { font-size: 15px; color: var(--leaf); }
+.thesis-chart__legend { display: flex; gap: 20px; margin-left: auto; }
+.thesis-chart__key { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+.thesis-chart__key::before { content: ''; width: 12px; height: 12px; border-radius: 50%; }
+.thesis-chart__key--before::before { border: 2px solid var(--leaf); background: var(--white); }
+.thesis-chart__key--after::before { background: var(--pine); }
+.thesis-chart__rows { display: grid; gap: 36px; }
+.thesis-chart__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 16px; align-items: center; }
+.thesis-chart__label { grid-column: 1 / -1; font-weight: 600; }
+.thesis-chart__track { position: relative; height: 40px; border-radius: 20px; background: var(--mint); }
+.thesis-chart__bar { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); border-radius: 3px; background: var(--sage); }
+.thesis-chart__row.is-last .thesis-chart__bar { background: var(--leaf); }
+.thesis-chart__dot { position: absolute; top: 50%; width: 22px; height: 22px; transform: translate(-50%, -50%); border-radius: 50%; }
+.thesis-chart__dot--before { border: 3px solid var(--leaf); background: var(--white); }
+.thesis-chart__dot--after { background: var(--pine); }
+.thesis-chart__dot span { position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); font: 600 14px/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--leaf); }
+.thesis-chart__dot--after span { top: calc(100% + 8px); bottom: auto; color: var(--pine); }
+.thesis-chart__gain { min-width: 3.4em; font: 400 32px/1 var(--serif); text-align: right; color: var(--pine); }
+.thesis-chart__axis { position: relative; height: 20px; margin-right: calc(3.4em + 16px); font-size: 13px; color: var(--leaf); }
+.thesis-chart__axis span { position: absolute; transform: translateX(-50%); }
+.thesis-chart__note { margin-top: 28px; font-size: 14px; color: var(--leaf); }
+@media (min-width: 740px) {
+  .thesis-chart__row { grid-template-columns: 11em minmax(0, 1fr) auto; }
+  .thesis-chart__label { grid-column: auto; }
+  .thesis-chart__axis { margin-left: calc(11em + 16px); }
+}
+.thesis-findings { display: grid; gap: 0 clamp(32px, 5vw, 72px); }
+.thesis-finding { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 20px; padding: 28px 0; border-top: 1px solid var(--sage); }
+.thesis-finding__num { grid-row: span 2; font: italic 400 34px/1 var(--serif); color: var(--leaf); }
+.thesis-finding h3 { margin: 0; font: 400 clamp(26px, 2.4vw, 32px)/1.05 var(--serif); }
+.thesis-finding p { color: var(--leaf); }
+@media (min-width: 900px) {
+  .thesis-findings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- Lo que cambia en la práctica ---------- */
+.thesis-practice__list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: practice; }
+.thesis-practice__list li { counter-increment: practice; display: grid; grid-template-columns: 2.4em minmax(0, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid rgba(156, 196, 171, 0.3); font: 400 clamp(22px, 2.2vw, 28px)/1.25 var(--serif); }
+.thesis-practice__list li::before { content: counter(practice, decimal-leading-zero); font: 600 14px/2 var(--sans); letter-spacing: 0.08em; color: var(--sage); }
+
+/* ---------- Vídeo ---------- */
+.thesis-video__frame { overflow: hidden; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); background: var(--pine); }
+.thesis-video__frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.thesis-video__placeholder {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; height: 100%;
+  font: italic 400 22px/1.3 var(--serif); color: var(--sage);
+  background: radial-gradient(circle at 70% 30%, rgba(47, 107, 87, 0.6), rgba(18, 58, 47, 0) 60%), repeating-linear-gradient(135deg, rgba(156, 196, 171, 0.06) 0 1px, transparent 1px 16px);
+}
+.thesis-video__play { display: grid; place-items: center; width: 84px; height: 84px; border: 1px solid var(--sage); border-radius: 50%; }
+.thesis-video__play svg { width: 30px; height: 30px; margin-left: 4px; fill: var(--mint); }
+
+/* ---------- Premio ---------- */
+.thesis-award__inner { display: grid; gap: 40px; align-items: center; }
+.thesis-award__photo { width: min(100%, 360px); aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius-lg); }
+.thesis-award__title { margin: 0; font: 400 clamp(40px, 5vw, 68px)/0.98 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.thesis-award__text { max-width: 30em; color: var(--mist); }
+@media (min-width: 740px) {
+  .thesis-award__inner { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); }
+}
+
+/* ---------- Ficha ---------- */
+.thesis-details__links { display: grid; gap: 4px; margin: 8px 0 0; padding: 0; list-style: none; font-weight: 600; }
+.thesis-details__links a { display: inline-flex; align-items: center; min-height: 44px; }
+.thesis-details__rows { margin: 0; }
+.thesis-details__rows > div { display: grid; gap: 4px; padding: 16px 0; border-top: 1px solid var(--sage); }
+.thesis-details__rows dt { font: italic 400 19px/1.2 var(--serif); color: var(--leaf); }
+.thesis-details__rows dd { margin: 0; }
+@media (min-width: 600px) {
+  .thesis-details__rows > div { grid-template-columns: 9em minmax(0, 1fr); gap: 20px; }
+}
+.thesis-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.thesis-tags li { padding: 4px 12px; border-radius: 999px; background: var(--white); border: 1px solid var(--sage); font-size: 14px; }
+.thesis-cite { margin-top: 12px; padding: 20px 24px; border-radius: var(--radius-lg); background: var(--white); font-size: 15px; overflow-wrap: anywhere; }
+.thesis-cite__label { margin-bottom: 6px; font: 600 13px/1.3 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--leaf); }

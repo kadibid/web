@@ -68,6 +68,9 @@ premios:
       photo: "/images/premio-tesis.jpg"
       photoAlt: "Khadija El Abidi sosté el diploma del premi a la millor tesi doctoral d’Infermeria de la Càtedra d’Infermeria UB-COIB."
       photoPosition: "50% 22%"
+      link:
+        label: "Conèixer la tesi"
+        href: "/tesis"
     - year: "2026"
       title: "Premi al millor projecte de recerca"
       org: "28a Convocatòria Nacional de Projectes de Recerca en Infermeria Valdecilla, Santander"
@@ -114,6 +117,9 @@ investigacion:
       description: El paper de la relació infermera-pacient en la recuperació i en la reducció de mesures coercitives durant l’ingrés.
       evidence: Estudi estatal sobre la qualitat de les cures percebuda i la coerció viscuda per pacients ingressats en salut mental a Espanya.
       href: "#"
+      more:
+        label: "La meva tesi doctoral sobre l’Espai Terapèutic Reservat"
+        href: "/tesis"
 
 contacto:
   title: Contacte

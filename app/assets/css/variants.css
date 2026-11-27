@@ -385,3 +385,7 @@ html[data-v-premios='contador'] #premios .awards__nav svg { width: 22px; height:
   html[data-v-premios='contador'] #premios .awards__progress { display: none; }
   html[data-v-premios='contador'] #premios .awards__count { margin-right: auto; }
 }
+
+/* Enlace a la tesis en la tarjeta clara del premio de la tesis (carruseles y mosaicos). */
+html:is([data-v-premios='carrusel'], [data-v-premios='destacado'], [data-v-premios='contador'], [data-v-premios^='mosaico']) #premios .award:first-child .award__link { color: var(--pine); }
+html[data-v-premios='mosaico-ola'] #premios .award:first-child .award__link { color: var(--mint); }

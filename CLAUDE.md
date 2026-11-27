@@ -5,7 +5,7 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 ## Stack
 
 - Nuxt 4 + Nuxt Content 3 + @nuxt/image, generada como web estática (`pnpm generate` → `.output/public`).
-- Publicación: `.github/workflows/pages.yml` genera la web y la publica en GitHub Pages al hacer push a `master` o `main`, o a mano desde Actions. En el repositorio hay que elegir Settings → Pages → Source: «GitHub Actions». El workflow pasa la ruta base (`/<repositorio>/`, o `/` con dominio propio) en `NUXT_APP_BASE_URL`. Las rutas a `public/` escritas a mano fuera de `<NuxtImg>` (favicon en `nuxt.config.ts`, `ogImage` en `HomePage.vue`) deben llevar esa base. Probado el 2026-11-27 generando bajo `/web/`: imágenes, idiomas y navegación funcionan. Para probarlo en local, generar en una copia aparte con `mise exec node@24`: generar dentro del proyecto mientras corre `pnpm dev` puede pisar `.nuxt`.
+- Publicación: `.github/workflows/pages.yml` genera la web y la publica en GitHub Pages al hacer push a `master` o `main`, o a mano desde Actions. En el repositorio hay que elegir Settings → Pages → Source: «GitHub Actions». El workflow pasa la ruta base (`/<repositorio>/`, o `/` con dominio propio) en `NUXT_APP_BASE_URL`. Las rutas a `public/` escritas a mano fuera de `<NuxtImg>` (favicon en `nuxt.config.ts`, `ogImage` en `HomePage.vue`) deben llevar esa base. Probado el 2026-11-27 generando bajo `/web/`: imágenes, idiomas y navegación funcionan. Para probarlo en local, generar en una copia aparte con `mise exec node@24` y con su propio `pnpm install` en la copia. Generar dentro del proyecto mientras corre `pnpm dev` puede pisar `.nuxt`. Nunca enlazar el `node_modules` del proyecto en la copia: pnpm lo reinstala apuntando a la copia, y al borrarla el proyecto se queda sin dependencias (pasó el 2026-11-27; se arregló borrando `node_modules` y con `pnpm install`).
 - Las fotos se sirven con `<NuxtImg>` (WebP, varios tamaños); los originales siguen en `public/images/`.
 - pnpm 12 (fijado en `package.json`), Node 24 vía mise (`mise.toml`). Nuxt 4.7 no funciona con Node 20.
 - `pnpm-workspace.yaml` permite los scripts de instalación de esbuild y better-sqlite3.
@@ -31,6 +31,15 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 - Publicaciones (ORCID 0000-0001-7267-8388, consultado el 2026-11-27): 23 entradas de tipo artículo, de las que 6 son resúmenes de congreso en suplementos (European Psychiatry, Neuroscience Applied, European Neuropsychopharmacology); quedan 17 artículos completos. La ficha dice «Más de 15 artículos», para no tener que actualizarla con cada artículo nuevo.
 - Otros hechos confirmados: líneas de investigación: comunicación con el paciente crítico en UCI (intervención CONECTEM), relación terapéutica y coerción en unidades de agudos de salud mental.
 - La web no menciona la violencia en la pareja ni la violencia de género: el 2026-11-27 se retiraron esa línea de investigación, el aviso del 016 del pie y la mención en el pie de foto del congreso. No volver a añadirlas salvo que se pida.
+
+## Página de la tesis
+
+- `/tesis` (`/ca/tesis`, `/en/tesis`): `app/pages/tesis.vue`, textos en `content/tesis/<idioma>.yml` (colección `tesis` de `content.config.ts`), estilos en `app/assets/css/tesis.css` (todo con prefijo `.thesis…` o `.book…`). La barra y el pie salen de `content/home`; `SiteHeader` con `:home="false"` muestra siempre el nombre y sus enlaces van a la portada (`/ca#perfil`…), como enlaces normales para que respeten la barra fija.
+- Contenido sacado de la tesis depositada (https://hdl.handle.net/2445/218482; TDX http://hdl.handle.net/10803/693560), leída el 2026-11-27: resumen, objetivos, intervención en tres encuentros, fases del estudio, tablas 7 y 8 (WAI-S de las personas hospitalizadas: control 52,1→57,7; con ETR 62,5→70,8; los grupos partían de valores distintos y el análisis se ajustó por la puntuación al ingreso) y conclusiones. La tesis está en castellano; el resumen en catalán es de la propia tesis, el inglés es borrador. Tutora según la portada del PDF: Maria Teresa Lluch Canut.
+- No alojar el PDF ni reproducir la portada del repositorio: sus condiciones no permiten difundirla fuera de TDX o del repositorio de la UB. Se enlaza.
+- Libro en 3D (`ThesisBook.vue`, solo CSS). La portada actual es provisional, inventada con los textos de `book`. Cuando llegue la de verdad, ponerla en `public/images/` y en `book.cover` (y `coverAlt`) de los tres YAML.
+- Vídeo: `video.src` (y `poster`) en los YAML; sin `src` se ve el hueco «[Vídeo en preparación]». Pendiente un vídeo generado con IA con los colores de la web.
+- Desde la portada se llega por la tarjeta del premio de la tesis (`link` del premio) y por la línea de investigación de salud mental (`more`).
 
 ## Diseño
 

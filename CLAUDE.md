@@ -29,6 +29,7 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
   - Mejor proyecto de la 28.ª Convocatoria Nacional de Proyectos de Investigación en Enfermería Valdecilla (Hospital Universitario Marqués de Valdecilla, Santander), entregado el 26/11/2026 en las XIV Jornadas de Innovación y Desarrollo Valdecilla; Khadija es la investigadora principal del proyecto «Espacio Terapéutico Reservado: estudio híbrido de implementación y efectividad…». Fuente: programa de las jornadas (jornadasinnovacionydesarrollovaldecilla.com). Sin foto.
   - I Premio de Innovación en Cuidados de Salud Mental (21.º Encuentro AEESME/Comunidad de Madrid, en el CODEM, noviembre de 2026): confirmado por el CODEM (LinkedIn) y por la noticia de la Facultat d’Infermeria de la UB del 26/11/2026: lo convocan la AEESME y el CODEM, 4.500 €, y Khadija es la investigadora principal del proyecto premiado (no se ha publicado su título). Foto de la entrega: `public/images/premio-innovacion-codem.jpg`, sacada de esa noticia de la UB (es la misma foto que publicó el CODEM; sin duotono). Los derechos son de la UB o del CODEM: pedir permiso antes de publicar la web. En Premios no se dejan huecos entre corchetes: solo premios confirmados.
 - Publicaciones (ORCID 0000-0001-7267-8388, consultado el 2026-11-27): 23 entradas de tipo artículo, de las que 6 son resúmenes de congreso en suplementos (European Psychiatry, Neuroscience Applied, European Neuropsychopharmacology); quedan 17 artículos completos. La ficha dice «Más de 15 artículos», para no tener que actualizarla con cada artículo nuevo.
+- Formación (ORCID público, sección Education, consultado el 2026-11-27): Grado en Enfermería (UAB, 2011–2015), Máster Oficial en Iniciación a la Investigación en Salud Mental (UAB, 2017–2019), Doctorado (UB, 2021–2024) y Máster en Dirección y Gestión de Servicios de Enfermería (Universidad Alfonso X el Sabio, 2024–2025). ORCID llama al doctorado «Enfermería y Salud Mental»; la web usa el nombre oficial del programa que figura en la tesis, «Enfermería y Salud».
 - Otros hechos confirmados: líneas de investigación: comunicación con el paciente crítico en UCI (intervención CONECTEM), relación terapéutica y coerción en unidades de agudos de salud mental.
 - La web no menciona la violencia en la pareja ni la violencia de género: el 2026-11-27 se retiraron esa línea de investigación, el aviso del 016 del pie y la mención en el pie de foto del congreso. No volver a añadirlas salvo que se pida.
 
@@ -80,7 +81,7 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 
 ## Pendiente
 
-- Completar datos entre corchetes (premios, formación, idiomas, email/dominio).
+- Completar datos entre corchetes: queda el email/dominio de contacto.
 - Enlaces a Google Scholar, Instagram, YouTube, GitHub y a cada estudio (ahora `#`; el de ORCID ya está puesto). Los enlaces de «Sobre mí» se muestran como iconos de marca (Font Awesome Free, CC BY 4.0, campo `icon` en el YAML). Instagram, YouTube y GitHub se añadieron para valorar; puede que se quite alguno.
 - Conectar el formulario de contacto a un servicio de formularios (ahora abre `mailto:`).
 - Aviso legal y privacidad.

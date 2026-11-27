@@ -508,3 +508,9 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
 }
 
 #premios .award:first-child .award__link { color: var(--pine); }
+
+/* Tarjetas cuadradas (2026-11-27): la descripción es una frase corta (unos 100 caracteres); los
+   detalles van en la ficha. Si un texto no cupiera, la tarjeta crece en lugar de recortarlo
+   (aspect-ratio con min-height: auto), y la descripción se corta a cuatro líneas por si acaso. */
+#premios .award { aspect-ratio: 1; min-height: 0; }
+#premios .award p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }

@@ -22,7 +22,7 @@ export default defineNuxtConfig({
     // baseUrl: pendiente del dominio definitivo; hace que hreflang y canonical sean URLs absolutas.
   },
   image: { quality: 80 },
-  css: ['~/assets/css/main.css', '~/assets/css/variants.css', '~/assets/css/tesis.css'],
+  css: ['~/assets/css/main.css', '~/assets/css/variants.css', '~/assets/css/tesis.css', '~/assets/css/ficha.css'],
   app: {
     head: {
       link: [

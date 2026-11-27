@@ -61,9 +61,12 @@ perfil:
 premios:
   title: Awards and recognition
   items:
-    - year: "2026"
+    - id: tesis-ub-coib-2026
+      year: "2026"
+      month: 10
       title: "Best Doctoral Thesis in Nursing Award"
       org: "UB-COIB Nursing Chair"
+      certificate: "certificados/2026-tesis-ub-coib.pdf"
       description: "Awarded for my doctoral thesis on the “Reserved Therapeutic Space” nursing intervention and the therapeutic relationship in acute mental health units."
       photo: "/images/premio-tesis.jpg"
       photoAlt: "Khadija El Abidi holding the certificate for the Best Doctoral Thesis in Nursing Award from the UB-COIB Nursing Chair."
@@ -71,44 +74,68 @@ premios:
       link:
         label: "About the thesis"
         href: "/tesis"
-    - year: "2026"
+    - id: valdecilla-2026
+      year: "2026"
+      month: 11
       title: "Best Research Project Award"
       org: "28th Valdecilla National Call for Nursing Research Projects, Santander"
+      certificate: "certificados/2026-valdecilla-mejor-proyecto.pdf"
       description: "I am the principal investigator of the winning project, a study of how the Reserved Therapeutic Space is implemented, and how effective it is, in humanising acute mental health units. A team of 22 researchers from eight Spanish regions. Worth €4,000."
       photo: "/images/premio-valdecilla.jpg"
       photoAlt: "Khadija El Abidi, right, holding the “Mejor proyecto” (best project) certificate at the Marqués de Valdecilla University Hospital ceremony."
       photoPosition: "50% 40%"
-    - year: "2026"
+    - id: codem-2026
+      year: "2026"
+      month: 11
       title: "1st Mental Health Care Innovation Award"
       org: "AEESME and the Official College of Nursing of Madrid (CODEM)"
       description: "First edition of the award. I am the principal investigator of the winning project, with a team from the University of Barcelona’s Faculty of Nursing. Presented at the 21st AEESME/Community of Madrid Mental Health Nursing Meeting."
       photo: "/images/premio-innovacion-codem.jpg"
       photoAlt: "Khadija El Abidi, centre, on stage at the 21st AEESME/Community of Madrid Meeting, at CODEM."
-    - year: "2026"
-      title: "Second prize, best communication"
+    - id: ccism-lleida-2026
+      year: "2026"
+      month: 10
+      title: "Second prize, best oral communication"
       org: "8th Catalan Mental Health Nursing Congress (ASCISAM), Lleida"
-      description: "Co-author (second author) of the award-winning communication."
+      certificate: "certificados/2026-ccism-lleida-segundo-premio.pdf"
+      description: "Co-author (second author) of the communication “La relación terapéutica enfermera-persona atendida en los procesos de recuperación personal en unidades de hospitalización de salud mental: una scoping review” (in Spanish)."
       photo: "/images/premio-ccism-lleida.jpg"
       photoAlt: "Khadija El Abidi, right, with the team behind the award-winning communication; the colleague in the centre holds the certificate, with the congress screen behind them."
       photoPosition: "55% 72%"
-    - year: "2026"
+    - id: aeesme-coruna-2026
+      year: "2026"
+      month: 3
       title: "First prize, poster"
       org: "43rd Spanish National Mental Health Nursing Congress (AEESME), A Coruña"
+      certificate: "certificados/2026-aeesme-coruna-primer-premio-poster.pdf"
       description: "Co-author of the poster “Relación entre el uso problemático de Internet y la empatía multidimensional de los trabajadores sanitarios” (in Spanish)."
-      photo: "/images/premio-aeesme-coruna.jpg"
-      photoAlt: "Khadija El Abidi, centre, in a green dress, on stage at the AEESME congress award ceremony in A Coruña."
-      photoPosition: "45% 40%"
-    - year: "2025"
+    - id: ascisam-2025
+      year: "2025"
+      month: 10
       title: "First prize, completed research"
       org: "6th Awards of the Catalan Association of Mental Health Nursing"
+      certificate: "certificados/2025-ascisam-primer-premio.pdf"
       description: "For my multicentre randomised trial on how the Reserved Therapeutic Space improves the nurse–patient therapeutic relationship, run in 12 acute mental health units in Spain with 271 participants."
       photo: "/images/premio-acism-entrega.jpg"
       photoAlt: "Khadija El Abidi, second from right, holding her certificate alongside four other people holding theirs."
       photoPosition: "62% 45%"
-    - year: "2025"
+    - id: nursid-porto-2025
+      year: "2025"
+      month: 5
+      title: "Second prize, innovative ideas and projects"
+      org: "NursID Spring School 2025, Porto School of Nursing (ESEP)"
+      description: "Co-author of the project “Hybrid Type II Implementation Study of the Reserved Therapeutic Space in Acute Mental Health Units in Spain (RTS: I-SPAIN)”, presented in Porto in May 2025."
+      certificate: "certificados/2025-nursid-porto-segundo-premio.pdf"
+    - id: aeesme-logrono-2025
+      year: "2025"
+      month: 4
       title: "First prize, poster"
       org: "42nd Spanish National Mental Health Nursing Congress (AEESME), Logroño"
+      certificate: "certificados/2025-aeesme-logrono-primer-premio-poster.pdf"
       description: "Co-author of the poster “Regulación emocional y Salud Mental Positiva en estudiantes de enfermería: implicaciones para la futura práctica asistencial” (in Spanish)."
+      photo: "/images/premio-aeesme-logrono.jpg"
+      photoAlt: "Khadija El Abidi, centre, in a green dress, on stage at the AEESME congress award ceremony in Logroño."
+      photoPosition: "45% 40%"
 
 investigacion:
   title: Research

@@ -94,6 +94,39 @@ export default defineContentConfig({
         })
       })
     }),
+    // Fichas de los premios, content/premios/<idioma>.yml: lo que se ve en la ventana que se abre
+    // al pulsar cada tarjeta. Lo básico de cada premio (título, entidad, fecha, foto, certificado)
+    // sale de content/home; aquí va lo que amplía la ficha, unido por «id».
+    premios: defineCollection({
+      type: 'data',
+      source: 'premios/*.yml',
+      schema: z.object({
+        // Rótulos de los datos de cada ficha.
+        labels: z.object({
+          place: z.string(),
+          work: z.string(),
+          authors: z.string(),
+          role: z.string(),
+          amount: z.string(),
+          links: z.string(),
+          certificate: z.string(),
+          thesis: z.string()
+        }),
+        items: z.array(z.object({
+          id: z.string(),
+          place: z.string().optional(),
+          // Trabajo premiado (título tal como figura en el certificado o la fuente).
+          work: z.string().optional(),
+          // Autoría en el orden del certificado; AwardFicha.vue resalta el nombre de Khadija («Abidi»).
+          authors: z.array(z.string()).optional(),
+          role: z.string().optional(),
+          amount: z.string().optional(),
+          paragraphs: z.array(z.string()),
+          // Noticias, artículos y documentos relacionados (enlaces externos o rutas internas).
+          links: z.array(z.object({ label: z.string(), href: z.string(), source: z.string().optional() })).optional()
+        }))
+      })
+    }),
     // One YAML file per language (same codes as the i18n locales): content/home/es.yml, ca.yml, en.yml
     home: defineCollection({
       type: 'data',
@@ -125,7 +158,12 @@ export default defineContentConfig({
           title: z.string(),
           subtitle: z.string().optional(),
           items: z.array(z.object({
+            // Identificador del premio: une la tarjeta con su ficha en content/premios/<idioma>.yml.
+            // Igual en los tres idiomas.
+            id: z.string(),
             year: z.string().optional(), // sin año confirmado, se omite
+            // Mes (1–12), solo si está confirmado. Se muestra abreviado delante del año, en el idioma de la página.
+            month: z.number().int().min(1).max(12).optional(),
             title: z.string(),
             org: z.string(),
             description: z.string(),
@@ -136,6 +174,9 @@ export default defineContentConfig({
             // Qué parte de la foto se ve al recortarla (object-position), p. ej. "50% 22%" para
             // una foto vertical en la que importan la cara y lo que sostiene. Por defecto, el centro.
             photoPosition: z.string().optional(),
+            // Certificado del premio en public/certificados/, sin barra inicial
+            // («certificados/….pdf»). Todavía no se muestra; al enlazarlo, anteponer la ruta base.
+            certificate: z.string().optional(),
             // Enlace en la tarjeta (p. ej. el premio de la tesis lleva a «/tesis»).
             link: link.optional()
           })),

@@ -1,0 +1,162 @@
+labels:
+  place: Lloc
+  work: Treball premiat
+  authors: Autoria
+  role: El meu paper
+  amount: Dotació
+  links: Documents i notícies
+  certificate: Certificat del premi (PDF)
+  thesis: Conèixer la tesi
+items:
+- id: tesis-ub-coib-2026
+  place: L’Hospitalet de Llobregat, Nit de la Recerca del COIB
+  work: 'Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España'
+  role: Autora de la tesi doctoral, dirigida per Antonio Rafael Moreno Poyato i Juan Francisco Roldán Merino, amb la tutoria de Maria Teresa Lluch Canut.
+  paragraphs:
+  - La Càtedra d’Infermeria UB-COIB, de la Universitat de Barcelona i el Col·legi Oficial d’Infermeres i Infermers de Barcelona, premia cada any la millor tesi doctoral en Infermeria. El premi es va lliurar el 2 d’octubre de 2026.
+  - 'La meva tesi, defensada el 29 de novembre de 2024 al programa de doctorat en Infermeria i Salut de la UB, dissenya i avalua l’Espai Terapèutic Reservat: un temps pactat entre la infermera i la persona ingressada per parlar del que a ella li importa.'
+  amount: 800 €
+  links:
+  - label: La tesi al repositori de la Universitat de Barcelona
+    source: Dipòsit Digital de la UB
+    href: https://hdl.handle.net/2445/218482
+  - label: El COIB celebra la nova edició de la Nit de la Recerca
+    href: https://www.coib.cat/ca-es/actualitat/noticies-del-col-legi/el-coib-celebra-la-nova-edicio-de-la-nit-de-la-recerca.html
+    source: Col·legi Oficial d’Infermeres i Infermers de Barcelona, 7/10/2026
+- id: valdecilla-2026
+  place: Santander, XIV Jornadas de Innovación y Desarrollo Valdecilla
+  work: 'Espacio Terapéutico Reservado: estudio híbrido de implementación y efectividad de una intervención enfermera para mejorar los resultados de salud de personas en unidades de salud mental en España'
+  role: Investigadora principal, al capdavant d’un equip de 22 investigadors de vuit comunitats autònomes.
+  amount: 4.000 €
+  paragraphs:
+  - La Convocatòria Nacional de Projectes de Recerca en Infermeria Valdecilla l’organitza la Direcció d’Infermeria de l’Hospital Universitario Marqués de Valdecilla amb l’IDIVAL i el patrocini de la Fundación Caja Cantabria. En la 28a edició va repartir 10.000 € entre tres projectes, i el nostre va rebre el de Millor Projecte.
+  - 'El projecte porta l’Espai Terapèutic Reservat de la tesi a unitats d’aguts de tot Espanya: estudia com implantar-lo i si millora la qualitat percebuda de les cures i la recuperació personal, i redueix la coerció. L’equip és de Catalunya, Madrid, Andalusia, el País Valencià, Canàries, Galícia, Astúries i La Rioja.'
+  - El vaig presentar el 26 de novembre de 2026 a les jornades, on es va lliurar el premi.
+  links:
+  - label: Un proyecto para humanizar las unidades de salud mental gana la 28.ª Convocatoria Nacional de Investigación en Enfermería Valdecilla (en castellà)
+    source: Hospital Universitario Marqués de Valdecilla, 27/11/2026
+    href: https://www.humv.es/2026/11/27/un-proyecto-para-humanizar-las-unidades-de-salud-mental-gana-la-28-convocatoria-nacional-de-investigacion-enfermeria-valdecilla/
+  - label: Programa de les XIV Jornadas de Innovación y Desarrollo Valdecilla
+    source: Jornadas de Innovación y Desarrollo Valdecilla
+    href: https://www.jornadasinnovacionydesarrollovaldecilla.com/programa.html
+- id: codem-2026
+  place: Madrid, 21è Encuentro AEESME/Comunidad de Madrid, al CODEM
+  role: Investigadora principal, amb un equip de la Facultat d’Infermeria de la Universitat de Barcelona.
+  amount: 4.500 €
+  paragraphs:
+  - És la primera edició del Premi d’Innovació en Cures de Salut Mental, que convoquen l’Asociación Española de Enfermería de Salud Mental (AEESME) i el Col·legi Oficial d’Infermeria de Madrid (CODEM). Es va lliurar el novembre de 2026.
+  - El premi reconeix projectes innovadors liderats per infermeres de salut mental. El treball premiat es publicarà a la Revista Española de Enfermería de Salud Mental.
+  authors:
+  - Khadija El Abidi El Ghazouani
+  - Sara Sánchez-Balcells
+  - Montserrat Puig Llobet
+  - Maria Teresa Lluch Canut
+  - Cristina Esquinas López
+  - Juan Francisco Roldán-Merino
+  - Antonio Rafael Moreno Poyato
+  links:
+  - label: La Dra. Khadija El Abidi guanya el I Premi d’Innovació en Cures de Salut Mental de l’AEESME i el CODEM
+    source: Facultat d’Infermeria de la UB, 26/11/2026
+    href: https://web.ub.edu/ca/web/facultat-infermeria/w/la-dra.-khadija-el-abidi-guanya-el-i-premi-d-innovaci%C3%B3-en-cures-de-salut-mental-de-l-aeesme-i-el-codem
+  - label: La Infermeria de Salut Mental reivindica el seu paper transformador en la 21a Trobada AEESME/Comunitat de Madrid (en castellà)
+    source: Col·legi Oficial d’Infermeria de Madrid, 24/11/2026
+    href: https://www.codem.es/noticias/enfermeria-salud-mental-reivindica-su-papel-transformador-en-21-encuentro-aeesme-comunidad-madrid
+  - label: Bases del I Premi d’Innovació en Cures de Salut Mental (en castellà)
+    href: https://www.aeesme.org/wp-content/uploads/2026/05/BASES-I-PREMIO-INNOVACION-EN-CUIDADOS-DE-SALUD-MENTAL-AEESME.pdf
+    source: AEESME
+- id: ccism-lleida-2026
+  place: Lleida, VIII Congrés Català d’Infermeria de Salut Mental (15 i 16 d’octubre)
+  work: 'La relación terapéutica enfermera-persona atendida en los procesos de recuperación personal en unidades de hospitalización de salud mental: una scoping review'
+  role: Segona autora. La primera autora, a nom de qui és el certificat, és Delia Ibáñez Salvador.
+  paragraphs:
+  - El Congrés Català d’Infermeria de Salut Mental l’organitza l’Associació Catalana d’Infermeria de Salut Mental (ASCISAM). A l’edició de Lleida, aquesta comunicació va rebre el segon premi a la millor comunicació oral.
+  - És una revisió d’abast del que s’ha publicat sobre com la relació terapèutica entre la infermera i la persona atesa influeix en la seva recuperació personal durant l’ingrés.
+  - 'Al mateix congrés vaig fer una ponència sobre l’Espai Terapèutic Reservat a la taula «Recerca: Cultivar».'
+  links:
+  - label: VIII Congrés Català d’Infermeria de Salut Mental
+    source: ASCISAM
+    href: https://ccism.ascisam.cat/
+- id: aeesme-coruna-2026
+  place: A Coruña, XLIII Congrés Nacional d’Infermeria de Salut Mental
+  work: Relación entre el uso problemático de Internet y la empatía multidimensional en los trabajadores sanitarios
+  authors:
+  - Omar Shdaifat Shdaifat
+  - Delia Ibáñez Salvador
+  - Sara García Herrero
+  - Khadija El Abidi El Ghazouani
+  - Zaida Agüera Imbernón
+  role: Coautora (quarta signant).
+  paragraphs:
+  - El Congrés Nacional de l’Asociación Española de Enfermería de Salud Mental (AEESME) premia cada any les millors comunicacions. Aquest pòster va rebre el primer premi en la modalitat de pòster, amb certificat del 25 de març de 2026.
+  - 'L’estudi analitza si l’ús problemàtic d’Internet es relaciona amb l’empatia, en les seves diferents dimensions, de les persones que treballen en l’àmbit sanitari. És un estudi transversal amb 405 professionals d’hospital: l’ús problemàtic d’Internet es va associar amb puntuacions més altes de fantasia i de malestar personal.'
+  links:
+  - label: El pòster premiat (PDF, en castellà)
+    href: https://www.aeesme.org/wp-content/uploads/2026/05/Relacion-entre-el-uso-problematico-de-Internet-.pdf
+    source: AEESME
+  - label: Nota de premsa i conclusions del XLIII Congrés Nacional (en castellà)
+    source: AEESME
+    href: https://www.aeesme.org/wp-content/uploads/2026/03/NOTA-DE-PRENSA-Y-CONCLUSIONES-XLIII-CONGRESO-NACIONAL-DE-ENFERMERIA-DE-SALUD-MENTAL.pdf
+  - label: Comunicacions premiades als congressos de l’AEESME (en castellà)
+    source: AEESME
+    href: https://www.aeesme.org/actividades-cientificas/comunicaciones-premiadas/comunicaciones-premiadas/
+- id: ascisam-2025
+  place: Barcelona, Jornada Catalana d’Infermeria de Salut Mental i Addiccions «Salut mental. Salut amb drets»
+  work: 'Impacte de l’Espai Terapèutic Reservat en la millora de la relació terapèutica infermera–pacient: assaig multicèntric aleatoritzat en unitats d’aguts de salut mental d’Espanya'
+  authors:
+  - Khadija El Abidi El Ghazouani
+  - Juan Francisco Roldán Merino
+  - Antonio Rafael Moreno Poyato
+  role: Primera autora.
+  amount: 1.500 €
+  paragraphs:
+  - És la sisena edició del Premi de recerca de l’Associació Catalana d’Infermeria de Salut Mental (ASCISAM). El treball va rebre el primer premi al millor treball finalitzat el 16 d’octubre de 2025.
+  - 'Presenta els resultats de l’assaig de la tesi, fet en 12 unitats d’aguts de salut mental d’Espanya amb 271 participants: mesura si l’Espai Terapèutic Reservat millora la relació terapèutica.'
+  links:
+  - label: La Facultat d’Infermeria, present a la VI edició dels Premis de l’ASCISAM
+    source: Facultat d’Infermeria de la UB, 24/10/2025
+    href: https://web.ub.edu/ca/web/facultat-infermeria/w/la-facultat-d-infermeria-present-a-la-vi-edici%C3%B3-dels-premis-de-l%C2%B4associaci%C3%B3-catalana-d%C2%B4-infermeria-de-salut-mental
+  - label: Article amb els resultats de l’assaig, Journal of Psychiatric and Mental Health Nursing, 2026 (en anglès)
+    href: https://doi.org/10.1111/jpm.70095
+    source: Roviralta-Vilella, El-Abidi et al.
+  - label: Protocol de l’estudi, Nursing Open, 2023 (en anglès)
+    href: https://doi.org/10.1002/nop2.1750
+    source: Moreno-Poyato, El Abidi et al.
+- id: nursid-porto-2025
+  place: Porto, Escola Superior de Enfermagem do Porto (del 5 al 9 de maig)
+  work: 'Hybrid Type II Implementation Study of the Reserved Therapeutic Space in Acute Mental Health Units in Spain (RTS: I-SPAIN)'
+  authors:
+  - Delia Ibáñez Salvador
+  - Júlia Rolduà Ros
+  - Khadija El Abidi El Ghazouani
+  - Antonio Rafael Moreno Poyato
+  role: Coautora (tercera signant).
+  paragraphs:
+  - La NursID Spring School és una escola de primavera de recerca en infermeria de l’Escola Superior de Enfermagem do Porto. A l’edició de 2025, el projecte va rebre el segon premi en la categoria d’idees i projectes innovadors.
+  - És el disseny d’un estudi per portar l’Espai Terapèutic Reservat a unitats d’aguts d’Espanya, la mateixa línia del projecte que després va guanyar la convocatòria Valdecilla.
+  links:
+  - label: NursID Spring School 2025 (en portuguès)
+    href: https://nursid.esenf.pt/nursid-2025/
+    source: Escola Superior de Enfermagem do Porto
+- id: aeesme-logrono-2025
+  place: Logronyo, XLII Congrés Nacional i 4a Conferència Internacional d’Infermeria de Salut Mental
+  work: 'Regulación emocional y Salud Mental Positiva en estudiantes de enfermería: implicaciones para la futura práctica asistencial'
+  authors:
+  - Zaida Agüera Imbernón
+  - Sara Sánchez Balcells
+  - M.ª Aurelia Sánchez Ortega
+  - Khadija El Abidi El Ghazouani
+  - Montserrat Puig Llobet
+  role: Coautora (quarta signant).
+  paragraphs:
+  - Al congrés de l’Asociación Española de Enfermería de Salud Mental (AEESME) de 2025, aquest pòster va rebre el primer premi en la modalitat de pòster, amb certificat de l’11 d’abril de 2025.
+  - L’estudi relaciona la regulació emocional amb la salut mental positiva de l’alumnat d’infermeria i el que això suposa per a la seva pràctica futura.
+  links:
+  - label: El pòster premiat (PDF, en castellà)
+    href: https://www.aeesme.org/wp-content/uploads/2025/04/Primer-premio-poster-.pdf
+    source: AEESME
+  - label: Comunicacions premiades als congressos de l’AEESME (en castellà)
+    source: AEESME
+    href: https://www.aeesme.org/actividades-cientificas/comunicaciones-premiadas/comunicaciones-premiadas/
+  - label: 'Article relacionat: «Regulació emocional i salut mental positiva en estudiants d’infermeria», REIRE, 2025'
+    href: https://doi.org/10.1344/reire.50194
+    source: Agüera, Sánchez-Balcells, Sánchez-Ortega, El-Abidi et al.

@@ -1,29 +1,89 @@
 <script setup lang="ts">
-defineProps<{
+const props = defineProps<{
+  // Fichas de content/premios/<idioma>.yml: lo que se ve en el panel de cada premio.
+  fichas?: { labels: Record<string, string>, items: { id: string }[] }
   premios: {
     title: string
     subtitle?: string
-    items: { year?: string, title: string, org: string, description: string, photo?: string, photoAlt?: string, photoPosition?: string, link?: { label: string, href: string } }[]
+    items: { id: string, year?: string, month?: number, title: string, org: string, description: string, photo?: string, photoAlt?: string, photoPosition?: string, certificate?: string, link?: { label: string, href: string } }[]
     more?: { label: string, text: string }
   }
 }>()
 
-const { t } = useI18n()
-const localePath = useLocalePath()
+const { t, locale } = useI18n()
+// Mes del premio en forma corta y en el idioma activo («oct», «oct.», «Oct»), sin escribir los
+// nombres en los YAML. Solo el mes: el año va aparte.
+const monthLabel = (m?: number) =>
+  m ? new Intl.DateTimeFormat(locale.value, { month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, m - 1, 15))) : ''
 
-// Los premios van en una pista (.awards__track). En el diseño actual es una lista normal; las
-// variantes de carrusel (app/assets/css/variants.css) la convierten en una fila con scroll
-// horizontal y muestran las flechas, que aquí avanzan de tarjeta en tarjeta.
+// Los premios van en una pista (.awards__track): una fila con scroll horizontal (main.css). Las
+// flechas avanzan de tarjeta en tarjeta, y el contador dice qué premios se ven («1–3 de 8»).
 const track = ref<HTMLElement | null>(null)
 const atStart = ref(true)
 const atEnd = ref(false)
 const visible = ref({ from: 1, to: 1 })
-// Tarjeta girada con un toque (en pantallas táctiles no hay cursor encima).
-const flipped = ref<number | null>(null)
-// Con ratón ya gira al pasar por encima; el toque solo cuenta donde no hay cursor.
-const toggle = (i: number) => {
-  if (window.matchMedia('(hover: hover)').matches) return
-  flipped.value = flipped.value === i ? null : i
+// Ventana con la ficha del premio: se abre al pulsar la tarjeta (clic, toque o Intro) y se
+// cierra con el botón, con Escape o pulsando fuera. Va en <Teleport> al <body>, centrada y con
+// posición fija, para que la pista del carrusel no la recorte. Mientras está abierta, la página
+// no se desplaza por detrás.
+const panel = ref<HTMLElement | null>(null)
+const open = ref<number | null>(null)
+const openAward = computed(() => {
+  if (open.value === null) return null
+  const card = props.premios.items[open.value]!
+  return { ...card, ...props.fichas?.items.find(f => f.id === card.id) }
+})
+// Tarjeta de la que sale la ventana: se oculta mientras está abierta, para que parezca que la
+// ventana es la propia tarjeta ampliada, y vuelve a verse cuando la ventana termina de encogerse.
+const source = ref<number | null>(null)
+const show = async (i: number) => {
+  source.value = i
+  open.value = i
+  document.documentElement.classList.add('has-award-panel')
+  await nextTick()
+  panel.value?.querySelector<HTMLElement>('.award-panel__close')?.focus({ preventScroll: true })
+}
+const hide = () => {
+  if (open.value === null) return
+  open.value = null
+  document.documentElement.classList.remove('has-award-panel')
+}
+
+// Animación: la ventana sale de la tarjeta pulsada (crece desde su posición y su tamaño hasta los
+// suyos) y al cerrarse vuelve a ella. El contenido aparece cuando la ventana ya casi ha crecido,
+// para que no se vea el texto deformado. Sin movimiento (prefers-reduced-motion), solo un fundido.
+const EASE = 'cubic-bezier(0.2, 0.8, 0.2, 1)'
+const fromCard = (box: HTMLElement) => {
+  const card = source.value === null ? null : track.value?.children[source.value]?.getBoundingClientRect()
+  if (!card) return null
+  const r = box.getBoundingClientRect()
+  return `translate(${card.left - r.left}px, ${card.top - r.top}px) scale(${card.width / r.width}, ${card.height / r.height})`
+}
+const still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+const animIn = (el: Element, done: () => void) => {
+  const box = el.querySelector<HTMLElement>('.award-panel')!
+  const from = still() ? null : fromCard(box)
+  el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' })
+  if (!from) { box.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 }).finished.then(done); return }
+  for (const c of box.children) c.animate([{ opacity: 0 }, { opacity: 0, offset: 0.45 }, { opacity: 1 }], { duration: 440, easing: 'ease-out' })
+  box.animate([{ transform: from }, { transform: 'none' }], { duration: 440, easing: EASE }).finished.then(done)
+}
+const animOut = (el: Element, done: () => void) => {
+  const box = el.querySelector<HTMLElement>('.award-panel')!
+  const to = still() ? null : fromCard(box)
+  const end = () => {
+    done()
+    const i = source.value
+    source.value = null
+    if (i !== null) nextTick(() => track.value?.querySelectorAll<HTMLElement>('.award__hit')[i]?.focus({ preventScroll: true }))
+  }
+  el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-in', fill: 'forwards' })
+  if (!to) { box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' }).finished.then(end); return }
+  for (const c of box.children) c.animate([{ opacity: 1 }, { opacity: 0, offset: 0.4 }, { opacity: 0 }], { duration: 320, fill: 'forwards' })
+  box.animate([{ transform: 'none' }, { transform: to }], { duration: 320, easing: 'cubic-bezier(0.4, 0, 0.6, 1)', fill: 'forwards' }).finished.then(end)
+}
+const onKey = (e: KeyboardEvent) => {
+  if (e.key === 'Escape') hide()
 }
 
 const update = () => {
@@ -53,24 +113,20 @@ const step = (dir: number) => {
   el.scrollTo({ left: target ?? (dir > 0 ? el.scrollWidth : 0), behavior: 'smooth' })
 }
 
-// Trama de puntos de la variante «Mosaico con trama»: puntos que crecen hacia la esquina
-// inferior derecha (viewBox de 320 × 240, un punto cada 20).
-const dots = Array.from({ length: 16 * 12 }, (_, n) => {
-  const x = (n % 16) * 20 + 10
-  const y = Math.floor(n / 16) * 20 + 10
-  const t = (x / 320 + y / 240) / 2
-  return { x, y, r: +(8.5 * t ** 2.4).toFixed(2) }
-}).filter(d => d.r >= 0.8)
-
 let observer: ResizeObserver | undefined
 onMounted(() => {
+  document.addEventListener('keydown', onKey)
   update()
   // También se vigilan las tarjetas: al cambiar de variante, la pista puede pasar a tener
   // scroll horizontal sin que cambie su propio tamaño.
   observer = new ResizeObserver(update)
   if (track.value) for (const el of [track.value, ...track.value.children]) observer.observe(el)
 })
-onBeforeUnmount(() => observer?.disconnect())
+onBeforeUnmount(() => {
+  observer?.disconnect()
+  document.removeEventListener('keydown', onKey)
+  hide()
+})
 </script>
 
 <template>
@@ -93,43 +149,23 @@ onBeforeUnmount(() => observer?.disconnect())
       <div id="premios-track" ref="track" class="awards__track" @scroll.passive="update">
         <article
           v-for="(a, i) in premios.items"
-          :key="i"
+          :key="a.id"
           class="award"
-          :class="{ 'is-flipped': flipped === i }"
-          @click="toggle(i)"
+          :class="{ 'is-open': open === i, 'is-source': source === i }"
         >
-          <!-- .award__card no pinta nada en el diseño actual (display: contents); en los
-               carruseles es la tarjeta que gira. Por detrás, la foto de la entrega. -->
+          <!-- El botón cubre toda la tarjeta y abre la ventana con la ficha. -->
+          <button type="button" class="award__hit" :aria-label="a.title" :aria-expanded="open === i" aria-haspopup="dialog" @click="show(i)" />
+          <!-- .award__card es la tarjeta que gira al pasar el cursor; por detrás, la foto de la entrega. -->
           <div class="award__card">
-            <!-- Motivos de fondo del bloque de la tesis, uno por variante del Mosaico (año,
-                 sello, trama y ola). Ocultos salvo en esas variantes (variants.css). -->
-            <div v-if="i === 0" class="award__deco" aria-hidden="true">
-              <span v-if="a.year" class="deco-ano">{{ a.year.slice(-2) }}</span>
-              <svg class="deco-sello" viewBox="0 0 200 200">
-                <defs><path id="deco-sello-path" d="M100 26a74 74 0 1 1 0 148a74 74 0 1 1 0-148" /></defs>
-                <circle cx="100" cy="100" r="98" />
-                <circle class="deco-sello__ring" cx="100" cy="100" r="56" />
-                <text class="deco-sello__label"><textPath href="#deco-sello-path" textLength="462" lengthAdjust="spacing">{{ t('awardSeal') }}</textPath></text>
-                <text v-if="a.year" class="deco-sello__year" x="100" y="100" text-anchor="middle" dominant-baseline="central">{{ a.year }}</text>
-              </svg>
-              <svg class="deco-trama" viewBox="0 0 320 240" preserveAspectRatio="xMaxYMax meet">
-                <circle v-for="(d, n) in dots" :key="n" :cx="d.x" :cy="d.y" :r="d.r" />
-              </svg>
-              <svg class="deco-ola" viewBox="0 0 800 300" preserveAspectRatio="none">
-                <path d="M0 70C170 10 330 120 520 60S730 10 800 40V300H0Z" />
-                <path class="deco-ola__line" d="M0 40C170 -20 330 90 520 30S730 -20 800 10" />
-                <path class="deco-ola__line" d="M0 100C170 40 330 150 520 90S730 40 800 70" />
-              </svg>
-            </div>
-            <div v-if="a.year" class="award__year">{{ a.year }}</div>
+            <div v-if="a.year" class="award__year"><time :datetime="a.month ? `${a.year}-${String(a.month).padStart(2, '0')}` : a.year"><template v-if="a.month"><span class="award__month">{{ monthLabel(a.month) }}</span>&nbsp;</template>{{ a.year }}</time></div>
             <div class="award__body">
               <div>
                 <h3 class="award__title">{{ a.title }}</h3>
                 <div class="award__org">{{ a.org }}</div>
               </div>
               <p>{{ a.description }}</p>
-              <!-- @click.stop: en táctil, el toque en el enlace navega en lugar de girar la tarjeta. -->
-              <NuxtLink v-if="a.link" :to="localePath(a.link.href)" class="award__link" @click.stop>{{ a.link.label }}<span aria-hidden="true"> →</span></NuxtLink>
+              <!-- Solo un rótulo: lo que se pulsa es .award__hit, que cubre la tarjeta. -->
+              <span class="award__link" aria-hidden="true">{{ t('awardMore') }} +</span>
             </div>
             <figure class="award__back" :aria-hidden="a.photo ? undefined : 'true'">
               <NuxtImg v-if="a.photo" :src="a.photo" :alt="a.photoAlt ?? ''" :style="a.photoPosition ? { objectPosition: a.photoPosition } : undefined" sizes="400px sm:600px lg:800px" format="webp" loading="lazy" />
@@ -147,5 +183,28 @@ onBeforeUnmount(() => observer?.disconnect())
         <p class="muted-light">{{ premios.more.text }}</p>
       </details>
     </div>
+    <Teleport to="body">
+      <Transition :css="false" @enter="animIn" @leave="animOut">
+        <div v-if="openAward" class="award-panel__backdrop" @click.self="hide">
+        <div ref="panel" class="award-panel" :class="{ 'award-panel--photo': openAward.photo }" role="dialog" aria-modal="true" :aria-labelledby="`award-panel-${openAward.id}`">
+          <button type="button" class="award-panel__close" :aria-label="t('close')" @click="hide">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+          <figure v-if="openAward.photo" class="award-panel__photo">
+            <NuxtImg :src="openAward.photo" :alt="openAward.photoAlt ?? ''" :style="openAward.photoPosition ? { objectPosition: openAward.photoPosition } : undefined" sizes="100vw md:600px" format="webp" />
+          </figure>
+          <div class="award-panel__content">
+            <header class="award-panel__head">
+              <p v-if="openAward.year" class="prize__date">{{ openAward.month ? `${monthLabel(openAward.month)} ` : '' }}{{ openAward.year }}</p>
+              <h3 :id="`award-panel-${openAward.id}`" class="award-panel__title">{{ openAward.title }}</h3>
+              <p class="prize__org">{{ openAward.org }}</p>
+            </header>
+            <AwardFicha v-if="fichas" :award="openAward" :labels="fichas.labels as any" />
+            <p v-else>{{ openAward.description }}</p>
+          </div>
+        </div>
+        </div>
+      </Transition>
+    </Teleport>
   </section>
 </template>

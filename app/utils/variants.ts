@@ -13,36 +13,8 @@ export type SectionVariants = {
   variants: { key: string, label: string }[]
 }
 
-export const SECTION_VARIANTS: SectionVariants[] = [
-  {
-    section: 'perfil',
-    label: 'Sobre mí',
-    base: 'Título grande',
-    variants: [
-      { key: 'indice', label: 'Índice' },
-      { key: 'margen', label: 'Margen' },
-      { key: 'ficha', label: 'Ficha' },
-      { key: 'revista', label: 'Revista' }
-    ]
-  },
-  {
-    section: 'premios',
-    label: 'Premios',
-    base: 'Titular y lista',
-    variants: [
-      { key: 'carrusel', label: 'Carrusel' },
-      { key: 'destacado', label: 'Carrusel destacado' },
-      { key: 'contador', label: 'Carrusel con contador' },
-      { key: 'mosaico', label: 'Mosaico' },
-      // El Mosaico con un motivo de fondo en el bloque de la tesis. Las claves empiezan por
-      // «mosaico» para que les valgan las reglas del Mosaico ([data-v-premios^='mosaico']).
-      { key: 'mosaico-ano', label: 'Mosaico con año' },
-      { key: 'mosaico-sello', label: 'Mosaico con sello' },
-      { key: 'mosaico-trama', label: 'Mosaico con trama' },
-      { key: 'mosaico-ola', label: 'Mosaico con ola' },
-      { key: 'cronologia', label: 'Cronología' }
-    ]
-  }
-]
+// Vacía desde el 2026-11-27: en «Sobre mí» se eligió «Título grande» y en «Premios», «Carrusel
+// con contador» (ya en main.css). Para una nueva ronda, añadir aquí la sección y sus variantes.
+export const SECTION_VARIANTS: SectionVariants[] = []
 
 export const VARIANTS_STORAGE_KEY = 'kadi-variantes'

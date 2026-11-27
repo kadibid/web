@@ -1,0 +1,162 @@
+labels:
+  place: Place
+  work: Awarded work
+  authors: Authors
+  role: My role
+  amount: Prize
+  links: Documents and news
+  certificate: Award certificate (PDF)
+  thesis: About the thesis
+items:
+- id: tesis-ub-coib-2026
+  place: L’Hospitalet de Llobregat, COIB Research Night
+  work: 'Impacto de la intervención enfermera «Espacio Terapéutico Reservado» sobre la calidad de relación terapéutica: un estudio de intervención en unidades de agudos de salud mental en España'
+  role: Author of the doctoral thesis, supervised by Antonio Rafael Moreno Poyato and Juan Francisco Roldán Merino, with Maria Teresa Lluch Canut as tutor.
+  paragraphs:
+  - The UB-COIB Nursing Chair, of the University of Barcelona and the Barcelona Official College of Nurses, awards the best doctoral thesis in Nursing every year. The award was presented on 2 October 2026.
+  - 'My thesis, defended on 29 November 2024 in the UB doctoral programme in Nursing and Health, designs and evaluates the Reserved Therapeutic Space: an agreed time between the nurse and the person admitted to talk about what matters to them.'
+  amount: €800
+  links:
+  - label: The thesis in the University of Barcelona repository (in Spanish)
+    source: Dipòsit Digital de la UB
+    href: https://hdl.handle.net/2445/218482
+  - label: COIB celebrates the new edition of its Research Night (in Catalan)
+    href: https://www.coib.cat/ca-es/actualitat/noticies-del-col-legi/el-coib-celebra-la-nova-edicio-de-la-nit-de-la-recerca.html
+    source: Barcelona Official College of Nurses, 7/10/2026
+- id: valdecilla-2026
+  place: Santander, 14th Valdecilla Innovation and Development Conference
+  work: 'Espacio Terapéutico Reservado: estudio híbrido de implementación y efectividad de una intervención enfermera para mejorar los resultados de salud de personas en unidades de salud mental en España'
+  role: Principal investigator, leading a team of 22 researchers from eight Spanish regions.
+  amount: €4,000
+  paragraphs:
+  - The Valdecilla National Call for Nursing Research Projects is run by the Nursing Directorate of the Marqués de Valdecilla University Hospital with IDIVAL, sponsored by the Fundación Caja Cantabria. Its 28th edition shared €10,000 among three projects, and ours received the Best Project award.
+  - 'The project takes the Reserved Therapeutic Space from the thesis to acute units across Spain: it studies how to implement it and whether it improves perceived quality of care and personal recovery, and reduces coercion. The team comes from Catalonia, Madrid, Andalusia, Valencia, the Canary Islands, Galicia, Asturias and La Rioja.'
+  - I presented it on 26 November 2026 at the conference, where the award was presented.
+  links:
+  - label: A project to humanise mental health units wins the 28th Valdecilla National Call for Nursing Research (in Spanish)
+    source: Marqués de Valdecilla University Hospital, 27/11/2026
+    href: https://www.humv.es/2026/11/27/un-proyecto-para-humanizar-las-unidades-de-salud-mental-gana-la-28-convocatoria-nacional-de-investigacion-enfermeria-valdecilla/
+  - label: Programme of the 14th Valdecilla Innovation and Development Conference (in Spanish)
+    source: Jornadas de Innovación y Desarrollo Valdecilla
+    href: https://www.jornadasinnovacionydesarrollovaldecilla.com/programa.html
+- id: codem-2026
+  place: Madrid, 21st AEESME/Community of Madrid meeting, at CODEM
+  role: Principal investigator, with a team from the Faculty of Nursing of the University of Barcelona.
+  amount: €4,500
+  paragraphs:
+  - This is the first edition of the Mental Health Care Innovation Award, convened by the Spanish Association of Mental Health Nursing (AEESME) and the Official College of Nursing of Madrid (CODEM). It was presented in November 2026.
+  - The award recognises innovative projects led by mental health nurses. The winning work is to be published in the Revista Española de Enfermería de Salud Mental.
+  authors:
+  - Khadija El Abidi El Ghazouani
+  - Sara Sánchez-Balcells
+  - Montserrat Puig Llobet
+  - Maria Teresa Lluch Canut
+  - Cristina Esquinas López
+  - Juan Francisco Roldán-Merino
+  - Antonio Rafael Moreno Poyato
+  links:
+  - label: Dr Khadija El Abidi wins the 1st Mental Health Care Innovation Award from AEESME and CODEM (in Catalan)
+    source: Faculty of Nursing, University of Barcelona, 26/11/2026
+    href: https://web.ub.edu/ca/web/facultat-infermeria/w/la-dra.-khadija-el-abidi-guanya-el-i-premi-d-innovaci%C3%B3-en-cures-de-salut-mental-de-l-aeesme-i-el-codem
+  - label: Mental health nursing asserts its transformative role at the 21st AEESME/Community of Madrid meeting (in Spanish)
+    source: Official College of Nursing of Madrid, 24/11/2026
+    href: https://www.codem.es/noticias/enfermeria-salud-mental-reivindica-su-papel-transformador-en-21-encuentro-aeesme-comunidad-madrid
+  - label: Rules of the 1st Mental Health Care Innovation Award (in Spanish)
+    href: https://www.aeesme.org/wp-content/uploads/2026/05/BASES-I-PREMIO-INNOVACION-EN-CUIDADOS-DE-SALUD-MENTAL-AEESME.pdf
+    source: AEESME
+- id: ccism-lleida-2026
+  place: Lleida, 8th Catalan Congress of Mental Health Nursing (15 and 16 October)
+  work: 'La relación terapéutica enfermera-persona atendida en los procesos de recuperación personal en unidades de hospitalización de salud mental: una scoping review'
+  role: Second author. The first author, in whose name the certificate is issued, is Delia Ibáñez Salvador.
+  paragraphs:
+  - The Catalan Congress of Mental Health Nursing is organised by the Catalan Association of Mental Health Nursing (ASCISAM). At the Lleida edition, this paper received the second prize for the best oral presentation.
+  - It is a scoping review of the literature on how the therapeutic relationship between nurse and patient shapes their personal recovery during admission.
+  - 'At the same congress I gave a talk on the Reserved Therapeutic Space in the panel «Recerca: Cultivar».'
+  links:
+  - label: 8th Catalan Congress of Mental Health Nursing (in Catalan)
+    source: ASCISAM
+    href: https://ccism.ascisam.cat/
+- id: aeesme-coruna-2026
+  place: A Coruña, 43rd National Congress of Mental Health Nursing
+  work: Relación entre el uso problemático de Internet y la empatía multidimensional en los trabajadores sanitarios
+  authors:
+  - Omar Shdaifat Shdaifat
+  - Delia Ibáñez Salvador
+  - Sara García Herrero
+  - Khadija El Abidi El Ghazouani
+  - Zaida Agüera Imbernón
+  role: Co-author (fourth author).
+  paragraphs:
+  - The National Congress of the Spanish Association of Mental Health Nursing (AEESME) awards the best papers every year. This poster received first prize in the poster category, with a certificate dated 25 March 2026.
+  - 'The study looks at whether problematic Internet use is related to empathy, in its different dimensions, among healthcare workers. It is a cross-sectional study of 405 hospital staff: problematic Internet use was associated with higher fantasy and personal distress scores.'
+  links:
+  - label: The awarded poster (PDF, in Spanish)
+    href: https://www.aeesme.org/wp-content/uploads/2026/05/Relacion-entre-el-uso-problematico-de-Internet-.pdf
+    source: AEESME
+  - label: Press release and conclusions of the 43rd National Congress (in Spanish)
+    source: AEESME
+    href: https://www.aeesme.org/wp-content/uploads/2026/03/NOTA-DE-PRENSA-Y-CONCLUSIONES-XLIII-CONGRESO-NACIONAL-DE-ENFERMERIA-DE-SALUD-MENTAL.pdf
+  - label: Awarded papers at AEESME congresses (in Spanish)
+    source: AEESME
+    href: https://www.aeesme.org/actividades-cientificas/comunicaciones-premiadas/comunicaciones-premiadas/
+- id: ascisam-2025
+  place: Barcelona, Catalan Conference on Mental Health and Addiction Nursing «Salut mental. Salut amb drets»
+  work: 'Impacte de l’Espai Terapèutic Reservat en la millora de la relació terapèutica infermera–pacient: assaig multicèntric aleatoritzat en unitats d’aguts de salut mental d’Espanya'
+  authors:
+  - Khadija El Abidi El Ghazouani
+  - Juan Francisco Roldán Merino
+  - Antonio Rafael Moreno Poyato
+  role: First author.
+  amount: €1,500
+  paragraphs:
+  - This is the sixth edition of the research award of the Catalan Association of Mental Health Nursing (ASCISAM). The work received first prize for the best completed study on 16 October 2025.
+  - 'It presents the results of the thesis trial, run in 12 acute mental health units in Spain with 271 participants: it measures whether the Reserved Therapeutic Space improves the therapeutic relationship.'
+  links:
+  - label: The Faculty of Nursing at the 6th ASCISAM Awards (in Catalan)
+    source: Faculty of Nursing, University of Barcelona, 24/10/2025
+    href: https://web.ub.edu/ca/web/facultat-infermeria/w/la-facultat-d-infermeria-present-a-la-vi-edici%C3%B3-dels-premis-de-l%C2%B4associaci%C3%B3-catalana-d%C2%B4-infermeria-de-salut-mental
+  - label: Article with the trial results, Journal of Psychiatric and Mental Health Nursing, 2026
+    href: https://doi.org/10.1111/jpm.70095
+    source: Roviralta-Vilella, El-Abidi et al.
+  - label: Study protocol, Nursing Open, 2023
+    href: https://doi.org/10.1002/nop2.1750
+    source: Moreno-Poyato, El Abidi et al.
+- id: nursid-porto-2025
+  place: Porto, Escola Superior de Enfermagem do Porto (5–9 May)
+  work: 'Hybrid Type II Implementation Study of the Reserved Therapeutic Space in Acute Mental Health Units in Spain (RTS: I-SPAIN)'
+  authors:
+  - Delia Ibáñez Salvador
+  - Júlia Rolduà Ros
+  - Khadija El Abidi El Ghazouani
+  - Antonio Rafael Moreno Poyato
+  role: Co-author (third author).
+  paragraphs:
+  - The NursID Spring School is a nursing research spring school at the Escola Superior de Enfermagem do Porto. At the 2025 edition, the project received second prize in the innovative ideas and projects category.
+  - It is the design of a study to bring the Reserved Therapeutic Space to acute units in Spain, the same line as the project that later won the Valdecilla call.
+  links:
+  - label: NursID Spring School 2025 (in Portuguese)
+    href: https://nursid.esenf.pt/nursid-2025/
+    source: Escola Superior de Enfermagem do Porto
+- id: aeesme-logrono-2025
+  place: Logroño, 42nd National Congress and 4th International Conference of Mental Health Nursing
+  work: 'Regulación emocional y Salud Mental Positiva en estudiantes de enfermería: implicaciones para la futura práctica asistencial'
+  authors:
+  - Zaida Agüera Imbernón
+  - Sara Sánchez Balcells
+  - M.ª Aurelia Sánchez Ortega
+  - Khadija El Abidi El Ghazouani
+  - Montserrat Puig Llobet
+  role: Co-author (fourth author).
+  paragraphs:
+  - At the 2025 congress of the Spanish Association of Mental Health Nursing (AEESME), this poster received first prize in the poster category, with a certificate dated 11 April 2025.
+  - The study relates emotional regulation to positive mental health in nursing students and what it means for their future practice.
+  links:
+  - label: The awarded poster (PDF, in Spanish)
+    href: https://www.aeesme.org/wp-content/uploads/2025/04/Primer-premio-poster-.pdf
+    source: AEESME
+  - label: Awarded papers at AEESME congresses (in Spanish)
+    source: AEESME
+    href: https://www.aeesme.org/actividades-cientificas/comunicaciones-premiadas/comunicaciones-premiadas/
+  - label: 'Related article: «Regulació emocional i salut mental positiva en estudiants d’infermeria», REIRE, 2025 (in Catalan)'
+    href: https://doi.org/10.1344/reire.50194
+    source: Agüera, Sánchez-Balcells, Sánchez-Ortega, El-Abidi et al.

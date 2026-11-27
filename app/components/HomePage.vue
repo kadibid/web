@@ -9,6 +9,11 @@ const { data: page } = await useAsyncData(
   () => `home-${locale.value}`,
   () => queryCollection('home').where('stem', '=', `home/${locale.value}`).first()
 )
+// Fichas de los premios (content/premios): se abren en un panel sobre cada tarjeta.
+const { data: fichas } = await useAsyncData(
+  () => `premios-fichas-${locale.value}`,
+  () => queryCollection('premios').where('stem', '=', `premios/${locale.value}`).first()
+)
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
@@ -56,7 +61,7 @@ useTitleDock()
     <main>
       <HeroSection :hero="page.hero" />
       <ProfileSection :perfil="page.perfil" />
-      <AwardsSection :premios="page.premios" />
+      <AwardsSection :premios="page.premios" :fichas="fichas ?? undefined" />
       <ResearchSection :investigacion="page.investigacion" />
       <ContactSection :contacto="page.contacto" />
     </main>

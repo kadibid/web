@@ -1,5 +1,6 @@
 <script setup lang="ts">
-defineProps<{
+const props = defineProps<{
+  name: string
   nav: {
     perfil: string
     premios: string
@@ -8,10 +9,24 @@ defineProps<{
   }
 }>()
 
+// Mismas piezas que el título de la portada (HeroSection), para animar cada palabra.
+const nameParts = computed(() => {
+  const [first = '', ...rest] = props.name.split(' ')
+  return { first, rest: rest.join(' ') }
+})
+
 // Selector de idioma: un enlace por idioma configurado en @nuxtjs/i18n,
 // que lleva a la misma página en ese idioma.
 const { t, locale, locales } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
+// El servidor no recibe el #ancla de la URL; si los enlaces lo incluyeran desde el principio,
+// al cargar /#perfil el HTML del servidor y el del cliente no coincidirían (aviso de
+// hidratación). Se añade al montar, para que cambiar de idioma siga en la misma sección.
+const mounted = ref(false)
+const langPath = (code: typeof locale.value) => {
+  const path = switchLocalePath(code)
+  return mounted.value ? path : path.split('#')[0]
+}
 
 // Below 900px the section links fold into a menu (see .topbar in main.css).
 const open = ref(false)
@@ -27,6 +42,7 @@ function close(returnFocus = false) {
 let wide: MediaQueryList | undefined
 const onWide = (e: MediaQueryListEvent) => { if (e.matches) open.value = false }
 onMounted(() => {
+  mounted.value = true
   wide = window.matchMedia('(min-width: 900px)')
   wide.addEventListener('change', onWide)
 })
@@ -36,15 +52,10 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
 <template>
   <header class="topbar" :class="{ 'topbar--open': open }" @keydown.esc="close(true)">
     <div class="topbar__inner">
-      <a href="#inicio" class="topbar__logo" @click="close()">
-        <NuxtImg
-          src="/images/firma-verde.png"
-          alt="Khadija El Abidi"
-          width="158"
-          height="46"
-          format="webp"
-          densities="x1 x2"
-        />
+      <!-- El nombre de la barra está oculto en la portada; al bajar, useTitleDock lo trae
+           desde el título de la portada (cada palabra por separado). -->
+      <a href="#inicio" class="topbar__logo topbar__name" @click="close()">
+        <span class="topbar__first">{{ nameParts.first }}</span> <span class="topbar__last">{{ nameParts.rest }}</span>
       </a>
       <button
         ref="toggle"
@@ -67,7 +78,7 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
         <NuxtLink
           v-for="l in locales"
           :key="l.code"
-          :to="switchLocalePath(l.code)"
+          :to="langPath(l.code)"
           :lang="l.code"
           :hreflang="l.language"
           :aria-label="l.name"

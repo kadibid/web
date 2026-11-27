@@ -1,0 +1,56 @@
+# Genera la web estática (pnpm generate) y la publica en GitHub Pages.
+# En el repositorio: Settings → Pages → Source: «GitHub Actions».
+name: GitHub Pages
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Una sola publicación a la vez; si llega otra, la que está en marcha termina.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Versión de pnpm: la de «packageManager» en package.json.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24 # la de mise.toml; Nuxt 4.7 no funciona con Node 20
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # Ruta base: «/<repositorio>/» en una web de proyecto, «/» con dominio propio.
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - run: pnpm generate
+        env:
+          NUXT_APP_BASE_URL: ${{ steps.pages.outputs.base_path }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .output/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

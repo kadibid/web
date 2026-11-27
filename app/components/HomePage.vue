@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const props = defineProps<{ variant?: string }>()
+import { SECTION_VARIANTS, VARIANTS_STORAGE_KEY } from '~/utils/variants'
 
 // El idioma lo decide @nuxtjs/i18n según la ruta (/, /ca, /en) y se usa
 // para cargar content/home/<idioma>.yml. La clave depende del idioma, así que
@@ -15,31 +15,44 @@ if (!page.value) {
 }
 
 // lang, dir, hreflang y og:locale los genera i18n.
-// Las variantes de diseño se activan con html[data-variant] y no se indexan.
 const i18nHead = useLocaleHead()
 useHead(() => ({
-  htmlAttrs: { ...i18nHead.value.htmlAttrs, ...(props.variant ? { 'data-variant': props.variant } : {}) },
+  htmlAttrs: i18nHead.value.htmlAttrs,
   link: i18nHead.value.link,
   meta: i18nHead.value.meta
 }))
-if (props.variant) useSeoMeta({ robots: 'noindex, nofollow' })
+
+// Variantes por sección en revisión (app/utils/variants.ts): mientras haya alguna, se muestra
+// el selector, y este script aplica la elección guardada antes de pintar la página.
+const hasVariants = SECTION_VARIANTS.length > 0
+if (hasVariants) {
+  useHead({
+    script: [{
+      key: 'section-variants',
+      tagPosition: 'head',
+      innerHTML: `try{var s=JSON.parse(localStorage.getItem(${JSON.stringify(VARIANTS_STORAGE_KEY)})||'{}');for(var k in s)document.documentElement.setAttribute('data-v-'+k,s[k])}catch(e){}`
+    }]
+  })
+}
 
 useSeoMeta({
   title: () => page.value?.seo.title,
   description: () => page.value?.seo.description,
   ogTitle: () => page.value?.seo.title,
   ogDescription: () => page.value?.seo.description,
-  ogImage: '/images/portada.jpg'
+  // Con la ruta base (en GitHub Pages sin dominio, «/<repositorio>/»).
+  ogImage: `${useRuntimeConfig().app.baseURL}images/portada.jpg`
 })
 
-// En desarrollo, la portada actual también muestra el selector de variantes para comparar.
-// En la web generada (pnpm generate) solo aparece en las páginas de variantes.
-const compareOnBase = import.meta.dev
+// Un scroll corto en la portada termina de llevar a «Sobre mí» (o de volver arriba).
+useHeroSnap()
+// Al salir de la portada, su título sube y se encoge hasta la barra superior.
+useTitleDock()
 </script>
 
 <template>
   <div v-if="page" class="site">
-    <SiteHeader :nav="page.nav" />
+    <SiteHeader :name="page.hero.name" :nav="page.nav" />
     <main>
       <HeroSection :hero="page.hero" />
       <ProfileSection :perfil="page.perfil" />
@@ -48,6 +61,6 @@ const compareOnBase = import.meta.dev
       <ContactSection :contacto="page.contacto" />
     </main>
     <SiteFooter :footer="page.footer" />
-    <VariantSwitcher v-if="variant || compareOnBase" :current="variant ?? ''" />
+    <ClientOnly v-if="hasVariants"><VariantSwitcher /></ClientOnly>
   </div>
 </template>

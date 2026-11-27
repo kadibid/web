@@ -5,7 +5,7 @@ seo:
   description: Nurse, researcher and lecturer at the Faculty of Nursing of the University of Barcelona. Talks and training on communication with critically ill patients and mental health.
 
 nav:
-  perfil: Profile
+  perfil: About me
   premios: Awards
   investigacion: Research and talks
   contacto: Contact
@@ -13,9 +13,8 @@ nav:
 hero:
   name: Khadija El Abidi
   role: Nurse, researcher and lecturer at the Faculty of Nursing of the University of Barcelona.
-  summary: PhD in Nursing. She researches communication with critically ill patients in the ICU and the therapeutic relationship in mental health. She gives talks and training for conferences, hospitals and nursing teams.
-  ctaPrimary: Get in touch about talks or training
-  ctaSecondary: See full profile
+  summary: I hold a PhD in Nursing. I research communication with critically ill patients in the ICU and the therapeutic relationship in mental health, and I give talks and training for conferences, hospitals and nursing teams.
+  ctaPrimary: Write to me
   photoAlt: Portrait of Khadija El Abidi in the cloister of the University of Barcelona
   credentials:
     - RN, MSc, PhD
@@ -24,10 +23,10 @@ hero:
     - Best Doctoral Thesis in Nursing Award · UB-COIB Chair
 
 perfil:
-  title: Profile
+  title: About me
   paragraphs:
-    - Khadija began her career as a clinical nurse. Her work with patients who could not express themselves raised the question that has guided her master’s, her PhD and her research ever since, how to improve communication between nurses and the most vulnerable people.
-    - Today she is a Lecturer (Professora Lectora) at the Faculty of Nursing of the University of Barcelona, a researcher in the NURSEARCH group and a teacher of future nurses. She publishes in international scientific journals and works with clinical teams and professional nursing associations.
+    - "I began my career as a clinical nurse. Working with patients who could not express themselves raised the question that has guided my master’s, my PhD and my research ever since: how to improve communication between nurses and the most vulnerable people."
+    - Today I am a Lecturer (Professora Lectora) at the Faculty of Nursing of the University of Barcelona, a researcher in the NURSEARCH group and a teacher of future nurses. I publish in international scientific journals and work with clinical teams and professional nursing associations.
   facts:
     - label: Education
       value: Mental Health Nurse Specialist · Bachelor’s degree in Nursing · Master’s [to be confirmed] · PhD [programme and year, to be confirmed]
@@ -36,42 +35,68 @@ perfil:
     - label: Research
       value: "NURSEARCH group: mental health, psychosocial care and complex care"
     - label: Publications
-      value: Articles in journals such as the Journal of Clinical Nursing [full list on ORCID]
-    - label: Recognition
-      value: Best Doctoral Thesis in Nursing Award, UB-COIB Chair, among other awards
+      value: More than 15 articles in international journals such as the *International Journal of Mental Health Nursing*, *Journal of Advanced Nursing* and *Journal of Clinical Nursing*
     - label: Languages
-      value: "[Spanish, Catalan, English… to be confirmed]"
+      value: Spanish, Catalan, English and Arabic
   links:
     - label: LinkedIn
+      icon: linkedin
       href: https://www.linkedin.com/in/khadijaelabidi/
     - label: ORCID
-      href: "#"
+      icon: orcid
+      href: https://orcid.org/0000-0001-7267-8388
     - label: Google Scholar
+      icon: scholar
+      href: "#"
+    - label: Instagram
+      icon: instagram
+      href: "#"
+    - label: YouTube
+      icon: youtube
+      href: "#"
+    - label: GitHub
+      icon: github
       href: "#"
 
 premios:
   title: Awards and recognition
-  subtitle: Most recent first.
   items:
-    - year: "[Year]"
-      title: Best Doctoral Thesis in Nursing Award
-      org: UB-COIB Chair
-      description: Awarded for her doctoral thesis [title to be confirmed], on communication and care for vulnerable patients.
-    - year: "[Year]"
-      title: "[Award name]"
-      org: "[Organisation or conference]"
-      description: "[Awarded work, in one line]"
-    - year: "[Year]"
-      title: "[Award name]"
-      org: "[Organisation or conference]"
-      description: "[Awarded work, in one line]"
-  more:
-    label: See more awards
-    text: "[Grants, honourable mentions and conference presentation awards]"
+    - year: "2026"
+      title: "Best Doctoral Thesis in Nursing Award"
+      org: "UB-COIB Nursing Chair"
+      description: "Awarded for my doctoral thesis on the “Reserved Therapeutic Space” nursing intervention and the therapeutic relationship in acute mental health units."
+      photo: "/images/premio-tesis.jpg"
+      photoAlt: "Khadija El Abidi holding the certificate for the Best Doctoral Thesis in Nursing Award from the UB-COIB Nursing Chair."
+      photoPosition: "50% 22%"
+    - year: "2026"
+      title: "Best Research Project Award"
+      org: "28th Valdecilla National Call for Nursing Research Projects, Santander"
+      description: "I am the principal investigator of the winning project: a study of how the Reserved Therapeutic Space is implemented, and how effective it is, in mental health units across Spain."
+    - year: "2026"
+      title: "1st Mental Health Care Innovation Award"
+      org: "AEESME and the Official College of Nursing of Madrid (CODEM)"
+      description: "First edition of the award. I am the principal investigator of the winning project, with a team from the University of Barcelona’s Faculty of Nursing. Presented at the 21st AEESME/Community of Madrid Mental Health Nursing Meeting."
+      photo: "/images/premio-innovacion-codem.jpg"
+      photoAlt: "Khadija El Abidi, centre, on stage at the 21st AEESME/Community of Madrid Meeting, at CODEM."
+    - year: "2026"
+      title: "First prize, poster"
+      org: "43rd Spanish National Mental Health Nursing Congress (AEESME), A Coruña"
+      description: "Co-author of the poster “Relación entre el uso problemático de Internet y la empatía multidimensional de los trabajadores sanitarios” (in Spanish)."
+    - year: "2025"
+      title: "First prize, completed research"
+      org: "6th Awards of the Catalan Association of Mental Health Nursing"
+      description: "For my multicentre randomised trial on how the Reserved Therapeutic Space improves the nurse–patient therapeutic relationship, run in 12 acute mental health units in Spain with 271 participants."
+      photo: "/images/premio-acism.jpg"
+      photoAlt: "Khadija El Abidi, right, presenting the award-winning study, with its title on the slide behind her."
+      photoPosition: "85% 50%"
+    - year: "2025"
+      title: "First prize, poster"
+      org: "42nd Spanish National Mental Health Nursing Congress (AEESME), Logroño"
+      description: "Co-author of the poster “Regulación emocional y Salud Mental Positiva en estudiantes de enfermería: implicaciones para la futura práctica asistencial” (in Spanish)."
 
 investigacion:
   title: Research
-  intro: Each line of research is also available as a lecture, workshop or team training, for conferences, study days, hospitals and professional associations.
+  intro: These are my two lines of research. I present their findings at conferences, study days and training sessions for professionals.
   figure:
     alt: Khadija presenting her research poster at a conference
     lead: At an international conference
@@ -89,7 +114,6 @@ investigacion:
       description: The role of the nurse–patient relationship in recovery and in reducing coercive measures during admission.
       evidence: A national study of perceived quality of care and experienced coercion among patients admitted to mental health units in Spain.
       href: "#"
-  formats: "Formats: lecture, hands-on workshop, team training and panel discussion."
 
 contacto:
   title: Contact

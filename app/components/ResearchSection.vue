@@ -7,7 +7,7 @@ defineProps<{
     evidenceLabel: string
     linkLabel: string
     lines: { area: string, title: string, description: string, evidence: string, href: string }[]
-    formats: string
+    formats?: string
   }
 }>()
 </script>
@@ -34,7 +34,7 @@ defineProps<{
           <a :href="l.href" class="link-strong">{{ investigacion.linkLabel }}</a>
         </div>
       </article>
-      <p class="muted formats">{{ investigacion.formats }}</p>
+      <p v-if="investigacion.formats" class="muted formats">{{ investigacion.formats }}</p>
     </div>
   </section>
 </template>

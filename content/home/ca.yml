@@ -5,7 +5,7 @@ seo:
   description: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona. Xerrades i formació sobre comunicació amb el pacient crític i salut mental.
 
 nav:
-  perfil: Perfil
+  perfil: Sobre mi
   premios: Premis
   investigacion: Recerca i xerrades
   contacto: Contacte
@@ -13,9 +13,8 @@ nav:
 hero:
   name: Khadija El Abidi
   role: Infermera, investigadora i professora a la Facultat d’Infermeria de la Universitat de Barcelona.
-  summary: Doctora en infermeria. Investiga la comunicació amb pacients crítics a l’UCI i la relació terapèutica en salut mental. Imparteix xerrades i formació per a congressos, hospitals i equips d’infermeria.
-  ctaPrimary: Contactar per a xerrades o formació
-  ctaSecondary: Veure el perfil complet
+  summary: Soc doctora en infermeria. Investigo la comunicació amb pacients crítics a l’UCI i la relació terapèutica en salut mental, i imparteixo xerrades i formació per a congressos, hospitals i equips d’infermeria.
+  ctaPrimary: Escriu-me
   photoAlt: Retrat de Khadija El Abidi al claustre de la Universitat de Barcelona
   credentials:
     - RN, MSc, PhD
@@ -24,10 +23,10 @@ hero:
     - Premi a la millor tesi doctoral en Infermeria · Càtedra UB-COIB
 
 perfil:
-  title: Perfil
+  title: Sobre mi
   paragraphs:
-    - La Khadija va començar la seva carrera com a infermera assistencial. D’aquella experiència amb pacients que no es podien expressar va néixer la pregunta que ha guiat el seu màster, el seu doctorat i la seva recerca, com millorar la comunicació entre la infermeria i les persones més vulnerables.
-    - Avui és Professora Lectora a la Facultat d’Infermeria de la Universitat de Barcelona, fa recerca al grup NURSEARCH i forma futures infermeres. Publica en revistes científiques internacionals i col·labora amb equips clínics i col·legis professionals.
+    - "Vaig començar la meva carrera com a infermera assistencial. D’aquella experiència amb pacients que no es podien expressar va néixer la pregunta que ha guiat el meu màster, el meu doctorat i la meva recerca: com millorar la comunicació entre la infermeria i les persones més vulnerables."
+    - Avui soc Professora Lectora a la Facultat d’Infermeria de la Universitat de Barcelona, faig recerca al grup NURSEARCH i formo futures infermeres. Publico en revistes científiques internacionals i col·laboro amb equips clínics i col·legis professionals.
   facts:
     - label: Formació
       value: Infermera especialista en Salut Mental · Grau en Infermeria · Màster [per confirmar] · Doctorat [programa i any, per confirmar]
@@ -36,42 +35,68 @@ perfil:
     - label: Recerca
       value: "Grup NURSEARCH: salut mental, cures psicosocials i cures complexes"
     - label: Publicacions
-      value: Articles en revistes com Journal of Clinical Nursing [llista completa a ORCID]
-    - label: Reconeixements
-      value: Premi a la millor tesi doctoral en Infermeria, Càtedra UB-COIB, i altres reconeixements
+      value: Més de 15 articles en revistes internacionals com *International Journal of Mental Health Nursing*, *Journal of Advanced Nursing* i *Journal of Clinical Nursing*
     - label: Idiomes
-      value: "[Català, castellano, English… per confirmar]"
+      value: Castellà, català, anglès i àrab
   links:
     - label: LinkedIn
+      icon: linkedin
       href: https://www.linkedin.com/in/khadijaelabidi/
     - label: ORCID
-      href: "#"
+      icon: orcid
+      href: https://orcid.org/0000-0001-7267-8388
     - label: Google Scholar
+      icon: scholar
+      href: "#"
+    - label: Instagram
+      icon: instagram
+      href: "#"
+    - label: YouTube
+      icon: youtube
+      href: "#"
+    - label: GitHub
+      icon: github
       href: "#"
 
 premios:
   title: Premis i reconeixements
-  subtitle: Del més recent al més antic.
   items:
-    - year: "[Any]"
-      title: Premi a la millor tesi doctoral en Infermeria
-      org: Càtedra UB-COIB
-      description: Reconeix la seva tesi doctoral [títol per confirmar], sobre comunicació i cures en pacients vulnerables.
-    - year: "[Any]"
-      title: "[Nom del premi]"
-      org: "[Entitat o congrés]"
-      description: "[Treball premiat, en una línia]"
-    - year: "[Any]"
-      title: "[Nom del premi]"
-      org: "[Entitat o congrés]"
-      description: "[Treball premiat, en una línia]"
-  more:
-    label: Veure més reconeixements
-    text: "[Beques, mencions i premis a comunicacions en congressos]"
+    - year: "2026"
+      title: "Premi a la millor tesi doctoral en Infermeria"
+      org: "Càtedra Infermeria UB-COIB"
+      description: "Reconeix la meva tesi doctoral sobre la intervenció infermera «Espai Terapèutic Reservat» i la relació terapèutica en unitats d’aguts de salut mental."
+      photo: "/images/premio-tesis.jpg"
+      photoAlt: "Khadija El Abidi sosté el diploma del premi a la millor tesi doctoral d’Infermeria de la Càtedra d’Infermeria UB-COIB."
+      photoPosition: "50% 22%"
+    - year: "2026"
+      title: "Premi al millor projecte de recerca"
+      org: "28a Convocatòria Nacional de Projectes de Recerca en Infermeria Valdecilla, Santander"
+      description: "Soc la investigadora principal del projecte premiat: un estudi d’implementació i efectivitat de l’Espai Terapèutic Reservat en unitats de salut mental de tot l’Estat."
+    - year: "2026"
+      title: "I Premi d’Innovació en Cures de Salut Mental"
+      org: "AEESME i Col·legi Oficial d’Infermeria de Madrid (CODEM)"
+      description: "Primera edició del premi. Soc la investigadora principal del projecte premiat, amb un equip de la Facultat d’Infermeria de la UB. Es va lliurar al 21è Encontre d’Infermeria de Salut Mental AEESME/Comunitat de Madrid."
+      photo: "/images/premio-innovacion-codem.jpg"
+      photoAlt: "Khadija El Abidi, al centre, a l’escenari del 21è Encontre AEESME/Comunitat de Madrid, al CODEM."
+    - year: "2026"
+      title: "Primer premi de pòster"
+      org: "XLIII Congrés Nacional d’Infermeria de Salut Mental (AEESME), A Coruña"
+      description: "Coautora del pòster «Relación entre el uso problemático de Internet y la empatía multidimensional de los trabajadores sanitarios»."
+    - year: "2025"
+      title: "Primer premi, modalitat de treball finalitzat"
+      org: "VI Premis de l’Associació Catalana d’Infermeria de Salut Mental"
+      description: "Per al meu assaig multicèntric aleatoritzat sobre l’impacte de l’Espai Terapèutic Reservat en la relació terapèutica infermera-pacient, fet en 12 unitats d’aguts de salut mental d’Espanya amb 271 participants."
+      photo: "/images/premio-acism.jpg"
+      photoAlt: "Khadija El Abidi, a la dreta, presenta l’estudi premiat; darrere, la diapositiva amb el títol."
+      photoPosition: "85% 50%"
+    - year: "2025"
+      title: "Primer premi de pòster"
+      org: "XLII Congrés Nacional d’Infermeria de Salut Mental (AEESME), Logronyo"
+      description: "Coautora del pòster «Regulación emocional y Salud Mental Positiva en estudiantes de enfermería: implicaciones para la futura práctica asistencial»."
 
 investigacion:
   title: Recerca
-  intro: Cada línia de recerca té la seva versió com a conferència, taller o formació per a equips, adreçada a congressos, jornades, hospitals i col·legis professionals.
+  intro: Aquestes són les meves dues línies de recerca. En presento els resultats en congressos, jornades i sessions de formació per a professionals.
   figure:
     alt: Khadija presentant el seu pòster de recerca en un congrés
     lead: En un congrés internacional
@@ -89,11 +114,10 @@ investigacion:
       description: El paper de la relació infermera-pacient en la recuperació i en la reducció de mesures coercitives durant l’ingrés.
       evidence: Estudi estatal sobre la qualitat de les cures percebuda i la coerció viscuda per pacients ingressats en salut mental a Espanya.
       href: "#"
-  formats: "Formats: conferència, taller pràctic, formació per a equips i taula rodona."
 
 contacto:
   title: Contacte
-  intro: Per a xerrades, formació, col·laboracions de recerca o mitjans. Indica la data, el públic i què necessiteu.
+  intro: Per a xerrades, formació, col·laboracions de recerca o mitjans. Explica’m la data, el públic i què necessiteu.
   email: "[contacte@domini-per-confirmar]"
   photoAlt: Khadija El Abidi
   form:

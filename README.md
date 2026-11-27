@@ -32,7 +32,6 @@ Lo que está entre corchetes (`[Año]`, `[por confirmar]`…) está pendiente de
 ```
 app/
   pages/index.vue         la portada (Nuxt i18n la sirve en /, /ca y /en)
-  pages/[variant].vue     variantes de diseño en revisión (/sutil, /editorial, /atrevido)
   components/HomePage.vue carga el contenido del idioma activo y compone la página
   components/SiteHeader.vue barra superior con menú y selector de idioma
   components/*Section.vue secciones: portada, perfil, premios, investigación, contacto
@@ -47,6 +46,6 @@ public/images/            fotos en duotono verde y la firma (verde y blanca); Nu
 - Completar los datos entre corchetes (premios, formación, idiomas, email).
 - Revisar el borrador en inglés.
 - Cuando haya dominio, ponerlo en `i18n.baseUrl` (`nuxt.config.ts`) para que los enlaces entre idiomas (`hreflang`) sean URLs completas.
-- Enlaces a ORCID, Google Scholar y a cada estudio.
+- Enlaces a Google Scholar y a cada estudio (el de ORCID ya está puesto).
 - El formulario de contacto abre de momento el programa de correo del visitante. Cuando haya dominio, conviene conectarlo a un servicio de formularios (Formspree, Netlify Forms…).
 - Aviso legal y política de privacidad.

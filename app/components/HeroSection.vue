@@ -5,7 +5,6 @@ const props = defineProps<{
     role: string
     summary: string
     ctaPrimary: string
-    ctaSecondary: string
     photoAlt: string
     credentials: string[]
   }
@@ -43,7 +42,6 @@ const name = computed(() => {
           <p class="hero__summary">{{ hero.summary }}</p>
           <div class="hero__actions">
             <a href="#contacto" class="btn btn--dark">{{ hero.ctaPrimary }}</a>
-            <a href="#perfil" class="link-strong">{{ hero.ctaSecondary }}</a>
           </div>
         </div>
       </div>

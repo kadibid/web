@@ -1,4 +1,9 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+
+// Ruta base de la web: «/» en local; en GitHub Pages sin dominio propio, «/<repositorio>/»
+// (la pone el workflow con NUXT_APP_BASE_URL). Las rutas a public/ escritas a mano la necesitan.
+const base = process.env.NUXT_APP_BASE_URL || '/'
+
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
   modules: ['@nuxt/content', '@nuxt/image', '@nuxtjs/i18n'],
@@ -25,15 +30,15 @@ export default defineNuxtConfig({
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&display=swap'
+          href: 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap'
         },
-        { rel: 'icon', type: 'image/png', href: '/images/firma-verde.png' }
+        { rel: 'icon', type: 'image/png', href: `${base}images/firma-verde.png` }
       ]
     }
   },
   nitro: {
     prerender: {
-      routes: ['/', '/ca', '/en', '/sutil', '/editorial', '/atrevido']
+      routes: ['/', '/ca', '/en']
     }
   }
 })

@@ -1,6 +1,11 @@
 import { defineContentConfig, defineCollection, z } from '@nuxt/content'
 
-const link = z.object({ label: z.string(), href: z.string() })
+// Enlaces de perfil con icono de marca (los dibuja ProfileSection.vue con Font Awesome).
+const profileLink = z.object({
+  label: z.string(),
+  icon: z.enum(['linkedin', 'orcid', 'scholar', 'instagram', 'youtube', 'github']),
+  href: z.string()
+})
 
 export default defineContentConfig({
   collections: {
@@ -22,7 +27,6 @@ export default defineContentConfig({
           role: z.string(),
           summary: z.string(),
           ctaPrimary: z.string(),
-          ctaSecondary: z.string(),
           photoAlt: z.string(),
           credentials: z.array(z.string())
         }),
@@ -30,16 +34,23 @@ export default defineContentConfig({
           title: z.string(),
           paragraphs: z.array(z.string()),
           facts: z.array(z.object({ label: z.string(), value: z.string() })),
-          links: z.array(link)
+          links: z.array(profileLink)
         }),
         premios: z.object({
           title: z.string(),
-          subtitle: z.string(),
+          subtitle: z.string().optional(),
           items: z.array(z.object({
-            year: z.string(),
+            year: z.string().optional(), // sin año confirmado, se omite
             title: z.string(),
             org: z.string(),
-            description: z.string()
+            description: z.string(),
+            // Foto de la entrega (ruta en public/, p. ej. /images/premio-tesis.jpg) y su texto
+            // alternativo. Sin foto, la cara trasera del carrusel muestra un hueco reservado.
+            photo: z.string().optional(),
+            photoAlt: z.string().optional(),
+            // Qué parte de la foto se ve al recortarla (object-position), p. ej. "50% 22%" para
+            // una foto vertical en la que importan la cara y lo que sostiene. Por defecto, el centro.
+            photoPosition: z.string().optional()
           })),
           more: z.object({ label: z.string(), text: z.string() }).optional()
         }),
@@ -56,7 +67,8 @@ export default defineContentConfig({
             evidence: z.string(),
             href: z.string()
           })),
-          formats: z.string()
+          // Línea opcional al pie de la sección; ahora no se usa.
+          formats: z.string().optional()
         }),
         contacto: z.object({
           title: z.string(),

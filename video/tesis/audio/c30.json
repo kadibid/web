@@ -1,0 +1,152 @@
+{
+ "hash": "2da297dc89e0",
+ "seconds": 10,
+ "spoken": 10.08,
+ "words": [
+  {
+   "text": "Contar",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "con",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "la",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "mirada",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "text": "de",
+   "start": 1,
+   "end": 1.04
+  },
+  {
+   "text": "la",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": "persona",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "text": "atendida",
+   "start": 1.68,
+   "end": 2.24
+  },
+  {
+   "text": "al",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "evaluar",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "text": "los",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "text": "cuidados,",
+   "start": 3.04,
+   "end": 3.84
+  },
+  {
+   "text": "no",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "text": "solo",
+   "start": 4.08,
+   "end": 4.32
+  },
+  {
+   "text": "con",
+   "start": 4.4,
+   "end": 4.48
+  },
+  {
+   "text": "la",
+   "start": 4.52,
+   "end": 4.56
+  },
+  {
+   "text": "de",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "text": "la",
+   "start": 4.68,
+   "end": 4.72
+  },
+  {
+   "text": "enfermera.",
+   "start": 4.8,
+   "end": 5.84
+  },
+  {
+   "text": "Y",
+   "start": 5.92,
+   "end": 6
+  },
+  {
+   "text": "formar",
+   "start": 6.12,
+   "end": 6.32
+  },
+  {
+   "text": "a",
+   "start": 6.347,
+   "end": 6.373
+  },
+  {
+   "text": "las",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "text": "enfermeras",
+   "start": 6.56,
+   "end": 7.12
+  },
+  {
+   "text": "en",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "text": "comunicación,",
+   "start": 7.36,
+   "end": 8.16
+  },
+  {
+   "text": "escucha",
+   "start": 8.32,
+   "end": 8.88
+  },
+  {
+   "text": "y",
+   "start": 8.96,
+   "end": 9
+  },
+  {
+   "text": "empatía.",
+   "start": 9.04,
+   "end": 10.08
+  }
+ ]
+}

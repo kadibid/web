@@ -1,0 +1,117 @@
+{
+ "hash": "f40ff52650bb",
+ "seconds": 8.08,
+ "spoken": 8.08,
+ "words": [
+  {
+   "text": "¿Cómo",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "se",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "mide",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "text": "una",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "relación?",
+   "start": 0.96,
+   "end": 2.08
+  },
+  {
+   "text": "Con",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": "una",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "escala",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "text": "de",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "text": "doce",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "text": "preguntas,",
+   "start": 3.28,
+   "end": 4
+  },
+  {
+   "text": "respondida",
+   "start": 4.08,
+   "end": 4.56
+  },
+  {
+   "text": "por",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "text": "las",
+   "start": 4.8,
+   "end": 4.88
+  },
+  {
+   "text": "dos",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "partes,",
+   "start": 5.12,
+   "end": 5.84
+  },
+  {
+   "text": "al",
+   "start": 5.92,
+   "end": 6
+  },
+  {
+   "text": "ingreso",
+   "start": 6.08,
+   "end": 6.56
+  },
+  {
+   "text": "y",
+   "start": 6.64,
+   "end": 6.72
+  },
+  {
+   "text": "antes",
+   "start": 6.88,
+   "end": 7.04
+  },
+  {
+   "text": "del",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "text": "alta.",
+   "start": 7.36,
+   "end": 8.08
+  }
+ ]
+}

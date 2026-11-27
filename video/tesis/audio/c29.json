@@ -1,0 +1,132 @@
+{
+ "hash": "b0b797973c07",
+ "seconds": 8.88,
+ "spoken": 8.88,
+ "words": [
+  {
+   "text": "¿Qué",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "cambia",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "text": "en",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "text": "la",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "text": "práctica?",
+   "start": 0.72,
+   "end": 1.68
+  },
+  {
+   "text": "Tres",
+   "start": 1.72,
+   "end": 1.92
+  },
+  {
+   "text": "cosas.",
+   "start": 2,
+   "end": 2.96
+  },
+  {
+   "text": "Reservar",
+   "start": 3.04,
+   "end": 3.36
+  },
+  {
+   "text": "un",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "text": "espacio",
+   "start": 3.64,
+   "end": 4
+  },
+  {
+   "text": "para",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "text": "hablar",
+   "start": 4.2,
+   "end": 4.48
+  },
+  {
+   "text": "desde",
+   "start": 4.56,
+   "end": 4.68
+  },
+  {
+   "text": "el",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "primer",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "text": "día,",
+   "start": 5.24,
+   "end": 5.6
+  },
+  {
+   "text": "porque",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "text": "la",
+   "start": 5.88,
+   "end": 5.92
+  },
+  {
+   "text": "relación",
+   "start": 6,
+   "end": 6.48
+  },
+  {
+   "text": "se",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "text": "juega",
+   "start": 6.76,
+   "end": 6.96
+  },
+  {
+   "text": "al",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "text": "principio",
+   "start": 7.16,
+   "end": 7.6
+  },
+  {
+   "text": "del",
+   "start": 7.68,
+   "end": 7.76
+  },
+  {
+   "text": "ingreso.",
+   "start": 7.84,
+   "end": 8.88
+  }
+ ]
+}

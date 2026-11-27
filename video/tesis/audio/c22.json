@@ -1,0 +1,147 @@
+{
+ "hash": "d005aa6ad4ae",
+ "seconds": 9.68,
+ "spoken": 9.68,
+ "words": [
+  {
+   "text": "¿Y",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "si",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "las",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "unidades",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "text": "no",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "partían",
+   "start": 1.16,
+   "end": 1.44
+  },
+  {
+   "text": "igual?",
+   "start": 1.52,
+   "end": 2.48
+  },
+  {
+   "text": "No",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "partían",
+   "start": 2.84,
+   "end": 3.12
+  },
+  {
+   "text": "igual:",
+   "start": 3.16,
+   "end": 3.84
+  },
+  {
+   "text": "las",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "text": "de",
+   "start": 4.08,
+   "end": 4.107
+  },
+  {
+   "text": "la",
+   "start": 4.133,
+   "end": 4.16
+  },
+  {
+   "text": "intervención",
+   "start": 4.24,
+   "end": 4.8
+  },
+  {
+   "text": "empezaban",
+   "start": 4.88,
+   "end": 5.28
+  },
+  {
+   "text": "más",
+   "start": 5.32,
+   "end": 5.44
+  },
+  {
+   "text": "arriba.",
+   "start": 5.52,
+   "end": 6.32
+  },
+  {
+   "text": "Por",
+   "start": 6.36,
+   "end": 6.4
+  },
+  {
+   "text": "eso",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "text": "el",
+   "start": 6.8,
+   "end": 6.88
+  },
+  {
+   "text": "análisis",
+   "start": 6.92,
+   "end": 7.36
+  },
+  {
+   "text": "se",
+   "start": 7.4,
+   "end": 7.44
+  },
+  {
+   "text": "ajustó",
+   "start": 7.52,
+   "end": 7.84
+  },
+  {
+   "text": "por",
+   "start": 7.92,
+   "end": 8
+  },
+  {
+   "text": "la",
+   "start": 8.04,
+   "end": 8.08
+  },
+  {
+   "text": "puntuación",
+   "start": 8.12,
+   "end": 8.56
+  },
+  {
+   "text": "del",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "text": "ingreso.",
+   "start": 8.72,
+   "end": 9.68
+  }
+ ]
+}

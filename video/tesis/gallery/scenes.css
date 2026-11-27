@@ -1,0 +1,2 @@
+/* Layout that belongs to the gallery only. The shared look lives in kit.css. */
+.end-logo { position: absolute; left: 50%; top: 200px; translate: -50% 0; }

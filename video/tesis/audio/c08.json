@@ -1,0 +1,122 @@
+{
+ "hash": "1177642c6dad",
+ "seconds": 8.4,
+ "spoken": 8.4,
+ "words": [
+  {
+   "text": "Las",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "respuestas",
+   "start": 0.28,
+   "end": 0.8
+  },
+  {
+   "text": "iban",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "text": "en",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "text": "la",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "text": "misma",
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "text": "dirección,",
+   "start": 1.72,
+   "end": 2.4
+  },
+  {
+   "text": "pero",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "text": "no",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "coincidían.",
+   "start": 2.84,
+   "end": 4
+  },
+  {
+   "text": "Las",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "text": "enfermeras",
+   "start": 4.24,
+   "end": 4.8
+  },
+  {
+   "text": "valoraban",
+   "start": 4.92,
+   "end": 5.28
+  },
+  {
+   "text": "la",
+   "start": 5.32,
+   "end": 5.36
+  },
+  {
+   "text": "relación",
+   "start": 5.44,
+   "end": 5.84
+  },
+  {
+   "text": "mejor",
+   "start": 5.92,
+   "end": 6.24
+  },
+  {
+   "text": "que",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "text": "las",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "text": "personas",
+   "start": 6.64,
+   "end": 7.04
+  },
+  {
+   "text": "a",
+   "start": 7.08,
+   "end": 7.12
+  },
+  {
+   "text": "las",
+   "start": 7.16,
+   "end": 7.2
+  },
+  {
+   "text": "que",
+   "start": 7.28,
+   "end": 7.32
+  },
+  {
+   "text": "atendían.",
+   "start": 7.36,
+   "end": 8.4
+  }
+ ]
+}

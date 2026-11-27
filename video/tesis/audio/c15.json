@@ -1,0 +1,102 @@
+{
+ "hash": "e15ead37fd03",
+ "seconds": 7.12,
+ "spoken": 7.12,
+ "words": [
+  {
+   "text": "Y",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "antes",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "del",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "alta,",
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "text": "el",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": "encuentro",
+   "start": 1.32,
+   "end": 1.68
+  },
+  {
+   "text": "de",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "text": "despedida:",
+   "start": 1.84,
+   "end": 2.8
+  },
+  {
+   "text": "repasar",
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "text": "los",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "avances,",
+   "start": 3.44,
+   "end": 4.16
+  },
+  {
+   "text": "resolver",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "text": "dudas",
+   "start": 4.68,
+   "end": 5.04
+  },
+  {
+   "text": "y",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "text": "preparar",
+   "start": 5.32,
+   "end": 5.68
+  },
+  {
+   "text": "lo",
+   "start": 5.72,
+   "end": 5.76
+  },
+  {
+   "text": "que",
+   "start": 5.84,
+   "end": 5.92
+  },
+  {
+   "text": "viene",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "text": "después.",
+   "start": 6.16,
+   "end": 7.12
+  }
+ ]
+}

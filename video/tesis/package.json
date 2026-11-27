@@ -1,0 +1,28 @@
+{
+  "name": "tesis",
+  "private": true,
+  "description": "An Ontopix explainer video: a narrated, deterministic stage rendered frame by frame.",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "draft": "node timeline.mjs --draft",
+    "voice": "node voice.mjs",
+    "check": "node check.mjs",
+    "timeline": "node timeline.mjs",
+    "shot": "node shot.mjs",
+    "music": "node music.mjs",
+    "mix": "node mix.mjs",
+    "render": "node render.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/instrument-sans": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "@iconify-json/lucide": "1.2.155",
+    "playwright-core": "1.65.1"
+  }
+}

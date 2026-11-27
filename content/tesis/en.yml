@@ -113,8 +113,10 @@ practice:
 video:
   kicker: On video
   title: The thesis in a few minutes
-  text: A short video explaining the intervention, how it was studied and what was found.
+  text: A short video, in Spanish, explaining the intervention, how it was studied and what was found.
   placeholder: "[Video in preparation]"
+  src: videos/tesis.mp4
+  poster: videos/tesis-poster.jpg
 
 award:
   kicker: Recognition

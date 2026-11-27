@@ -115,6 +115,8 @@ video:
   title: La tesis en unos minutos
   text: Un vídeo breve que explica la intervención, cómo se estudió y qué se encontró.
   placeholder: "[Vídeo en preparación]"
+  src: videos/tesis.mp4
+  poster: videos/tesis-poster.jpg
 
 award:
   kicker: Reconocimiento

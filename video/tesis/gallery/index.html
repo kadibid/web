@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ontopix stage · pattern gallery</title>
+<link rel="stylesheet" href="../node_modules/@fontsource-variable/newsreader/opsz.css">
+<link rel="stylesheet" href="../node_modules/@fontsource-variable/newsreader/opsz-italic.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/instrument-sans/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/instrument-sans/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/instrument-sans/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-mono/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-mono/500.css">
+<link rel="stylesheet" href="../kit.css">
+<link rel="stylesheet" href="scenes.css">
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <!-- number · a result as a giant figure, then a statement that replaces it -->
+  <section class="scene" data-scene="number">
+    <div class="brandrow" data-el="nb-brand" style="top:96px;"><span class="tag">Customer service</span></div>
+    <div data-el="nb-a">
+      <h3 class="kinetic bignum row" data-el="nb-num" style="top:290px;" data-words="1 in *4*"></h3>
+      <div class="tickets" style="top:630px;">
+        <span class="ticket" data-ticket><span class="tk-av" data-el="nb-av"><i class="ic" data-el="nb-human" data-i="headset"></i><i class="ic accent" data-el="nb-bot" data-i="bot" style="opacity:0"></i></span><span class="tk-body" data-el="nb-body"><i></i><i></i></span><span class="tk-check" data-el="nb-check"><i class="ic" data-i="check"></i></span></span>
+        <span class="ticket" data-ticket><span class="tk-av"><i class="ic" data-i="headset"></i></span><span class="tk-body"><i></i><i></i></span></span>
+        <span class="ticket" data-ticket><span class="tk-av"><i class="ic" data-i="headset"></i></span><span class="tk-body"><i></i><i></i></span></span>
+        <span class="ticket" data-ticket><span class="tk-av"><i class="ic" data-i="headset"></i></span><span class="tk-body"><i></i><i></i></span></span>
+      </div>
+      <p class="sub row" data-el="nb-sub" style="top:810px;">tickets, solved <em>without a person stepping in</em></p>
+    </div>
+    <div class="center"><h3 class="kinetic" data-el="nb-line" data-words="Without a *big project.*"></h3></div>
+  </section>
+
+  <!-- wall · statements on plates over a wall of incoming messages, then one that waits -->
+  <section class="scene" data-scene="wall">
+    <div class="wall" data-el="wl-wall"></div>
+    <div data-el="wl-floats"></div>
+    <div class="plate" data-el="wl-a">
+      <p>One team. <span class="accent">Three channels.</span></p>
+      <div class="chans">
+        <span class="chan" data-chan><i class="ic" data-i="phone"></i>Phone</span>
+        <span class="chan" data-chan><i class="ic" data-i="message-circle"></i>Chat</span>
+        <span class="chan" data-chan><i class="ic" data-i="mail"></i>Email</span>
+      </div>
+    </div>
+    <div class="plate" data-el="wl-b"><p>The same questions, <span class="accent">every day.</span></p></div>
+    <div class="alert" data-el="wl-alert" style="top:330px;">
+      <span class="alert-tag"><i class="ic" data-i="clock"></i>Waiting · <b data-el="wl-clock">0:00</b></span>
+      <div class="msg msg--customer"><span class="av"><i class="ic" data-i="user"></i></span><p class="bubble">I need to talk to a person.</p></div>
+    </div>
+    <div class="plate plate--low" data-el="wl-c"><p>And whoever needs a person, <span class="accent">waits.</span></p></div>
+  </section>
+
+  <!-- dial · a titled list of pills beside a ring that counts -->
+  <section class="scene" data-scene="dial">
+    <p class="tag abs" data-el="dl-tag" style="left:240px; top:190px;">The new rules</p>
+    <p class="title" data-el="dl-title" style="left:240px; top:240px;">And now,<br><span class="accent">the bar is higher.</span></p>
+    <div class="caps" style="left:240px; top:540px;">
+      <span class="cap" data-cap><i class="ic" data-i="user"></i>A person, whenever one is asked for</span>
+      <span class="cap" data-cap><i class="ic" data-i="timer"></i>Waits under 3 minutes</span>
+      <span class="cap" data-cap><i class="ic" data-i="badge-check"></i>Quality measured every year</span>
+    </div>
+    <div class="ring" data-el="dl-ring" style="left:1230px; top:300px;">
+      <svg viewBox="0 0 520 520" aria-hidden="true">
+        <circle cx="260" cy="260" r="220" fill="none" stroke="rgba(243,236,230,0.08)" stroke-width="10"/>
+        <circle data-el="dl-arc" cx="260" cy="260" r="220" fill="none" stroke="#f0b27a" stroke-width="10" stroke-linecap="round" transform="rotate(-90 260 260)"/>
+      </svg>
+      <p class="ring-num"><span data-el="dl-num">0:00</span></p>
+      <p class="ring-sub">minutes on average</p>
+    </div>
+  </section>
+
+  <!-- draft · a character is introduced, then a conversation where a draft becomes a sent reply -->
+  <section class="scene" data-scene="draft">
+    <p class="date" data-el="dr-date"><i></i>February</p>
+    <span class="mode" data-el="dr-mode">Copilot</span>
+    <div class="hero" data-el="dr-hero" style="top:340px;">
+      <div class="hero-row"><span class="hero-av"><i class="ic" data-i="bot"></i></span><span class="hero-name">Ada</span></div>
+      <p class="hero-sub">The team's AI agent</p>
+    </div>
+    <div class="card" data-el="dr-conv" style="left:150px; top:230px; width:940px;">
+      <div class="card-head"><span class="av"><i class="ic" data-i="message-circle"></i></span><strong>Conversation</strong><span class="meta">Chat</span></div>
+      <div class="card-body">
+        <div class="msg msg--customer" data-el="dr-m1"><span class="av"><i class="ic" data-i="user"></i></span><p class="bubble">Hi, when does my order arrive? I placed it last week.</p></div>
+        <div class="draft" data-el="dr-draft">
+          <span class="draft-label"><span data-el="dr-l1"><i class="ic" data-i="bot"></i>Internal note · the agent's draft</span><span data-el="dr-l2"><i class="ic" data-i="check"></i>Sent by the team</span></span>
+          <p class="draft-text"><span data-el="dr-typed"></span><span data-el="dr-rest" class="ghost"></span><span class="mark" data-el="dr-add" style="opacity:0"> Shall I confirm the delivery day?</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-el="dr-team" style="left:1170px; top:230px; width:600px;">
+      <div class="card-head"><span class="av"><i class="ic" data-i="headset"></i></span><strong>A person on the team</strong></div>
+      <div class="card-body card-body--list">
+        <div class="crit" data-step><span class="crit-icon"><span class="pending"><i class="ic" data-i="eye"></i></span><span class="done pass"><i class="ic" data-i="check"></i></span></span>Reviews it</div>
+        <div class="crit" data-step><span class="crit-icon"><span class="pending"><i class="ic" data-i="pencil"></i></span><span class="done pass"><i class="ic" data-i="check"></i></span></span>Corrects it</div>
+        <div class="crit" data-step><span class="crit-icon"><span class="pending"><i class="ic" data-i="send"></i></span><span class="done pass"><i class="ic" data-i="check"></i></span></span>Sends it</div>
+      </div>
+    </div>
+    <p class="note" data-el="dr-note" style="left:150px; width:940px;">Illustrative example</p>
+    <p class="caption" data-el="dr-caption" style="top:860px;">The AI suggests. <span class="accent">The person decides.</span></p>
+  </section>
+
+  <!-- ribbon · time passing along a line, with a headline that builds -->
+  <section class="scene" data-scene="ribbon">
+    <p class="ribbon-title" style="top:300px;"><span data-el="rb-w1">Measure.</span> <span data-el="rb-w2">Adjust.</span> <span data-el="rb-w3" class="accent">Then, delegate.</span></p>
+    <svg class="full" viewBox="0 0 1920 1080" aria-hidden="true">
+      <line x1="360" y1="620" x2="1560" y2="620" stroke="rgba(243,236,230,0.14)" stroke-width="4" stroke-linecap="round"/>
+      <line data-el="rb-line" x1="360" y1="620" x2="360" y2="620" stroke="#e08cf5" stroke-width="4" stroke-linecap="round"/>
+      <g data-el="rb-dots"></g>
+    </svg>
+    <div data-el="rb-months"></div>
+    <p class="ribbon-end" data-el="rb-from" style="left:360px; top:720px;">Copilot</p>
+    <p class="ribbon-end" data-el="rb-to" style="left:1560px; top:720px;">Autopilot</p>
+  </section>
+
+  <!-- doubts · the audience's objections as a grid of question cards -->
+  <section class="scene" data-scene="doubts">
+    <p class="title" data-el="db-title" style="top:190px;">The questions <span class="accent">you are asking.</span></p>
+    <div class="qcard" data-q style="left:150px; top:420px;"><i class="ic" data-i="circle-help"></i>What if it makes things up?</div>
+    <div class="qcard" data-q style="left:990px; top:420px;"><i class="ic" data-i="circle-help"></i>What if it does something it should not?</div>
+    <div class="qcard" data-q style="left:150px; top:680px;"><i class="ic" data-i="circle-help"></i>What if it gets it wrong?</div>
+    <div class="qcard" data-q style="left:990px; top:680px;"><i class="ic" data-i="circle-help"></i>What if the customer wants a person?</div>
+  </section>
+
+  <!-- source · one objection answered: a source card wired to three kinds of knowledge -->
+  <section class="scene" data-scene="source">
+    <div class="doubt" data-el="so-doubt"><span class="doubt-n">1 / 4</span><span class="doubt-ic"><i class="ic d-q" data-i="circle-help"></i><i class="ic d-ok" data-i="check"></i></span>What if it makes things up?</div>
+    <div class="card" data-el="so-card" style="left:150px; top:450px; width:680px;">
+      <div class="card-head"><span class="av av--agent"><i class="ic" data-i="database"></i></span><strong>Approved knowledge</strong><span class="meta">the source</span></div>
+      <div class="card-body card-body--list">
+        <div class="crit" data-so><span class="crit-icon"><i class="ic" data-i="file-text"></i></span>Catalogue</div>
+        <div class="crit" data-so><span class="crit-icon"><i class="ic" data-i="file-text"></i></span>Policies</div>
+        <div class="crit" data-so><span class="crit-icon"><i class="ic" data-i="package"></i></span>Order data</div>
+      </div>
+    </div>
+    <svg class="full" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path data-wire fill="none" stroke="#e08cf5" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <path data-wire fill="none" stroke="rgba(243,236,230,0.55)" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <path data-wire fill="none" stroke="#f0b27a" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg>
+    <div class="know know--yes" data-know style="left:1010px; top:390px;"><span class="know-ic"><i class="ic" data-i="check"></i></span>What the source says</div>
+    <div class="know know--maybe" data-know style="left:1010px; top:560px;"><span class="know-ic"><i class="ic" data-i="equal-approximately"></i></span>What can be deduced</div>
+    <div class="know know--no" data-know style="left:1010px; top:730px;"><span class="know-ic"><i class="ic" data-i="circle-help"></i></span>What is not known</div>
+  </section>
+
+  <!-- track · a weekly review that fills in, beside a loop of steps -->
+  <section class="scene" data-scene="track">
+    <div class="doubt" data-el="tr-doubt"><span class="doubt-n">3 / 4</span><span class="doubt-ic"><i class="ic d-q" data-i="circle-help"></i><i class="ic d-ok" data-i="check"></i></span>What if it gets it wrong?</div>
+    <div class="card" data-el="tr-card" style="left:150px; top:380px; width:960px;">
+      <div class="card-head"><span class="av"><i class="ic" data-i="chart-column"></i></span><strong>Weekly review</strong><span class="meta">week by week</span></div>
+      <div class="card-body card-body--list" data-el="tr-rows"></div>
+    </div>
+    <div class="loop" style="left:1210px; top:410px;">
+      <span class="loop-pill" data-loop>Measure</span>
+      <i class="ic loop-arrow" data-i="arrow-right" data-loop></i>
+      <span class="loop-pill" data-loop>Adjust</span>
+      <i class="ic loop-arrow" data-i="arrow-right" data-loop></i>
+      <span class="loop-pill loop-pill--up" data-loop>Raise</span>
+    </div>
+    <p class="aside" data-el="tr-aside" style="left:1440px; top:662px;">Only when the evidence<br>supports it.</p>
+    <span class="chip chip--line abs" data-el="tr-back" style="left:1210px; top:810px;"><i class="ic" data-i="undo-2"></i>Every step is reversible</span>
+  </section>
+
+  <!-- stairs · levels as a staircase, with a marker that climbs -->
+  <section class="scene" data-scene="stairs">
+    <p class="title" data-el="st-title" style="top:110px;">Step by step, <span class="accent">more autonomy.</span></p>
+    <div data-el="st-steps"></div>
+    <span class="walker" data-el="st-walker"><i class="ic" data-i="bot"></i></span>
+  </section>
+
+  <!-- stats · three figures, then a chain of consequences -->
+  <section class="scene" data-scene="stats">
+    <div class="brandrow" data-el="ss-head" style="top:160px; justify-content:flex-start; left:150px;"><span class="tag">Results</span></div>
+    <div class="stats" style="top:270px;">
+      <div class="stat" data-stat><p class="stat-num">1 in 4</p><p class="stat-cap">tickets, solved by the agent with no human intervention</p></div>
+      <div class="stat" data-stat><p class="stat-num">+<span data-el="ss-n">100</span></p><p class="stat-cap">requests a day handled by the agent</p></div>
+      <div class="stat" data-stat><p class="stat-num">3 h</p><p class="stat-cap">of human effort saved every day</p></div>
+    </div>
+    <div class="chain" style="top:710px;">
+      <div class="link" data-link><span class="tag tag--plain">The agent</span><p>takes the repetitive work</p></div>
+      <i class="ic chain-arrow" data-i="arrow-right" data-link></i>
+      <div class="link" data-link><span class="tag tag--plain">The team</span><p>is free for what needs judgement</p></div>
+      <i class="ic chain-arrow" data-i="arrow-right" data-link></i>
+      <div class="link link--on" data-link><span class="tag">Whoever asks for a person</span><p>is served sooner</p></div>
+    </div>
+  </section>
+
+  <!-- ways · two big cards, each with its own colour -->
+  <section class="scene" data-scene="ways">
+    <p class="title" data-el="wy-title" style="top:180px;">Two ways <span class="accent">to help.</span></p>
+    <div class="way way--accent" data-way style="left:150px; top:410px;">
+      <span class="way-ic"><i class="ic" data-i="users"></i></span>
+      <h4>Take load off people</h4>
+      <p>An agent solves the repetitive work and the team stays available.</p>
+      <span class="way-foot">Ontopix Agents</span>
+    </div>
+    <div class="way way--mint" data-way style="left:990px; top:410px;">
+      <span class="way-ic"><i class="ic" data-i="badge-check"></i></span>
+      <h4>Measure quality</h4>
+      <p>Every conversation, human or automated, evaluated with the same criteria.</p>
+      <span class="way-foot">Ontopix Audit</span>
+    </div>
+  </section>
+
+  <!-- end · the question handed to the viewer, then the closing card -->
+  <section class="scene" data-scene="end">
+    <div data-el="en-a">
+      <p class="tag row" data-el="en-tag" style="top:230px;">Now, your team</p>
+      <h3 class="kinetic kinetic--md row" data-el="en-q" style="top:300px;" data-words="Which question do you answer|*every day?*"></h3>
+      <div class="blank" data-el="en-blank" style="top:650px;">
+        <span class="blank-ghost" data-ghost></span>
+        <span class="blank-ghost" data-ghost></span>
+        <span class="blank-ghost" data-ghost></span>
+        <div class="blank-bubble"><span class="av"><i class="ic" data-i="user"></i></span><p><span class="caret" data-el="en-caret"></span>?</p></div>
+      </div>
+    </div>
+    <div data-el="en-b">
+      <svg class="logo end-logo" data-el="en-logo" data-logo></svg>
+      <p class="end-title" data-el="en-title" style="top:390px;" data-words="Start *there.*"></p>
+      <p class="end-sub" data-el="en-sub" style="top:620px;">One topic. One channel. And from there, level by level.</p>
+      <p class="url row" data-el="en-url" style="top:820px;">ontopix.ai</p>
+    </div>
+  </section>
+</div>
+
+<script src="build/icons.js"></script>
+<script src="build/timeline.js"></script>
+<script src="../kit.js"></script>
+<script src="scenes.js"></script>
+</body>
+</html>

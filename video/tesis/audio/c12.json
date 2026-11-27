@@ -1,0 +1,127 @@
+{
+ "hash": "20605b7d7b23",
+ "seconds": 10.24,
+ "spoken": 10.32,
+ "words": [
+  {
+   "text": "La",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "enfermera",
+   "start": 0.16,
+   "end": 0.6
+  },
+  {
+   "text": "referente",
+   "start": 0.64,
+   "end": 1.36
+  },
+  {
+   "text": "reserva",
+   "start": 1.44,
+   "end": 1.76
+  },
+  {
+   "text": "un",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "tiempo",
+   "start": 1.96,
+   "end": 2.24
+  },
+  {
+   "text": "con",
+   "start": 2.28,
+   "end": 2.32
+  },
+  {
+   "text": "la",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "persona",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "text": "ingresada",
+   "start": 2.88,
+   "end": 3.44
+  },
+  {
+   "text": "para",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "text": "crear",
+   "start": 3.76,
+   "end": 4
+  },
+  {
+   "text": "confianza",
+   "start": 4.16,
+   "end": 4.8
+  },
+  {
+   "text": "y",
+   "start": 4.88,
+   "end": 4.92
+  },
+  {
+   "text": "acordar,",
+   "start": 4.96,
+   "end": 5.56
+  },
+  {
+   "text": "juntas,",
+   "start": 5.6,
+   "end": 6.36
+  },
+  {
+   "text": "objetivos",
+   "start": 6.4,
+   "end": 7.04
+  },
+  {
+   "text": "y",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "text": "pasos.",
+   "start": 7.36,
+   "end": 8.12
+  },
+  {
+   "text": "Se",
+   "start": 8.16,
+   "end": 8.2
+  },
+  {
+   "text": "organiza",
+   "start": 8.24,
+   "end": 8.72
+  },
+  {
+   "text": "en",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "text": "tres",
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "text": "encuentros.",
+   "start": 9.2,
+   "end": 10.32
+  }
+ ]
+}

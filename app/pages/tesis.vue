@@ -28,6 +28,11 @@ useSeoMeta({
   ogImage: `${useRuntimeConfig().app.baseURL}images/premio-tesis.jpg`
 })
 
+// El vídeo y su póster están en public/videos/. En el YAML van sin barra inicial
+// («videos/tesis.mp4») y aquí se les antepone la ruta base de la web (GitHub Pages: /web/).
+const base = useRuntimeConfig().app.baseURL
+const asset = (path?: string) => (path && !/^(https?:)?\/\//.test(path) ? base + path.replace(/^\//, '') : path)
+
 // Gráfico de antes y después: posición de cada valor en la escala. Se muestra el tramo 40–80
 // de la escala WAI-S (12–84), donde están todas las medias, para que se vea la diferencia.
 const SCALE = { min: 40, max: 80 }
@@ -186,7 +191,7 @@ const fmt = (v: number) => v.toLocaleString(locale.value, { minimumFractionDigit
             <p class="thesis-head__intro">{{ t.video.text }}</p>
           </div>
           <div class="thesis-video__frame">
-            <video v-if="t.video.src" :src="t.video.src" :poster="t.video.poster" controls preload="metadata" playsinline />
+            <video v-if="t.video.src" :src="asset(t.video.src)" :poster="asset(t.video.poster)" controls preload="metadata" playsinline />
             <div v-else class="thesis-video__placeholder">
               <span class="thesis-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" /></svg></span>
               <span>{{ t.video.placeholder }}</span>

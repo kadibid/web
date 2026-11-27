@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Espacio Terapéutico Reservado · vídeo</title>
+<link rel="stylesheet" href="node_modules/@fontsource-variable/newsreader/opsz.css">
+<link rel="stylesheet" href="node_modules/@fontsource-variable/newsreader/opsz-italic.css">
+<link rel="stylesheet" href="node_modules/@fontsource/instrument-sans/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/instrument-sans/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/instrument-sans/600.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-mono/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-mono/500.css">
+<!-- Las tipografías de la web de Khadija: Instrument Serif y IBM Plex Sans. -->
+<link rel="stylesheet" href="node_modules/@fontsource/instrument-serif/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/instrument-serif/400-italic.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-sans/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-sans/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-sans/600.css">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="scenes.css">
+<script>
+  // kit.js espera a document.fonts.ready: se piden aquí para que esa espera las incluya.
+  ['400 40px "Instrument Serif"', 'italic 400 40px "Instrument Serif"', '400 40px "IBM Plex Sans"', '500 40px "IBM Plex Sans"', '600 40px "IBM Plex Sans"']
+    .forEach((font) => document.fonts.load(font, "áéíóúñ¿?"));
+</script>
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <!-- open: tres cifras y la idea -->
+  <section class="scene" data-scene="open">
+    <p class="tag row" data-el="open-tag" style="top:190px;">Tesis doctoral · Universitat de Barcelona</p>
+    <div class="stats" data-el="open-stats" style="top:290px;">
+      <div class="stat" data-open><p class="stat-num">12</p><p class="stat-cap">unidades de salud mental de toda España</p></div>
+      <div class="stat" data-open><p class="stat-num">271</p><p class="stat-cap">personas ingresadas</p></div>
+      <div class="stat" data-open><p class="stat-num"><span class="accent">tiempo</span></p><p class="stat-cap">reservado para hablar</p></div>
+    </div>
+    <p class="caption" data-el="open-result" style="top:760px;" data-words="La relación terapéutica *mejoró más.*"></p>
+    <p class="note row" data-el="open-note" style="top:870px;">Que con la atención habitual</p>
+  </section>
+
+  <!-- unit: los primeros días; después, la relación terapéutica -->
+  <section class="scene" data-scene="unit">
+    <div data-el="unit-a">
+      <p class="title" data-el="unit-title" style="top:150px;">Los primeros días <span class="accent">de un ingreso</span></p>
+      <div class="days" data-el="unit-days" style="top:390px;">
+        <div class="days-line"></div>
+        <div class="day" style="left:0%;"><i></i><span>Día 1</span></div>
+        <div class="day" style="left:50%;"><i></i><span>Día 2</span></div>
+        <div class="day" style="left:100%;"><i></i><span>Día 3</span></div>
+      </div>
+      <p class="crisis" data-el="unit-crisis" style="top:500px;"><i class="ic" data-i="shield-alert"></i>Un momento de crisis</p>
+      <div class="newrow" style="top:700px;">
+        <p class="newlabel" data-el="unit-new">Todo es nuevo</p>
+        <span class="chip chip--line" data-new>Las normas</span>
+        <span class="chip chip--line" data-new>Los horarios</span>
+        <span class="chip chip--line" data-new>La medicación</span>
+      </div>
+    </div>
+    <div data-el="unit-b">
+      <p class="tag row" data-el="unit-tag" style="top:330px;">Relación terapéutica</p>
+      <div class="center"><h3 class="kinetic kinetic--md" data-el="unit-line" data-words="Uno de los pilares|*de la recuperación.*"></h3></div>
+    </div>
+  </section>
+
+  <!-- barriers: un turno que se llena hasta que no queda hueco para hablar -->
+  <section class="scene" data-scene="barriers">
+    <p class="title" data-el="bar-title" style="top:150px;">Lo que escasea: <span class="accent">tiempo</span></p>
+    <p class="shift-label" data-el="bar-label" style="top:400px;">Un turno</p>
+    <div class="shift" data-el="bar-shift" style="top:450px;">
+      <div class="seg seg--a" data-seg><span>Tareas administrativas</span></div>
+      <div class="seg seg--b" data-seg><span>Pocas enfermeras para muchas personas</span></div>
+      <div class="seg seg--c" data-seg><span>Gestión del riesgo</span></div>
+      <div class="seg seg--talk" data-el="bar-talk"><span>Hablar con calma</span></div>
+    </div>
+    <p class="note" data-el="bar-note" style="left:150px; right:150px; top:640px;">Esquema ilustrativo, sin escala</p>
+    <p class="caption" data-el="bar-caption" style="top:760px;" data-words="Lo primero que se queda *sin hueco.*"></p>
+  </section>
+
+  <!-- gap: dos miradas sobre la misma relación -->
+  <section class="scene" data-scene="gap">
+    <p class="title" data-el="gap-title" style="top:150px;">Dos miradas <span class="accent">sobre la misma relación</span></p>
+    <div class="who" data-el="gap-patients" style="left:150px; top:330px;"><span class="who-ic"><i class="ic" data-i="user"></i></span><p><b>234</b> personas ingresadas</p></div>
+    <div class="who" data-el="gap-nurses" style="left:1000px; top:330px;"><span class="who-ic"><i class="ic" data-i="stethoscope"></i></span><p><b>58</b> enfermeras</p></div>
+    <div class="scale" data-el="gap-scale" style="top:640px;">
+      <div class="scale-line"></div>
+      <span class="scale-end" style="left:0;">Peor</span><span class="scale-end" style="right:0;">Mejor</span>
+      <div class="dot dot--p" data-el="gap-dot-p"><span>Personas ingresadas</span></div>
+      <div class="dot dot--n" data-el="gap-dot-n"><span>Enfermeras</span></div>
+      <div class="span" data-el="gap-span"></div>
+    </div>
+    <p class="caption caption--sm" data-el="gap-caption" style="top:840px;" data-words="Las enfermeras valoraban la relación *mejor.*"></p>
+    <p class="note row" data-el="gap-note" style="top:935px;">Primeros días de ingreso · esquema ilustrativo</p>
+  </section>
+
+  <!-- question -->
+  <section class="scene" data-scene="question">
+    <div class="center"><h3 class="kinetic" data-el="q-line" data-words="¿Y si ese tiempo|*se reservara?*"></h3></div>
+    <p class="sub row" data-el="q-sub" style="top:780px;">Desde el <em>primer día.</em></p>
+  </section>
+
+  <!-- origin: de dónde sale el ETR -->
+  <section class="scene" data-scene="origin">
+    <p class="tag row" data-el="or-tag" style="top:150px;">La intervención</p>
+    <p class="caption or-name" data-el="or-name" style="top:205px;" data-words="Espacio Terapéutico *Reservado*"></p>
+    <p class="tag tag--plain row" data-el="or-short" style="top:380px;">ETR</p>
+    <div class="chain" style="top:520px;">
+      <div class="link" data-link><p class="tag tag--plain">Origen</p><p>Lo crearon enfermeras de unidades de agudos, investigando su propia práctica</p></div>
+      <span class="chain-arrow" data-arrow><i class="ic" data-i="arrow-right"></i></span>
+      <div class="link" data-link><p class="tag tag--plain">Se extendió</p><p>198 enfermeras de 18 unidades de Cataluña</p></div>
+      <span class="chain-arrow" data-arrow><i class="ic" data-i="arrow-right"></i></span>
+      <div class="link link--on" data-link><p class="tag tag--plain">Se validó</p><p>Con personas con experiencia propia en salud mental: Activament y Obertament</p></div>
+    </div>
+  </section>
+
+  <!-- etr: tres encuentros del ingreso al alta -->
+  <section class="scene" data-scene="etr">
+    <p class="title title--sm" data-el="etr-title" style="top:110px;">La enfermera referente <span class="accent">reserva un tiempo</span></p>
+    <div class="etr-goals" data-el="etr-goals" style="top:215px;">
+      <span class="chip" data-goal><i class="ic" data-i="heart-handshake"></i>Crear confianza</span>
+      <span class="chip" data-goal><i class="ic" data-i="clipboard-check"></i>Acordar objetivos y pasos</span>
+    </div>
+    <div class="journey" data-el="etr-journey" style="top:390px;">
+      <div class="journey-line"></div>
+      <span class="journey-end" style="left:0;"><i class="ic" data-i="log-in"></i>Ingreso</span>
+      <span class="journey-end" style="right:0;">Alta<i class="ic" data-i="log-out"></i></span>
+      <i class="knot" data-knot style="left:16%;"></i>
+      <i class="knot knot--sm" data-knot style="left:41%;"></i><i class="knot knot--sm" data-knot style="left:50%;"></i><i class="knot knot--sm" data-knot style="left:59%;"></i>
+      <i class="knot" data-knot style="left:84%;"></i>
+    </div>
+    <div class="meet" data-meet style="left:150px;">
+      <p class="meet-n">1</p><h4>Encuentro orientador</h4><p class="meet-when">Entre 24 y 72 horas tras el ingreso</p>
+      <ul><li data-m1>Conocerse</li><li data-m1>Qué le preocupa más</li><li data-m1>Pactar de qué hablarán</li></ul>
+    </div>
+    <div class="meet" data-meet style="left:700px;">
+      <p class="meet-n">2</p><h4>Encuentros de seguimiento</h4><p class="meet-when">Tantos como haga falta</p>
+      <ul><li data-m2>Saluda al empezar el turno</li><li data-m2>Se ofrece para hablar</li><li data-m2>Se despide al acabar</li></ul>
+    </div>
+    <div class="meet" data-meet style="left:1250px;">
+      <p class="meet-n">3</p><h4>Encuentro de despedida</h4><p class="meet-when">Antes del alta</p>
+      <ul><li data-m3>Repasar los avances</li><li data-m3>Resolver dudas</li><li data-m3>Preparar lo que viene</li></ul>
+    </div>
+  </section>
+
+  <!-- study: tres fases y el ensayo -->
+  <section class="scene" data-scene="study">
+    <p class="title" data-el="st-title" style="top:120px;">La pregunta: <span class="accent">¿funciona?</span></p>
+    <p class="st-units" data-el="st-units" style="top:150px;">12 unidades · toda España</p>
+    <div class="phases" style="top:290px;">
+      <div class="phase" data-phase><p class="tag tag--plain">Fase 1</p><p>Protocolo del estudio</p></div>
+      <div class="phase" data-phase><p class="tag tag--plain">Fase 2</p><p>La foto de partida</p></div>
+      <div class="phase phase--on" data-phase><p class="tag">Fase 3</p><p>Ensayo controlado aleatorizado</p></div>
+    </div>
+    <div class="arm arm--etr" data-arm style="left:150px; top:560px;">
+      <p class="arm-num" data-el="st-etr">128</p><p class="arm-cap">parejas con el<br><em>Espacio Terapéutico Reservado</em></p>
+    </div>
+    <div class="arm" data-arm style="left:990px; top:560px;">
+      <p class="arm-num" data-el="st-usual">143</p><p class="arm-cap">parejas con la<br><em>atención habitual</em></p>
+    </div>
+    <p class="note" data-el="st-note" style="left:150px; right:150px; top:900px;">271 personas ingresadas, cada una emparejada con su enfermera</p>
+  </section>
+
+  <!-- measure: la escala -->
+  <section class="scene" data-scene="measure">
+    <p class="title" data-el="me-title" style="top:150px;">¿Cómo se mide <span class="accent">una relación?</span></p>
+    <div class="form" data-el="me-form" style="left:150px; top:330px;">
+      <p class="form-head"><b>WAI-S</b><span>Working Alliance Inventory · Short</span></p>
+      <div class="form-rows"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="form-foot">12 preguntas · de 12 a 84 puntos</p>
+    </div>
+    <div class="me-side" style="left:900px; top:330px;">
+      <div class="me-row" data-me><span class="me-k">Responden</span><span class="chip"><i class="ic" data-i="user"></i>Persona ingresada</span><span class="chip"><i class="ic" data-i="stethoscope"></i>Enfermera</span></div>
+      <div class="me-row" data-me><span class="me-k">Cuándo</span><span class="chip">Al ingreso</span><span class="chip">Antes del alta</span></div>
+      <div class="me-dims">
+        <p class="me-k" data-el="me-dims-k">Mide</p>
+        <p class="dim" data-dim>El vínculo</p>
+        <p class="dim" data-dim>El acuerdo sobre los objetivos</p>
+        <p class="dim" data-dim>El acuerdo sobre las tareas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- doubts: tres dudas y cómo las trata la tesis -->
+  <section class="scene" data-scene="doubts">
+    <p class="title" data-el="db-title" style="top:120px;">Las trampas <span class="accent">de un ensayo</span></p>
+    <div class="qa" data-qa style="top:290px;">
+      <p class="qa-q"><i class="ic" data-i="circle-help"></i>¿Se podía sortear a cada paciente?</p>
+      <p class="qa-a" data-ans><i class="ic" data-i="check"></i>Se emparejaron unidades parecidas y se sorteó cuál aplicaba la intervención</p>
+    </div>
+    <div class="qa" data-qa style="top:510px;">
+      <p class="qa-q"><i class="ic" data-i="circle-help"></i>¿Partían igual las unidades?</p>
+      <p class="qa-a" data-ans><i class="ic" data-i="check"></i>No: el análisis se ajustó por la puntuación al ingreso</p>
+    </div>
+    <div class="qa" data-qa style="top:730px;">
+      <p class="qa-q"><i class="ic" data-i="circle-help"></i>¿Respondían mejor por sentirse observadas?</p>
+      <p class="qa-a" data-ans><i class="ic" data-i="check"></i>Cuestionarios anónimos, recogidos por personal ajeno al equipo</p>
+    </div>
+  </section>
+
+  <!-- results: el gráfico de antes y después -->
+  <section class="scene" data-scene="results">
+    <p class="title title--sm" data-el="rs-title" style="top:110px;">Los dos grupos <span class="accent">mejoraron</span></p>
+    <p class="rs-caption" data-el="rs-caption" style="top:200px;">Relación terapéutica según las personas ingresadas · WAI-S, media de cada grupo</p>
+    <div class="chart" data-el="rs-chart" style="top:300px;">
+      <div class="chart-axis"><span data-tick style="left:0%;">40</span><span data-tick style="left:25%;">50</span><span data-tick style="left:50%;">60</span><span data-tick style="left:75%;">70</span><span data-tick style="left:100%;">80</span></div>
+      <div class="bar-row" data-row style="top:70px;">
+        <p class="bar-label">Atención habitual</p>
+        <div class="bar-track"><i class="bar-line" data-line></i><i class="bar-dot bar-dot--a" data-a><b>52,1</b></i><i class="bar-dot bar-dot--b" data-b><b>57,7</b></i></div>
+      </div>
+      <div class="bar-row bar-row--on" data-row style="top:230px;">
+        <p class="bar-label">Con el <em>ETR</em></p>
+        <div class="bar-track"><i class="bar-line" data-line></i><i class="bar-dot bar-dot--a" data-a><b>62,5</b></i><i class="bar-dot bar-dot--b" data-b><b>70,8</b></i></div>
+      </div>
+      <div class="legend"><span><i class="lg lg--a"></i>Al ingreso</span><span><i class="lg lg--b"></i>Antes del alta</span></div>
+    </div>
+    <div class="badge" data-el="rs-badge" style="top:810px;"><i class="ic" data-i="award"></i><p>En el análisis ajustado, el ETR fue <em>el factor que más explicaba la mejora</em>: para las personas ingresadas y para las enfermeras</p></div>
+  </section>
+
+  <!-- dimensions: dónde mejoró más -->
+  <section class="scene" data-scene="dimensions">
+    <p class="tag row" data-el="dm-tag" style="top:200px;">Dónde mejoró más</p>
+    <div class="dims3" style="top:300px;">
+      <p class="dim3" data-d3>Vínculo</p>
+      <p class="dim3 dim3--on" data-d3>Objetivos</p>
+      <p class="dim3 dim3--on" data-d3>Tareas</p>
+    </div>
+    <p class="caption" data-el="dm-line" style="top:640px;" data-words="La toma de decisiones *compartida*"></p>
+    <p class="sub row" data-el="dm-sub" style="top:780px;">Qué se quiere conseguir, <em>y cómo.</em></p>
+  </section>
+
+  <!-- closer: las miradas se acercan; la relación se puede reconstruir -->
+  <section class="scene" data-scene="closer">
+    <div data-el="cl-a">
+      <p class="title" data-el="cl-title" style="top:150px;">Las dos miradas <span class="accent">se acercaron</span></p>
+      <div class="scale" style="top:470px;">
+        <div class="scale-line"></div>
+        <span class="scale-end" style="left:0;">Peor</span><span class="scale-end" style="right:0;">Mejor</span>
+        <div class="dot dot--p" data-el="cl-dot-p"><span>Personas ingresadas</span></div>
+        <div class="dot dot--n" data-el="cl-dot-n"><span>Enfermeras</span></div>
+        <div class="span" data-el="cl-span"></div>
+      </div>
+      <p class="note row" data-el="cl-note" style="top:720px;">Esquema ilustrativo</p>
+    </div>
+    <div data-el="cl-b">
+      <p class="tag row" data-el="cl-tag" style="top:260px;">Contra lo que se daba por hecho</p>
+      <div class="center"><h3 class="kinetic kinetic--md" data-el="cl-line" data-words="La relación|*se puede reconstruir.*"></h3></div>
+      <p class="sub row" data-el="cl-note2" style="top:790px;">Incluso con personas que pasaron por <em>más contenciones mecánicas</em></p>
+      <p class="note row" data-el="cl-note3" style="top:880px;">Según las enfermeras, con la intervención</p>
+    </div>
+  </section>
+
+  <!-- practice: tres cosas -->
+  <section class="scene" data-scene="practice">
+    <p class="title" data-el="pr-title" style="top:150px;">Lo que cambia <span class="accent">en la práctica</span></p>
+    <div class="prlist" style="top:340px;">
+      <div class="pr" data-pr><span class="pr-n">01</span><p>Un espacio para hablar <em>desde el primer día</em></p></div>
+      <div class="pr" data-pr><span class="pr-n">02</span><p>La mirada de <em>la persona atendida</em> al evaluar los cuidados</p></div>
+      <div class="pr" data-pr><span class="pr-n">03</span><p>Formación en <em>comunicación, escucha y empatía</em></p></div>
+    </div>
+  </section>
+
+  <!-- author: Khadija y el premio -->
+  <section class="scene" data-scene="author">
+    <figure class="portrait" data-el="au-photo" style="left:150px; top:150px;"><img src="assets/premio-tesis.jpg" alt=""></figure>
+    <p class="tag" data-el="au-tag" style="position:absolute; left:820px; top:230px;">Tesis doctoral · Universitat de Barcelona · 2024</p>
+    <p class="au-name" data-el="au-name" style="left:820px; top:300px;" data-words="Khadija|*El Abidi*"></p>
+    <p class="au-role" data-el="au-role" style="left:820px; top:640px;">Enfermera especialista en salud mental</p>
+    <div class="au-award" data-el="au-award" style="left:820px; top:760px;"><i class="ic" data-i="award"></i><p><b>Premio a la mejor tesis doctoral en Enfermería</b><span>Càtedra Infermeria UB-COIB · 2026</span></p></div>
+  </section>
+
+  <!-- end: el primer paso y la ficha -->
+  <section class="scene" data-scene="end">
+    <p class="caption" data-el="end-line" style="top:200px;" data-words="El primer paso *cabe en un turno.*"></p>
+    <div class="blank" style="top:420px;">
+      <div class="blank-bubble"><span class="av"><i class="ic" data-i="message-circle"></i></span><p><span data-el="end-typed"></span><span class="caret" data-el="end-caret"></span><span class="ghost" data-el="end-rest"></span></p></div>
+    </div>
+    <div class="end-card" data-el="end-card" style="top:720px;">
+      <p class="end-ttl">Espacio Terapéutico <span class="accent">Reservado</span></p>
+      <p class="end-by">Tesis doctoral de Khadija El Abidi · Universitat de Barcelona</p>
+      <p class="url">hdl.handle.net/2445/218482</p>
+    </div>
+  </section>
+</div>
+
+<script src="build/icons.js"></script>
+<script src="build/timeline.js"></script>
+<script src="kit.js"></script>
+<script src="scenes.js"></script>
+</body>
+</html>

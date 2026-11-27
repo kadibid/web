@@ -1,0 +1,127 @@
+{
+ "hash": "b0d76ad0eaa1",
+ "seconds": 9.52,
+ "spoken": 9.6,
+ "words": [
+  {
+   "text": "Así",
+   "start": 0,
+   "end": 0.28
+  },
+  {
+   "text": "nace",
+   "start": 0.32,
+   "end": 0.72
+  },
+  {
+   "text": "el",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "Espacio",
+   "start": 1,
+   "end": 1.28
+  },
+  {
+   "text": "Terapéutico",
+   "start": 1.36,
+   "end": 1.92
+  },
+  {
+   "text": "Reservado.",
+   "start": 2,
+   "end": 3.147
+  },
+  {
+   "text": "No",
+   "start": 3.173,
+   "end": 3.2
+  },
+  {
+   "text": "se",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "diseñó",
+   "start": 3.4,
+   "end": 3.76
+  },
+  {
+   "text": "en",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "text": "un",
+   "start": 3.88,
+   "end": 3.92
+  },
+  {
+   "text": "despacho:",
+   "start": 4,
+   "end": 4.92
+  },
+  {
+   "text": "lo",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "crearon",
+   "start": 5.12,
+   "end": 5.36
+  },
+  {
+   "text": "enfermeras",
+   "start": 5.44,
+   "end": 6
+  },
+  {
+   "text": "de",
+   "start": 6.04,
+   "end": 6.08
+  },
+  {
+   "text": "unidades",
+   "start": 6.12,
+   "end": 6.48
+  },
+  {
+   "text": "de",
+   "start": 6.56,
+   "end": 6.613
+  },
+  {
+   "text": "agudos,",
+   "start": 6.667,
+   "end": 7.307
+  },
+  {
+   "text": "investigando",
+   "start": 7.413,
+   "end": 7.84
+  },
+  {
+   "text": "sobre",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "text": "su",
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "text": "propia",
+   "start": 8.32,
+   "end": 8.56
+  },
+  {
+   "text": "práctica.",
+   "start": 8.64,
+   "end": 9.6
+  }
+ ]
+}

@@ -113,8 +113,10 @@ practice:
 video:
   kicker: En vídeo
   title: La tesi en uns minuts
-  text: Un vídeo breu que explica la intervenció, com es va estudiar i què es va trobar.
+  text: Un vídeo breu, en castellà, que explica la intervenció, com es va estudiar i què es va trobar.
   placeholder: "[Vídeo en preparació]"
+  src: videos/tesis.mp4
+  poster: videos/tesis-poster.jpg
 
 award:
   kicker: Reconeixement

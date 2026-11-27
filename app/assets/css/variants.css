@@ -235,6 +235,8 @@ html[data-v-premios^='mosaico'] #premios .award { min-height: 0; }
   html[data-v-premios^='mosaico'] #premios .award:first-child { grid-row: span 2; }
   html[data-v-premios^='mosaico'] #premios .award:last-child:nth-child(even):not(:first-child) { grid-column: auto; }
   html[data-v-premios^='mosaico'] #premios .awards__track:has(> .award:nth-child(4):last-child) > .award:first-child { grid-row: span 3; }
+  /* Con siete, la tesis baja tres filas: tres premios a su lado y los otros tres en la fila de abajo. */
+  html[data-v-premios^='mosaico'] #premios .awards__track:has(> .award:nth-child(7):last-child) > .award:first-child { grid-row: span 3; }
   /* Con cinco (u ocho…), la última fila tiene dos premios: el último ocupa dos columnas. */
   html[data-v-premios^='mosaico'] #premios .award:last-child:nth-child(3n+2):not(:nth-child(2)) { grid-column: span 2; }
   html[data-v-premios^='mosaico'] #premios .award:first-child .award__title { font-size: clamp(40px, 4.4vw, 64px); line-height: 0.98; letter-spacing: -0.016em; }

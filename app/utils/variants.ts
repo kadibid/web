@@ -13,8 +13,9 @@ export type SectionVariants = {
   variants: { key: string, label: string }[]
 }
 
-// Vacía desde el 2026-11-27: en «Sobre mí» se eligió «Título grande» y en «Premios», «Carrusel
-// con contador» (ya en main.css). Para una nueva ronda, añadir aquí la sección y sus variantes.
+// El 2026-11-27 se eligieron «Título grande» en «Sobre mí» y «Carrusel con contador» en
+// «Premios»; el 2026-11-28, «Columnas» en la franja de méritos de la portada y «Rótulo en la foto»
+// como pista de clic de los premios. Todas ya en main.css.
 export const SECTION_VARIANTS: SectionVariants[] = []
 
 export const VARIANTS_STORAGE_KEY = 'kadi-variantes'

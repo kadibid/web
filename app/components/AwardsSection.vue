@@ -153,6 +153,8 @@ onBeforeUnmount(() => {
         >
           <!-- El botón cubre toda la tarjeta y abre la ventana con la ficha. -->
           <button type="button" class="award__hit" :aria-label="a.title" :aria-expanded="open === i" aria-haspopup="dialog" @click="show(i)" />
+          <!-- Pista de clic en pantallas táctiles (main.css); fuera de .award__card para que no gire. -->
+          <span class="award__cue" aria-hidden="true">+</span>
           <!-- .award__card es la tarjeta que gira al pasar el cursor; por detrás, la foto de la entrega. -->
           <div class="award__card">
             <div v-if="a.year" class="award__year"><time :datetime="a.month ? `${a.year}-${String(a.month).padStart(2, '0')}` : a.year"><template v-if="a.month"><span class="award__month">{{ monthLabel(a.month) }}</span>&nbsp;</template>{{ a.year }}</time></div>
@@ -162,8 +164,6 @@ onBeforeUnmount(() => {
                 <div class="award__org">{{ a.org }}</div>
               </div>
               <p>{{ a.description }}</p>
-              <!-- Solo un rótulo: lo que se pulsa es .award__hit, que cubre la tarjeta. -->
-              <span class="award__link" aria-hidden="true">{{ t('awardMore') }} +</span>
             </div>
             <figure class="award__back" :aria-hidden="a.photo ? undefined : 'true'">
               <NuxtImg v-if="a.photo" :src="a.photo" :alt="a.photoAlt ?? ''" :style="a.photoPosition ? { objectPosition: a.photoPosition } : undefined" sizes="400px sm:600px lg:800px" format="webp" loading="lazy" />
@@ -171,7 +171,7 @@ onBeforeUnmount(() => {
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z" /><circle cx="12" cy="13" r="3.6" /></svg>
                 <span>{{ t('awardPhoto') }}</span>
               </div>
-              <figcaption>{{ a.title }}</figcaption>
+              <figcaption>{{ a.title }}<span class="award__cue-photo" aria-hidden="true">{{ t('awardMore') }}</span></figcaption>
             </figure>
           </div>
           <!-- Copia de la ficha para los buscadores, que no abren la ventana: está en el HTML

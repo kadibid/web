@@ -335,15 +335,11 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* Enlaces a la página de la tesis: en la tarjeta del premio y bajo la línea de investigación. */
-.award__link { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; font-weight: 600; color: var(--mint); text-underline-offset: 0.3em; }
-.award__link:hover { color: var(--white); }
 /* Toda la tarjeta es un botón que abre el panel con la ficha del premio (con ratón, el panel
    se abre también al detenerse encima). */
 #premios .award { position: relative; }
 .award__hit { position: absolute; inset: 0; z-index: 5; padding: 0; border: 0; border-radius: var(--radius-lg); background: none; cursor: pointer; }
 .award__hit:focus-visible { outline: 3px solid #f4a98a; outline-offset: 4px; }
-#premios .award:is(:hover, .is-open) .award__link { color: var(--white); text-decoration: underline; }
-#premios .award:first-child:is(:hover, .is-open) .award__link { color: var(--pine); }
 
 /* Ventana con la ficha: grande y centrada sobre un fondo oscurecido. Desde 900px, la foto a la
    izquierda a toda la altura y la ficha a la derecha, con su propio scroll. En móvil ocupa toda
@@ -478,6 +474,33 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
   font: 400 20px/1.15 var(--serif); color: var(--white);
   background: linear-gradient(to top, rgba(18, 58, 47, 0.92), rgba(18, 58, 47, 0));
 }
+/* Pista de clic (2026-11-28; sustituye al rótulo «Ver detalles +», que estaba en la cara que
+   desaparece al girar). Con ratón, la foto de la cara trasera lleva «Ver la ficha →» bajo el
+   nombre del premio, con la flecha que avanza al acabar el giro. En pantallas táctiles, donde
+   la tarjeta no gira, un círculo con «+» en la esquina (.award__cue, fuera de la parte que gira). */
+.award__cue { display: none; }
+.award__cue-photo { display: none; }
+@media (hover: hover) {
+  #premios .award__cue-photo {
+    display: flex; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px;
+    border-top: 1px solid rgba(230, 242, 234, 0.35);
+    font: 600 12px/1 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint);
+  }
+  #premios .award__cue-photo::after { content: '→'; font-size: 16px; letter-spacing: 0; transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1) 0.35s; }
+  #premios .award:hover .award__cue-photo::after { transform: translateX(6px); }
+}
+@media (hover: none) {
+  #premios .award__cue {
+    position: absolute; top: 16px; right: 16px; z-index: 6; pointer-events: none;
+    display: grid; place-items: center; width: 44px; height: 44px;
+    border: 1px solid rgba(156, 196, 171, 0.5); border-radius: 50%;
+    background: rgba(18, 58, 47, 0.55); color: var(--mint); font: 300 26px/1 var(--sans);
+  }
+  #premios .award:first-child .award__cue { border-color: rgba(18, 58, 47, 0.3); background: none; color: var(--pine); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #premios .award__cue-photo::after { transition: none; }
+}
 #premios .award__placeholder + figcaption { padding-top: 16px; background: none; border-top: 1px solid rgba(156, 196, 171, 0.2); }
 
 /* Sin animaciones: en lugar de girar, la foto aparece con un fundido. */
@@ -507,10 +530,28 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
   #premios .awards__count { margin-right: auto; }
 }
 
-#premios .award:first-child .award__link { color: var(--pine); }
 
 /* Tarjetas cuadradas (2026-11-27): la descripción es una frase corta (unos 100 caracteres); los
    detalles van en la ficha. Si un texto no cupiera, la tarjeta crece en lugar de recortarlo
    (aspect-ratio con min-height: auto), y la descripción se corta a cuatro líneas por si acaso. */
 #premios .award { aspect-ratio: 1; min-height: 0; }
 #premios .award p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+
+/* Franja de méritos de la portada en columnas (variante «Columnas», elegida el 2026-11-28): cada
+   mérito como un dato destacado en serif, con el detalle (lo que va tras « · ») debajo en
+   versalitas. Dos por fila en móvil y cuatro, separadas por filetes, desde 740px. html:root
+   mantiene el peso que tenía como variante. .hero__cred-keep: el texto junto a una sigla
+   («Grupo de investigación» / NURSEARCH) no se parte mientras quepa en la columna. */
+html:root #inicio .hero__cred-dot { display: none; }
+html:root #inicio .hero__credentials { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; padding-block: 0; }
+html:root #inicio .hero__credentials li { display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 20px 0; }
+html:root #inicio .hero__credentials li:nth-child(n + 3) { border-top: 1px solid rgba(156, 196, 171, 0.2); }
+html:root #inicio .hero__cred-main { font: 400 clamp(18px, 1.7vw, 24px)/1.08 var(--serif); color: var(--mint); text-wrap: balance; }
+html:root #inicio .hero__cred-keep { display: inline-block; }
+html:root #inicio .hero__cred-sub { font: 500 11px/1.35 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage); }
+@media (min-width: 740px) {
+  html:root #inicio .hero__credentials { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  html:root #inicio .hero__credentials li { padding: 16px clamp(16px, 2vw, 32px) 18px; }
+  html:root #inicio .hero__credentials li:first-child { padding-left: 0; }
+  html:root #inicio .hero__credentials li:nth-child(n + 2) { border-top: 0; border-left: 1px solid rgba(156, 196, 171, 0.2); }
+}

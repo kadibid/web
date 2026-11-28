@@ -16,6 +16,24 @@ const name = computed(() => {
   const [first = '', ...rest] = props.hero.name.split(' ')
   return { first, rest: rest.join(' ') }
 })
+
+// Cada mérito en dos partes: lo principal y el detalle tras « · » («Profesora Lectora» y
+// «Universitat de Barcelona»). Se ven en columna, el detalle debajo; el « · » (.hero__cred-dot)
+// queda en el HTML para que el texto se lea seguido sin estilos.
+const credentials = computed(() => props.hero.credentials.map((c) => {
+  const [main = '', ...sub] = c.split(' · ')
+  return { text: c, main, parts: splitAcronym(main), sub: sub.join(' · ') }
+}))
+// Si lo principal empieza o termina con una sigla en mayúsculas («Grupo de investigación
+// NURSEARCH», «NURSEARCH research group»), se separa: el resto va en .hero__cred-keep, que no se
+// parte mientras quepa, para que el salto caiga junto a la sigla.
+function splitAcronym(text: string) {
+  const end = text.match(/^(.+) (\p{Lu}{3,})$/u)
+  if (end) return { keep: end[1], acronym: end[2], first: false }
+  const start = text.match(/^(\p{Lu}{3,}) (.+)$/u)
+  if (start) return { keep: start[2], acronym: start[1], first: true }
+  return null
+}
 </script>
 
 <template>
@@ -47,7 +65,7 @@ const name = computed(() => {
       </div>
     </div>
     <ul class="hero__credentials">
-      <li v-for="c in hero.credentials" :key="c">{{ c }}</li>
+      <li v-for="c in credentials" :key="c.text"><span class="hero__cred-main"><template v-if="c.parts"><template v-if="c.parts.first">{{ c.parts.acronym + " " }}</template><span class="hero__cred-keep">{{ c.parts.keep }}</span><template v-if="!c.parts.first">{{ " " + c.parts.acronym }}</template></template><template v-else>{{ c.main }}</template></span><template v-if="c.sub">{{ " " }}<span class="hero__cred-sub"><span class="hero__cred-dot">· </span>{{ c.sub }}</span></template></li>
     </ul>
   </section>
 </template>

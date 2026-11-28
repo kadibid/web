@@ -2,7 +2,7 @@
    Variantes de diseño en revisión, por sección (lista en app/utils/variants.ts).
    Cada variante va bajo html[data-v-<sección>='<clave>'] #<sección>, y se elige con el
    selector flotante (VariantSwitcher.vue). Sin elegir, la sección usa el diseño de main.css.
-   Ahora no hay ninguna en revisión: solo quedan los estilos del selector.
+   Ahora no hay ninguna ronda en revisión.
    ===================================================================== */
 
 /* ---------- Selector de variantes (herramienta de revisión, no forma parte del diseño) ---------- */

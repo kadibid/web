@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // Cuerpo de la ficha de un premio: párrafos, datos (trabajo, autoría, papel, lugar, dotación) y
-// enlaces. Lo usan la página /premios y el panel que se abre sobre la tarjeta en la portada.
+// enlaces. Lo usan la ventana que se abre al pulsar la tarjeta y la copia oculta de cada tarjeta
+// (para los buscadores).
 // «award» es la tarjeta de content/home unida con su ficha de content/premios por «id».
 type Award = {
   description: string

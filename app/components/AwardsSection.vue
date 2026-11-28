@@ -28,11 +28,9 @@ const visible = ref({ from: 1, to: 1 })
 // no se desplaza por detrás.
 const panel = ref<HTMLElement | null>(null)
 const open = ref<number | null>(null)
-const openAward = computed(() => {
-  if (open.value === null) return null
-  const card = props.premios.items[open.value]!
-  return { ...card, ...props.fichas?.items.find(f => f.id === card.id) }
-})
+// Tarjeta de content/home unida con su ficha de content/premios por «id».
+const withFicha = (card: (typeof props.premios.items)[number]) => ({ ...card, ...props.fichas?.items.find(f => f.id === card.id) })
+const openAward = computed(() => (open.value === null ? null : withFicha(props.premios.items[open.value]!)))
 // Tarjeta de la que sale la ventana: se oculta mientras está abierta, para que parezca que la
 // ventana es la propia tarjeta ampliada, y vuelve a verse cuando la ventana termina de encogerse.
 const source = ref<number | null>(null)
@@ -175,6 +173,11 @@ onBeforeUnmount(() => {
               </div>
               <figcaption>{{ a.title }}</figcaption>
             </figure>
+          </div>
+          <!-- Copia de la ficha para los buscadores, que no abren la ventana: está en el HTML
+               pero oculta (hidden). La que se ve es la de la ventana. -->
+          <div v-if="fichas" class="award__ficha" hidden>
+            <AwardFicha :award="withFicha(a)" :labels="fichas.labels as any" />
           </div>
         </article>
       </div>

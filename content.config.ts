@@ -85,6 +85,9 @@ export default defineContentConfig({
         }),
         details: z.object({
           title: z.string(),
+          // Título completo de la tesis, en castellano en los tres idiomas: va en los datos
+          // estructurados (JSON-LD) de la página.
+          fullTitle: z.string().optional(),
           rows: z.array(z.object({ label: z.string(), value: z.string() })),
           keywordsLabel: z.string(),
           keywords: z.array(z.string()),

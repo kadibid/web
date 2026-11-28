@@ -25,8 +25,36 @@ useSeoMeta({
   description: () => t.value.seo.description,
   ogTitle: () => t.value.seo.title,
   ogDescription: () => t.value.seo.description,
-  ogImage: `${useRuntimeConfig().app.baseURL}images/premio-tesis.jpg`
+  ogType: 'article',
+  ogSiteName: () => home.value.hero.name,
+  ogImage: `${useRuntimeConfig().app.baseURL}images/premio-tesis.jpg`,
+  twitterCard: 'summary_large_image'
 })
+
+// Datos estructurados (schema.org) de la tesis: título completo, autora, programa, fecha de
+// defensa, palabras clave y enlaces a los repositorios.
+useHead(() => ({
+  script: [{
+    key: 'ld-thesis',
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Thesis',
+      name: t.value.details.fullTitle ?? t.value.hero.title,
+      alternativeHeadline: t.value.hero.title,
+      description: t.value.seo.description,
+      author: { '@type': 'Person', name: home.value.hero.name, alternateName: 'Khadija El Abidi El Ghazouani' },
+      inSupportOf: 'Doctorado en Enfermería y Salud',
+      sourceOrganization: { '@type': 'CollegeOrUniversity', name: 'Universitat de Barcelona', url: 'https://www.ub.edu/' },
+      dateCreated: '2024-11-29',
+      inLanguage: 'es',
+      keywords: t.value.details.keywords.join(', '),
+      award: t.value.award.title,
+      url: t.value.details.links[0]?.href,
+      sameAs: t.value.details.links.slice(1).map(l => l.href)
+    })
+  }]
+}))
 
 // El vídeo y su póster están en public/videos/. En el YAML van sin barra inicial
 // («videos/tesis.mp4») y aquí se les antepone la ruta base de la web (GitHub Pages: /web/).

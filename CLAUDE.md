@@ -38,6 +38,14 @@ Web de marca personal de Khadija El Abidi ("Kadi"): enfermera especialista en sa
 - Otros hechos confirmados: líneas de investigación: comunicación con el paciente crítico en UCI (intervención CONECTEM), relación terapéutica y coerción en unidades de agudos de salud mental.
 - La web no menciona la violencia en la pareja ni la violencia de género: el 2026-11-27 se retiraron esa línea de investigación, el aviso del 016 del pie y la mención en el pie de foto del congreso. No volver a añadirlas salvo que se pida.
 
+## SEO
+
+- Revisado el 2026-11-28. Cada página tiene título, descripción (unos 155 caracteres; la de la portada ya no habla de «charlas y formación») y etiquetas para redes (`og:type`, `og:site_name`, `twitter:card`, y en la portada `og:image:alt`) en `useSeoMeta` de `HomePage.vue` y `tesis.vue`.
+- Datos estructurados (JSON-LD): `Person` en la portada (`HomePage.vue`: cargo, UB, NURSEARCH, universidades donde estudió, líneas de investigación, premios y los perfiles con enlace real de `perfil.links`) y `Thesis` en `/tesis` (`tesis.vue`, con el título completo de `details.fullTitle` de `content/tesis`). Salen de los YAML.
+- Las fichas de los premios solo se ven en la ventana, que los buscadores no abren: cada tarjeta lleva además una copia de su ficha en el HTML, oculta con `hidden` (`.award__ficha` en `AwardsSection.vue`).
+- `NuxtImg` con `alt=""` quita el atributo: la firma del pie lleva texto alternativo (etiqueta `signature` de `i18n/locales/`).
+- Pendiente del dominio: `i18n.baseUrl` (URLs absolutas en canonical, hreflang, `og:url` y `og:image`; sin ellas las redes no muestran la foto), `url` e `image` en el JSON-LD, `sitemap.xml` y `robots.txt` (en `kadibid.github.io/web/` no sirve: Google solo lo lee en la raíz del dominio).
+
 ## Página de la tesis
 
 - `/tesis` (`/ca/tesis`, `/en/tesis`): `app/pages/tesis.vue`, textos en `content/tesis/<idioma>.yml` (colección `tesis` de `content.config.ts`), estilos en `app/assets/css/tesis.css` (todo con prefijo `.thesis…` o `.book…`). La barra y el pie salen de `content/home`; `SiteHeader` con `:home="false"` muestra siempre el nombre y sus enlaces van a la portada (`/ca#perfil`…), como enlaces normales para que respeten la barra fija.

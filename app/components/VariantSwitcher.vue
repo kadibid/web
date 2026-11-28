@@ -27,6 +27,9 @@ const apply = () => {
     else html.removeAttribute(`data-v-${s.section}`)
   }
   try { localStorage.setItem(VARIANTS_STORAGE_KEY, JSON.stringify(choice.value)) } catch { /* sin almacenamiento: vale solo para esta visita */ }
+  // Las piezas que miden la página al cambiar el tamaño (el nombre que sube a la barra,
+  // useTitleDock) vuelven a medir con la variante nueva.
+  window.dispatchEvent(new Event('resize'))
 }
 
 const pick = (section: string, key: string) => {

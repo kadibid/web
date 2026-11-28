@@ -141,6 +141,7 @@ export default defineContentConfig({
           perfil: z.string(),
           premios: z.string(),
           investigacion: z.string(),
+          tesis: z.string(),
           contacto: z.string()
         }),
         hero: z.object({

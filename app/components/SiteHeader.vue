@@ -5,6 +5,7 @@ const props = withDefaults(defineProps<{
     perfil: string
     premios: string
     investigacion: string
+    tesis: string
     contacto: string
   }
   // false en las demás páginas (la de la tesis): el nombre se ve siempre y lleva a la portada,
@@ -19,6 +20,13 @@ const router = useRouter()
 // scroll-padding-top (la barra fija); router.resolve añade la ruta base de GitHub Pages.
 const homeHref = computed(() => router.resolve(localePath('/')).href)
 const to = (id: string) => props.home ? `#${id}` : `${homeHref.value}#${id}`
+
+// Secciones de la portada en el menú, en orden. «Tesis» (otra página) y «Contacto» van aparte.
+const sections = computed(() => [
+  { id: 'perfil', label: props.nav.perfil },
+  { id: 'premios', label: props.nav.premios },
+  { id: 'investigacion', label: props.nav.investigacion },
+])
 
 // Mismas piezas que el título de la portada (HeroSection), para animar cada palabra.
 const nameParts = computed(() => {
@@ -39,7 +47,24 @@ const langPath = (code: typeof locale.value) => {
   return mounted.value ? path : path.split('#')[0]
 }
 
-// Below 900px the section links fold into a menu (see .topbar in main.css).
+// Sección de la portada que se está leyendo (la que cruza la línea bajo la barra). Se marca en
+// su enlace con data-active; el diseño actual no lo usa, las variantes del menú sí.
+const active = ref('')
+let spy: IntersectionObserver | undefined
+function watchSections() {
+  if (!props.home) return
+  const els = [...sections.value.map(s => s.id), 'contacto']
+    .map(id => document.getElementById(id))
+    .filter((el): el is HTMLElement => !!el)
+  const visible = new Set<string>()
+  spy = new IntersectionObserver((entries) => {
+    for (const e of entries) e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)
+    active.value = els.map(el => el.id).find(id => visible.has(id)) ?? ''
+  }, { rootMargin: '-64px 0px -60% 0px' })
+  els.forEach(el => spy!.observe(el))
+}
+
+// Por debajo de 900px los enlaces se pliegan en un menú (ver .topbar en main.css).
 const open = ref(false)
 const toggle = ref<HTMLButtonElement | null>(null)
 
@@ -49,19 +74,26 @@ function close(returnFocus = false) {
   if (returnFocus) toggle.value?.focus()
 }
 
-// Never leave the menu open once the bar is wide enough to show the links inline.
+// Al ensanchar la ventana, cerrar el menú si el botón «Menú» deja de verse (alguna variante
+// lo mantiene a todos los anchos).
 let wide: MediaQueryList | undefined
-const onWide = (e: MediaQueryListEvent) => { if (e.matches) open.value = false }
+const onWide = () => {
+  if (toggle.value && getComputedStyle(toggle.value).display === 'none') open.value = false
+}
 onMounted(() => {
   mounted.value = true
   wide = window.matchMedia('(min-width: 900px)')
   wide.addEventListener('change', onWide)
+  watchSections()
 })
-onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
+onBeforeUnmount(() => {
+  wide?.removeEventListener('change', onWide)
+  spy?.disconnect()
+})
 </script>
 
 <template>
-  <header class="topbar" :class="{ 'topbar--open': open, 'topbar--page': !home }" @keydown.esc="close(true)">
+  <header id="cabecera" class="topbar" :class="{ 'topbar--open': open, 'topbar--page': !home }" @keydown.esc="close(true)">
     <div class="topbar__inner">
       <!-- El nombre de la barra está oculto en la portada; al bajar, useTitleDock lo trae
            desde el título de la portada (cada palabra por separado). -->
@@ -79,11 +111,12 @@ onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
         <span class="topbar__toggle-icon" aria-hidden="true" />
         {{ t('menu') }}
       </button>
+      <!-- .topbar__arrow está oculta en el diseño actual; la usan las variantes. -->
       <nav id="topbar-nav" class="topbar__nav" @click="close()">
-        <a :href="to('perfil')">{{ nav.perfil }}</a>
-        <a :href="to('premios')">{{ nav.premios }}</a>
-        <a :href="to('investigacion')">{{ nav.investigacion }}</a>
-        <a :href="to('contacto')" class="btn btn--dark">{{ nav.contacto }}</a>
+        <a v-for="s in sections" :key="s.id" :href="to(s.id)" :data-active="active === s.id || undefined">{{ s.label }}</a>
+        <!-- La única página aparte de la portada. En /tesis, NuxtLink le pone aria-current="page". -->
+        <NuxtLink :to="localePath('/tesis')" class="topbar__page"><span class="topbar__label">{{ nav.tesis }}<span class="topbar__arrow" aria-hidden="true">→</span></span></NuxtLink>
+        <a :href="to('contacto')" class="btn btn--dark" :data-active="active === 'contacto' || undefined">{{ nav.contacto }}</a>
       </nav>
       <nav class="topbar__langs" :aria-label="t('language')">
         <NuxtLink

@@ -20,6 +20,8 @@ const home = computed(() => data.value!.home!)
 
 const i18nHead = useLocaleHead()
 useHead(() => ({ htmlAttrs: i18nHead.value.htmlAttrs, link: i18nHead.value.link, meta: i18nHead.value.meta }))
+// Variantes en revisión de la barra superior: también se ven aquí, con su selector.
+const hasVariants = useVariantsHead()
 useSeoMeta({
   title: () => t.value.seo.title,
   description: () => t.value.seo.description,
@@ -268,5 +270,6 @@ const fmt = (v: number) => v.toLocaleString(locale.value, { minimumFractionDigit
       </section>
     </main>
     <SiteFooter :footer="home.footer" />
+    <ClientOnly v-if="hasVariants"><VariantSwitcher /></ClientOnly>
   </div>
 </template>

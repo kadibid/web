@@ -86,6 +86,7 @@ p { margin: 0; }
 .topbar--open .topbar__nav { display: flex; }
 .topbar__nav a { display: flex; align-items: center; min-height: 52px; text-decoration: none; border-top: 1px solid var(--sage); }
 .topbar__nav .btn { justify-content: center; margin-top: 12px; border-top: 0; }
+.topbar__arrow { display: none; }
 
 @media (min-width: 900px) {
   .topbar__inner { gap: 4px 26px; }
@@ -95,6 +96,12 @@ p { margin: 0; }
   .topbar__nav .btn { margin-top: 0; padding: 10px 18px; }
   .topbar__langs { order: 2; padding-left: 10px; border-left: 1px solid var(--sage); }
   .topbar__langs a { min-width: 36px; }
+}
+/* Con «Tesis» en el menú, entre 900 y 1100px la barra no cabía en una línea en inglés y
+   castellano: se estrechan los huecos. */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .topbar__inner { gap: 4px 18px; }
+  .topbar__nav { gap: 0 18px; }
 }
 
 /* Portada. La foto es un retrato 3:4 y su caja nunca es mucho más ancha que alta,
@@ -216,6 +223,8 @@ a { text-decoration-thickness: 1px; text-underline-offset: 0.24em; transition: c
 @media (min-width: 900px) {
   .topbar__nav a:not(.btn) { background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.85em) / 0 1px no-repeat; transition: background-size 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.16s; }
   .topbar__nav a:not(.btn):hover { background-size: 100% 1px; }
+  /* En la página de la tesis, su enlace queda subrayado. */
+  .topbar__nav a[aria-current='page'] { background-size: 100% 1px; }
 }
 /* Formulario: sombra real en lugar del bloque desplazado, y foco visible en cada campo. */
 .sheet { border: 0; box-shadow: 0 1px 2px rgba(6, 24, 19, 0.3), 0 32px 64px -28px rgba(6, 24, 19, 0.7); }
@@ -554,4 +563,22 @@ html:root #inicio .hero__cred-sub { font: 500 11px/1.35 var(--sans); letter-spac
   html:root #inicio .hero__credentials li { padding: 16px clamp(16px, 2vw, 32px) 18px; }
   html:root #inicio .hero__credentials li:first-child { padding-left: 0; }
   html:root #inicio .hero__credentials li:nth-child(n + 2) { border-top: 0; border-left: 1px solid rgba(156, 196, 171, 0.2); }
+}
+
+/* Menú superior «Dos botones» (elegido el 2026-11-28 entre las variantes). Barra clara y todo en
+   negrita. «Tesis →» (la única página aparte) y Contacto son dos botones iguales: misma forma
+   (esquinas de 4px), 100×40px en la barra y a todo el ancho y 48px de alto en el menú del móvil;
+   Tesis en verde claro, Contacto en pino. La sección que se está leyendo (data-active, de
+   SiteHeader.vue) queda subrayada. html:root #cabecera mantiene el peso que tenía como variante. */
+html:root #cabecera .topbar__nav a { font-weight: 600; }
+html:root #cabecera .topbar__arrow { display: inline-block; margin-left: 0.35em; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+html:root #cabecera .topbar__page:hover .topbar__arrow { transform: translateX(3px); }
+html:root #cabecera .topbar__nav a.topbar__page { align-self: stretch; justify-content: center; min-height: 48px; margin: 12px 0 0; padding: 0 20px; border: 0; border-radius: var(--radius); background: var(--mist); transition: background-color 0.2s; }
+html:root #cabecera .topbar__nav a.topbar__page:hover,
+html:root #cabecera .topbar__nav a.topbar__page[aria-current='page'] { background: var(--sage); }
+html:root #cabecera .topbar__nav .btn { min-height: 48px; padding-block: 0; }
+@media (min-width: 900px) {
+  html:root #cabecera .topbar__nav a[data-active] { background-size: 100% 2px; }
+  html:root #cabecera .topbar__nav a.topbar__page { align-self: center; margin: 0; }
+  html:root #cabecera .topbar__nav :is(a.topbar__page, .btn) { justify-content: center; width: 100px; min-height: 40px; padding: 0; }
 }

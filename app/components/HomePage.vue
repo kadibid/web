@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { SECTION_VARIANTS, VARIANTS_STORAGE_KEY } from '~/utils/variants'
-
 // El idioma lo decide @nuxtjs/i18n según la ruta (/, /ca, /en) y se usa
 // para cargar content/home/<idioma>.yml. La clave depende del idioma, así que
 // al cambiar de idioma sin recargar se vuelve a pedir el contenido.
@@ -27,18 +25,8 @@ useHead(() => ({
   meta: i18nHead.value.meta
 }))
 
-// Variantes por sección en revisión (app/utils/variants.ts): mientras haya alguna, se muestra
-// el selector, y este script aplica la elección guardada antes de pintar la página.
-const hasVariants = SECTION_VARIANTS.length > 0
-if (hasVariants) {
-  useHead({
-    script: [{
-      key: 'section-variants',
-      tagPosition: 'head',
-      innerHTML: `try{var s=JSON.parse(localStorage.getItem(${JSON.stringify(VARIANTS_STORAGE_KEY)})||'{}');for(var k in s)document.documentElement.setAttribute('data-v-'+k,s[k])}catch(e){}`
-    }]
-  })
-}
+// Variantes por sección en revisión: mientras haya alguna, se muestra el selector.
+const hasVariants = useVariantsHead()
 
 useSeoMeta({
   title: () => page.value?.seo.title,

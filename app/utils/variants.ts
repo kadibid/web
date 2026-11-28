@@ -16,6 +16,7 @@ export type SectionVariants = {
 // El 2026-11-27 se eligieron «Título grande» en «Sobre mí» y «Carrusel con contador» en
 // «Premios»; el 2026-11-28, «Columnas» en la franja de méritos de la portada y «Rótulo en la foto»
 // como pista de clic de los premios. Todas ya en main.css.
+// También el 2026-11-28, «Dos botones» para el menú superior (sección «cabecera»).
 export const SECTION_VARIANTS: SectionVariants[] = []
 
 export const VARIANTS_STORAGE_KEY = 'kadi-variantes'
